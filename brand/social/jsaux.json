@@ -1,0 +1,38 @@
+{
+  "slug": "jsaux",
+  "posts": [
+    {
+      "id": "1-brand-review",
+      "kicker": "Brand review · 8.0/10",
+      "title": "JSAUX handheld gaming accessories: worth it?",
+      "titleSize": 60,
+      "image": "/assets/img/products/jsaux-7in1-rgb-cooling-dock.webp",
+      "chips": ["Trustpilot <b>4.9</b>", "Steam Deck · Ally · Switch 2"]
+    },
+    {
+      "id": "2-which-dock",
+      "kicker": "Dock vs dock",
+      "title": "JSAUX 4-in-1 vs 6-in-1 vs 7-in-1: which dock?",
+      "titleSize": 58,
+      "image": "/assets/img/products/jsaux-6in1-dock.webp",
+      "chips": ["From <b>$21.99</b>", "4K@120Hz on 6-in-1+"]
+    },
+    {
+      "id": "3-steam-deck-checklist",
+      "kicker": "New Steam Deck?",
+      "title": "6 Steam Deck accessories worth buying",
+      "titleSize": 62,
+      "image": "/assets/img/products/jsaux-modcase-steam-deck.webp",
+      "chips": ["Starter kit ~<b>$76</b>", "What to skip"]
+    },
+    {
+      "id": "4-vs-geekshare",
+      "kicker": "Brand vs brand",
+      "title": "JSAUX vs GeekShare: practical or cute Switch 2 gear?",
+      "titleSize": 56,
+      "pinTitleSize": 62,
+      "image": "/assets/img/products/jsaux-switch2-carrying-case.webp",
+      "chips": ["Hard case vs cute case", "Trustpilot 4.9 vs 2.9"]
+    }
+  ]
+}
