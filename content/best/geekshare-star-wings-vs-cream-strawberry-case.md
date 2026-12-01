@@ -93,3 +93,5 @@ Both are **soft silicone** cases with a **frosted hydrophobic coating** to help 
 Orders over **$40** ship free in most countries, so it can pay to buy a few matching pieces together (a case alone is about $22). International delivery takes **3–20 business days**. Read our [GeekShare review](/reviews/geekshare-review/) for returns and support, see all five best sellers in our [best GeekShare accessories](/best/best-geekshare-switch-accessories/) guide, or read our [Cat Paw thumb grips review](/reviews/geekshare-cat-paw-thumb-grips-review/).
 
 {{product 1}}
+
+Need a hard travel case or dock for Switch 2? Compare [JSAUX vs GeekShare](/best/jsaux-vs-geekshare-switch-2-accessories/).
