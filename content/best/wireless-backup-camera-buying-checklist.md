@@ -118,3 +118,5 @@ At AUTO-VOX: 30-day returns if unused and in original packaging, **you pay retur
 See all five best sellers in [best AUTO-VOX backup cameras](/best/best-autovox-backup-cameras/) and the two solar lines in [Solar 3A vs Solar 5](/best/autovox-solar-3a-vs-solar-5-series/).
 
 {{product 1}}
+
+Have an ATOTO car stereo? Its wired camera may be cheaper: see [ATOTO add-ons vs THINKCAR and AUTO-VOX](/best/atoto-addons-vs-thinkcar-autovox/).
