@@ -1,0 +1,39 @@
+{
+  "slug": "atoto",
+  "posts": [
+    {
+      "id": "1-brand-review",
+      "kicker": "Brand review · 7.3/10",
+      "title": "ATOTO car stereos with wireless CarPlay: worth it?",
+      "titleSize": 58,
+      "image": "/assets/img/products/atoto-a6-pf.webp",
+      "chips": ["From <b>$149.90</b>", "Check add-on compatibility"]
+    },
+    {
+      "id": "2-which-stereo",
+      "kicker": "Pick by budget",
+      "title": "Which ATOTO stereo? A5L vs F7 vs A6 vs S8 vs X10",
+      "titleSize": 56,
+      "pinTitleSize": 62,
+      "image": "/assets/img/products/atoto-x10.webp",
+      "chips": ["<b>$149.90</b>–<b>$674.90</b>", "Best all-rounder: A6 PF"]
+    },
+    {
+      "id": "3-compatibility",
+      "kicker": "Before you buy add-ons",
+      "title": "Which ATOTO camera, dash cam and OBD2 fit your stereo?",
+      "titleSize": 54,
+      "pinTitleSize": 60,
+      "image": "/assets/img/products/atoto-ac-hd02lr-camera.webp",
+      "chips": ["One table", "Title vs fine print"]
+    },
+    {
+      "id": "4-vs-standalone",
+      "kicker": "Add-on or standalone?",
+      "title": "ATOTO add-ons vs THINKCAR and AUTO-VOX",
+      "titleSize": 60,
+      "image": "/assets/img/products/atoto-ac4450-obd2.webp",
+      "chips": ["OBD2 <b>$27.90</b> vs <b>$56.99</b>", "Camera <b>$40.90</b> vs <b>$129.99</b>"]
+    }
+  ]
+}
