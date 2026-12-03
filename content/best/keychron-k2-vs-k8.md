@@ -94,3 +94,5 @@ The K2 is rated **4.87 from 950 reviews**, the K8 **4.78 from 457**. Both are cl
 If the single in-stock K2 suits you, it's the more compact, better-reviewed choice. If you want a standard layout or a different switch feel, the **K8** gives you more options and starts $10 cheaper. Also read the [K2 review](/reviews/keychron-k2-review/) and the [best Keychron keyboards](/best/best-keychron-keyboards/).
 
 {{product 1}}
+
+Want a slimmer board or a 2.4 GHz dongle? Compare both with NuPhy in [NuPhy vs Keychron](/best/nuphy-vs-keychron-keyboards/).
