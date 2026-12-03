@@ -1,0 +1,39 @@
+{
+  "slug": "nuphy",
+  "posts": [
+    {
+      "id": "1-brand-review",
+      "kicker": "Brand review · 7.2/10",
+      "title": "NuPhy wireless keyboards: worth it?",
+      "titleSize": 62,
+      "image": "/assets/img/products/nuphy-kick75-social.webp",
+      "chips": ["From <b>$99.95</b>", "Ships from Hong Kong"]
+    },
+    {
+      "id": "2-air75-v3",
+      "kicker": "Best-seller review · 7.8/10",
+      "title": "NuPhy Air75 V3: what “1200 hours” really means",
+      "titleSize": 56,
+      "pinTitleSize": 62,
+      "image": "/assets/img/products/nuphy-air75-v3-social.webp",
+      "chips": ["<b>13.2 mm</b> thin", "<b>60–100 h</b> with lights on"]
+    },
+    {
+      "id": "3-which-keyboard",
+      "kicker": "Pick by height and budget",
+      "title": "Which NuPhy? Air vs Node vs Kick vs Field",
+      "titleSize": 58,
+      "pinTitleSize": 62,
+      "image": "/assets/img/products/nuphy-node75-hp-social.webp",
+      "chips": ["<b>$99.95</b>–<b>$179</b>", "Low or high profile?"]
+    },
+    {
+      "id": "4-vs-keychron",
+      "kicker": "Brand vs brand",
+      "title": "NuPhy vs Keychron: which keyboard to buy?",
+      "titleSize": 60,
+      "image": "/assets/img/products/nuphy-node75-lp-social.webp",
+      "chips": ["K2 <b>$69.99</b> vs Air75 <b>$139.95</b>", "30 vs 7-day returns"]
+    }
+  ]
+}
