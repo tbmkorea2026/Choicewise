@@ -112,9 +112,9 @@ function build({ includeDrafts = process.argv.includes('--drafts'), devReload = 
       + content.roundups.filter((r) => r.category === cat.slug).length;
   }
   const catMap = new Map(categories.map((c) => [c.slug, c]));
-  // Categories with fewer than 3 articles stay out of menus, home and search listings,
-  // but their pages are still built so category links on articles keep working.
-  const MIN_LISTED = 3;
+  // Every category with at least one article is listed, so per-category counts add up to the article total;
+  // MIN_LISTED can be raised to hide thin categories (their pages are still built).
+  const MIN_LISTED = 1;
   const builtCategories = categories.filter((c) => c.count > 0);
   const visibleCategories = categories.filter((c) => c.count >= MIN_LISTED);
   const authorMap = new Map(authors.map((a) => [a.slug, a]));

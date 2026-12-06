@@ -57,7 +57,7 @@
     menu.hidden = !open;
   }
   if (dd && menu) {
-    dd.addEventListener('click', function (e) { e.stopPropagation(); setMenu(menu.hidden); });
+    dd.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); setMenu(menu.hidden); });
     document.addEventListener('click', function (e) { if (!menu.hidden && !menu.contains(e.target)) setMenu(false); });
   }
 

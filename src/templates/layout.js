@@ -24,9 +24,9 @@ function header(ctx) {
     <nav class="main-nav" id="main-nav" aria-label="Main">
       <ul class="main-nav__list">
         <li class="main-nav__item main-nav__item--drop">
-          <button class="main-nav__link main-nav__trigger" type="button" aria-expanded="false" aria-controls="cat-menu" data-dropdown>
+          <a class="main-nav__link main-nav__trigger" href="/categories/" role="button" aria-expanded="false" aria-controls="cat-menu" data-dropdown>
             Categories ${icon('chevronDown', { size: 16 })}
-          </button>
+          </a>
           <div class="mega" id="cat-menu" hidden>
             <ul class="mega__grid">
               ${categories.map((c) => html`<li><a class="mega__link" href="/category/${c.slug}/" style="--hue:${c.hue}">
