@@ -262,5 +262,13 @@
     "terms": "",
     "expires": "",
     "verified": "2026-11-28"
+  },
+  {
+    "store": "fr.ctronics.com",
+    "code": "CT10",
+    "discount": "10% off",
+    "terms": "Code shown on the store banner; may not apply to all items",
+    "expires": "",
+    "verified": "2026-12-06"
   }
 ]

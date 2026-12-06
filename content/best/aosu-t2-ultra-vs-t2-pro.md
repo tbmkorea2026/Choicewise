@@ -90,3 +90,5 @@ The T2 Ultra's **radar + PIR + AI** combination is designed to cut false alarms 
 ## The bottom line
 
 Pick the **T2 Ultra** for 4K detail and smarter detection, or the **T2 Pro** for two simultaneous views per camera at a lower kit price. Read our [D1 Classic Kit review](/reviews/aosu-solarcam-d1-classic-kit-review/), compare all five [aosu best sellers](/best/best-aosu-security-cameras/) and see our full [aosu review](/reviews/aosu-review/).
+
+On a tighter budget, or need a camera that works without Wi-Fi? See [Ctronics vs aosu](/best/ctronics-vs-aosu-solar-cameras/).
