@@ -1,0 +1,40 @@
+{
+  "slug": "linkifun",
+  "posts": [
+    {
+      "id": "1-brand-review",
+      "kicker": "Brand review · 7.0/10",
+      "title": "Linkifun: cheap CarPlay boxes and BMW bike screens. Worth it?",
+      "titleSize": 52,
+      "pinTitleSize": 58,
+      "image": "/assets/img/products/linkifun-gt7h.webp",
+      "chips": ["From <b>$23</b>", "Trustpilot <b>4.3</b>"]
+    },
+    {
+      "id": "2-gt8d",
+      "kicker": "Product review · 6.6/10",
+      "title": "Linkifun GT8D: Android 15 on your car screen, checked",
+      "titleSize": 54,
+      "pinTitleSize": 60,
+      "image": "/assets/img/products/linkifun-gt8d.webp",
+      "chips": ["<b>$279</b>", "No US/Canada SIM"]
+    },
+    {
+      "id": "3-adapter-vs-ai-box",
+      "kicker": "Which one do you need?",
+      "title": "$23 CarPlay adapter or a $279 AI box?",
+      "titleSize": 62,
+      "image": "/assets/img/products/linkifun-rgb-mini.webp",
+      "chips": ["RGB Mini vs GT7H vs GT8D", "Needs factory CarPlay"]
+    },
+    {
+      "id": "4-vs-carpuride",
+      "kicker": "Brand vs brand",
+      "title": "Linkifun vs Carpuride: BMW motorcycle CarPlay screens",
+      "titleSize": 54,
+      "pinTitleSize": 60,
+      "image": "/assets/img/products/linkifun-mt3-pro.webp",
+      "chips": ["<b>$229</b> vs <b>$449.99</b>", "Wonder Wheel"]
+    }
+  ]
+}
