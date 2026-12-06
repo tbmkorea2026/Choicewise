@@ -97,3 +97,5 @@ The **W702BS** has **2,142 store reviews** at 4.82/5, far more than the W602BS's
 ## The bottom line
 
 On features the two are almost identical. Pick the **W702BS** for the **bigger screen, lower price and far more reviews**, or the **W502BS** for the smallest size. Pick the **W602BS** if a **6-inch screen** fits your cockpit better and you like the **Type-C port**. Read the full [Carpuride W602BS review](/reviews/carpuride-w602bs-review/) and compare all five best sellers in our [best Carpuride motorcycle stereos](/best/best-carpuride-motorcycle-stereos/).
+
+Looking for a cheaper BMW screen? See [Linkifun vs Carpuride](/best/linkifun-vs-carpuride-bmw-motorcycle-screens/).
