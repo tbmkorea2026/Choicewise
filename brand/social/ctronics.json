@@ -1,0 +1,40 @@
+{
+  "slug": "ctronics",
+  "posts": [
+    {
+      "id": "1-brand-review",
+      "kicker": "Brand review · 5.6/10",
+      "title": "Ctronics security cameras: cheap, but read the small print",
+      "titleSize": 54,
+      "pinTitleSize": 60,
+      "image": "/assets/img/products/ctronics-ptz-4k.webp",
+      "chips": ["From <b>€59.99</b>", "Trustpilot <b>1.5</b>"]
+    },
+    {
+      "id": "2-4g-solar",
+      "kicker": "Product review · 6.2/10",
+      "title": "Ctronics 4G solar camera: the free SIM is only a trial",
+      "titleSize": 54,
+      "pinTitleSize": 60,
+      "image": "/assets/img/products/ctronics-4g-solar.webp",
+      "chips": ["No Wi-Fi needed", "<b>300 MB</b> for 7 days"]
+    },
+    {
+      "id": "3-which-camera",
+      "kicker": "Pick by power and Wi-Fi",
+      "title": "Which Ctronics camera? 4K vs solar vs 4G vs 30x zoom",
+      "titleSize": 54,
+      "pinTitleSize": 60,
+      "image": "/assets/img/products/ctronics-30x-zoom.webp",
+      "chips": ["<b>€59.99</b>–<b>€209.99</b>", "6 best sellers"]
+    },
+    {
+      "id": "4-vs-aosu",
+      "kicker": "Brand vs brand",
+      "title": "Ctronics vs aosu: which solar camera?",
+      "titleSize": 62,
+      "image": "/assets/img/products/ctronics-solar-3k.webp",
+      "chips": ["<b>€89.99</b> vs <b>$239.99</b> kit", "Tracking vs price"]
+    }
+  ]
+}
