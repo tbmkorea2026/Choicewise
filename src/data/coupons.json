@@ -278,5 +278,13 @@
     "terms": "Personal code for WiseChoiceKR readers. Backup code PARKCHOICE gives 20% off. May not apply to every item.",
     "expires": "",
     "verified": "2026-12-06"
+  },
+  {
+    "store": "vatrerpower.com",
+    "code": "FLASH5OFF",
+    "discount": "5% off",
+    "terms": "Code shown on Vatrer product pages; may not apply to every item",
+    "expires": "",
+    "verified": "2026-12-09"
   }
 ]

@@ -129,3 +129,5 @@ We list the first five batteries on WattCycle's "All" page sorted by best-sellin
 Read the [Group 24 review](/reviews/wattcycle-12v-100ah-group-24-review/) for the #1 best seller.
 
 {{product 1}}
+
+Comparing with another brand? See [Vatrer vs WattCycle](/best/vatrer-vs-wattcycle-12v-lithium-batteries/).
