@@ -1,0 +1,53 @@
+{
+  "slug": "vatrer",
+  "posts": [
+    {
+      "id": "1-brand-review",
+      "kicker": "Brand review · 7.6/10",
+      "title": "Vatrer lithium batteries: worth it for RVs and golf carts?",
+      "titleSize": 54,
+      "pinTitleSize": 60,
+      "image": "/assets/img/products/vatrer-12v-460ah-heated.webp",
+      "chips": [
+        "Trustpilot <b>4.8</b>",
+        "Up to <b>10-yr</b> warranty"
+      ]
+    },
+    {
+      "id": "2-300ah-heated",
+      "kicker": "Product review · 7.6/10",
+      "title": "Vatrer 12V 300Ah heated: winter-ready RV battery",
+      "titleSize": 56,
+      "pinTitleSize": 62,
+      "image": "/assets/img/products/vatrer-12v-300ah-heated.webp",
+      "chips": [
+        "<b>$629.99</b>",
+        "Charges at <b>-4°F</b>"
+      ]
+    },
+    {
+      "id": "3-golf-cart",
+      "kicker": "Checklist",
+      "title": "7 things to check before a lithium golf cart swap",
+      "titleSize": 56,
+      "pinTitleSize": 62,
+      "image": "/assets/img/products/vatrer-48v-105ah.webp",
+      "chips": [
+        "36V vs 48V",
+        "<b>105Ah</b> vs <b>150Ah</b>"
+      ]
+    },
+    {
+      "id": "4-vs-wattcycle",
+      "kicker": "Brand vs brand",
+      "title": "Vatrer vs WattCycle: 12V 300Ah lithium batteries",
+      "titleSize": 56,
+      "pinTitleSize": 62,
+      "image": "/assets/img/products/wattcycle-12v-314ah-mini-bt.webp",
+      "chips": [
+        "<b>$629.99</b> vs <b>$419.99</b>",
+        "Same size"
+      ]
+    }
+  ]
+}
