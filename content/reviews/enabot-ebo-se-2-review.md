@@ -6,6 +6,7 @@ category: pets
 author: editorial-team
 date: 2026-10-13
 updated: 2026-10-13
+pinned: true
 rating: 7.2
 product:
   name: "Enabot EBO SE 2 FamilyBot"

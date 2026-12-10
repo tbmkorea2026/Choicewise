@@ -7,6 +7,7 @@ category: pets
 author: editorial-team
 date: 2026-10-13
 updated: 2026-10-13
+pinned: true
 featured: true
 intro: |
   Enabot's robots are rolling cameras you drive around your home to check on, talk to and play with your pets. How well one suits your home and pet can't be judged from a listing, so we haven't scored them. Instead we list Enabot's five best-selling robots **in the store's best-seller order**, with **camera, battery, pet features, obstacle limits, price** and **store review counts**. Details are as of October 2026. Code **TRANTRUNG** takes **10% off** at the time of writing.

@@ -177,6 +177,7 @@ function loadContent(rootDir, { site, categories, authors, coupons = [], include
       date,
       updated: toDate(d.updated) || date,
       featured: Boolean(d.featured),
+      pinned: Boolean(d.pinned),
       draft: Boolean(d.draft),
       faqs: asList(d.faqs),
       body: item.body,
@@ -233,7 +234,8 @@ function loadContent(rootDir, { site, categories, authors, coupons = [], include
   const keep = (x) => includeDrafts || !x.draft;
   const added = gitAddedTimes(rootDir);
   const addedAt = (x) => added.get(path.relative(rootDir, x.source).split(path.sep).join('/')) ?? Infinity;
-  const byDate = (a, b) => (b.updated - a.updated) || (addedAt(b) - addedAt(a)) || 0;
+  // `pinned: true` in frontmatter keeps an article at the top of listings without changing its date.
+  const byDate = (a, b) => (b.pinned - a.pinned) || (b.updated - a.updated) || (addedAt(b) - addedAt(a)) || 0;
 
   // Link products inside roundups to their full reviews (by explicit slug or matching name).
   const reviewByName = new Map(reviews.map((r) => [slugify(r.product.name), r]));

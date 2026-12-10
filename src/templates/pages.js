@@ -34,7 +34,7 @@ const PROCESS = [
 function home(ctx) {
   const { site, content, categories, catMap } = ctx;
   const { reviews, roundups } = content;
-  const featured = [...roundups.filter((r) => r.featured), ...roundups.filter((r) => !r.featured)].slice(0, 3);
+  const featured = [...roundups.filter((r) => r.featured || r.pinned), ...roundups.filter((r) => !r.featured && !r.pinned)].slice(0, 3);
   // Brands with at least one review or best-of entry (case-insensitive).
   const brandCount = new Set([
     ...reviews.map((r) => r.product.brand),

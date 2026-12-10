@@ -7,6 +7,7 @@ category: pets
 author: editorial-team
 date: 2026-10-13
 updated: 2026-10-13
+pinned: true
 intro: |
   The **EBO SE 2** ($169.99) and **EBO Air 2** ($199) are Enabot's two best-selling robots and look almost identical on paper: both are small 2K rolling cameras with a **built-in laser**, two-way audio, 24/7 recording and auto-recharge, the same **2,450 mAh** battery and the same **6 mm / 4°** limits. The differences are in the extras: the SE 2 has **Wi-Fi 6** and a listed **32 GB SD card**; the Air 2 adds an **expression display**, **AI noise cancellation** and **long- and short-range self-charging**. Details are from Enabot's product pages as of October 2026.
 products:
