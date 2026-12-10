@@ -1,0 +1,40 @@
+{
+  "slug": "cpmc",
+  "posts": [
+    {
+      "id": "1-brand-review",
+      "kicker": "Brand review · 7.2/10",
+      "title": "CPMC: motorcycle CarPlay screens from $89. Worth it?",
+      "titleSize": 54,
+      "pinTitleSize": 60,
+      "image": "/assets/img/products/cpmc-p7.webp",
+      "chips": ["<b>$89</b> to <b>$439</b>", "Free shipping, duties paid"]
+    },
+    {
+      "id": "2-b6-b7",
+      "kicker": "Product review · 7.4/10",
+      "title": "CPMC B6/B7: CarPlay in your BMW's nav cradle",
+      "titleSize": 56,
+      "pinTitleSize": 62,
+      "image": "/assets/img/products/cpmc-b6.webp",
+      "chips": ["From <b>$359</b>", "Wonder Wheel"]
+    },
+    {
+      "id": "3-x6-vs-z55b",
+      "kicker": "Which dash cam screen?",
+      "title": "2K cameras or radar blind-spot alerts?",
+      "titleSize": 60,
+      "image": "/assets/img/products/cpmc-z55b.webp",
+      "chips": ["X6 <b>$275</b> vs Z55B <b>$299</b>", "Front + rear cams"]
+    },
+    {
+      "id": "4-bmw-3-way",
+      "kicker": "Brand vs brand vs brand",
+      "title": "CPMC vs Linkifun vs Carpuride: BMW CarPlay screens",
+      "titleSize": 52,
+      "pinTitleSize": 58,
+      "image": "/assets/img/products/cpmc-b6-bike.webp",
+      "chips": ["<b>$239</b> · <b>$359</b> · <b>$449.99</b>", "Nav cradle fit"]
+    }
+  ]
+}
