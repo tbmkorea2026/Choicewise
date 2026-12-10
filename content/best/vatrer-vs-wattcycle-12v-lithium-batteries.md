@@ -16,6 +16,7 @@ products:
     merchant: "Vatrer"
     link: "https://www.vatrerpower.com/products/vatrer-12v-300ah-bluetooth-lifepo4-lithium-battery-with-self-heating-200a-bms-supports-low-temp-charging-4-f-5000-cycles-2560w-power?sca_ref=12850699.JbIsO73Chc&utm_source=affiliate-park-choice&utm_medium=affiliate-park-choice&utm_campaign=affiliate-park-choice"
     linkId: vatrer-12v-300ah-heated
+    offerNote: "Report damage within 48 hours; non-defect returns may cost shipping plus a restocking fee."
     image: "/assets/img/products/vatrer-12v-300ah-heated.webp"
     bestFor: "Winter RV users who want Vatrer's range and support"
     summary: "3,840 Wh, 200A BMS (2,560W), self-heating (charges from -4°F), Bluetooth, IP65, 56 lb, 15.12 × 7.64 × 9.76 in. 5-year warranty. Rated 4.81/5 (128)."

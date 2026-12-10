@@ -16,6 +16,7 @@ products:
     merchant: "Vatrer"
     link: "https://www.vatrerpower.com/products/vatrer-48v-105ah-lithium-golf-cart-battery?sca_ref=12850699.JbIsO73Chc&utm_source=affiliate-park-choice&utm_medium=affiliate-park-choice&utm_campaign=affiliate-park-choice"
     linkId: vatrer-48v-105ah
+    offerNote: "Report damage within 48 hours; non-defect returns may cost shipping plus a restocking fee."
     image: "/assets/img/products/vatrer-48v-105ah.webp"
     bestFor: "Most 48V carts (EZGO, Club Car, ICON and others)"
     summary: "51.2V 105Ah (5,376 Wh), 200A BMS (400A peak for 35 s), IP67, 102.5 lb, 19.69 × 12.52 × 9.61 in. Kit includes a 58.4V 18A charger, a 2.8-inch LCD monitor and cables; $1,739.99 adds a 48V-to-12V converter and strap. Vatrer claims up to 50 miles. Rated 4.89/5 (131)."
@@ -31,6 +32,7 @@ products:
     merchant: "Vatrer"
     link: "https://www.vatrerpower.com/products/vatrer-48v-150ah-high-capacity-lithium-golf-cart-battery-200a-bms-7580wh-max-10-24kw-power-output?sca_ref=12850699.JbIsO73Chc&utm_source=affiliate-park-choice&utm_medium=affiliate-park-choice&utm_campaign=affiliate-park-choice"
     linkId: vatrer-48v-150ah
+    offerNote: "Report damage within 48 hours; non-defect returns may cost shipping plus a restocking fee."
     image: "/assets/img/products/vatrer-48v-150ah.webp"
     bestFor: "Hilly routes, lifted carts and long days"
     summary: "51.2V 150Ah (7,680 Wh), 200A BMS, 22.01 × 12.13 × 10.98 in, with smart monitoring. Vatrer claims up to 70 miles. Rated 4.90/5 (40)."
@@ -46,6 +48,7 @@ products:
     merchant: "Vatrer"
     link: "https://www.vatrerpower.com/products/38-4v-105ah-lifepo4-golf-cart-battery-built-in-200a-bms-4000-cycles-rechargeable-lithium-battery-max-7-68kw-power-output?sca_ref=12850699.JbIsO73Chc&utm_source=affiliate-park-choice&utm_medium=affiliate-park-choice&utm_campaign=affiliate-park-choice"
     linkId: vatrer-36v-105ah
+    offerNote: "Report damage within 48 hours; non-defect returns may cost shipping plus a restocking fee."
     image: "/assets/img/products/vatrer-36v-105ah.webp"
     bestFor: "Older 36V carts with six 6V batteries"
     summary: "38.4V 105Ah (4,032 Wh), 200A BMS (400A peak), IP67, 83.3 lb, 16.73 × 12.52 × 9.57 in, 4,000+ cycles. Vatrer claims up to 50 miles. Rated 4.79/5 (39)."

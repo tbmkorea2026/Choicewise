@@ -16,6 +16,7 @@ product:
   ctaLabel: "Visit Vatrer"
   link: "https://www.vatrerpower.com/?sca_ref=12850699.JbIsO73Chc&utm_source=affiliate-park-choice&utm_medium=affiliate-park-choice&utm_campaign=affiliate-park-choice"
   linkId: vatrer
+  offerNote: "Report damage within 48 hours; non-defect returns may cost shipping plus a restocking fee."
 bestFor:
   - RV, van and cabin owners building a 12V lithium system
   - Golf cart owners switching from lead-acid to lithium
