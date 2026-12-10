@@ -1,0 +1,41 @@
+{
+  "slug": "yeoreo",
+  "posts": [
+    {
+      "id": "1-brand-review",
+      "kicker": "Brand review · 6.2/10",
+      "title": "Yeoreo leggings: loved fit, strict returns",
+      "titleSize": 58,
+      "pinTitleSize": 64,
+      "image": "/assets/img/products/yeoreo-korestra-jumpsuit.webp",
+      "chips": ["Store <b>4.4–4.8</b>", "Trustpilot <b>3.1</b>"]
+    },
+    {
+      "id": "2-size-checklist",
+      "kicker": "Size checklist",
+      "title": "Yeoreo leggings: which size and inseam?",
+      "titleSize": 58,
+      "pinTitleSize": 64,
+      "image": "/assets/img/products/yeoreo-livody-leggings.webp",
+      "chips": ["29\" to 35\"", "<b>XXS</b>–<b>XXL</b>"]
+    },
+    {
+      "id": "3-jumpsuits",
+      "kicker": "Jumpsuit vs jumpsuit",
+      "title": "Yeoreo Korestra vs fleece jumpsuit",
+      "titleSize": 58,
+      "pinTitleSize": 64,
+      "image": "/assets/img/products/yeoreo-fleece-jumpsuit.webp",
+      "chips": ["<b>€43.99</b> vs <b>€44.99</b>", "Gym vs winter"]
+    },
+    {
+      "id": "4-real-cost",
+      "kicker": "Cost guide",
+      "title": "What a Yeoreo order really costs",
+      "titleSize": 58,
+      "pinTitleSize": 64,
+      "image": "/assets/img/products/yeoreo-sculprise-flared.webp",
+      "chips": ["Up to <b>25%</b> multi-buy", "<b>10%</b> return fee"]
+    }
+  ]
+}
