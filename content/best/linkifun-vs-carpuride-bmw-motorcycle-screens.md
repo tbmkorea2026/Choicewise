@@ -107,4 +107,6 @@ Linkifun's reviews are few but specific. Owners of R1200GSA and S1000XR bikes sa
 
 More detail: [Linkifun review](/reviews/linkifun-review/), [Carpuride review](/reviews/carpuride-review/) and [best Carpuride motorcycle stereos](/best/best-carpuride-motorcycle-stereos/). Set your route before you ride and use the Wonder Wheel rather than the touchscreen while moving.
 
+Now there is a third option: see [CPMC vs Linkifun vs Carpuride](/best/cpmc-vs-linkifun-vs-carpuride-bmw-screens/), which adds the CPMC B6/B7 with an optional camera version.
+
 {{product 1}}
