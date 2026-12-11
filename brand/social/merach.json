@@ -1,0 +1,41 @@
+{
+  "slug": "merach",
+  "posts": [
+    {
+      "id": "1-brand-review",
+      "kicker": "Brand review · 7.0/10",
+      "title": "Merach home fitness gear: great prices, read the fine print",
+      "titleSize": 52,
+      "pinTitleSize": 58,
+      "image": "/assets/img/products/merach-w50.webp",
+      "chips": ["Trustpilot <b>4.4</b> (906)", "<b>30-day</b> home trial"]
+    },
+    {
+      "id": "2-vibration-plates",
+      "kicker": "Claims checked",
+      "title": "Vibration plates for fat loss? What Merach really backs up",
+      "titleSize": 52,
+      "pinTitleSize": 58,
+      "image": "/assets/img/products/merach-cv30-pro.webp",
+      "chips": ["From <b>$99.99</b>", "CV30 Pro · CV40 · V42 EMS"]
+    },
+    {
+      "id": "3-w50-vs-w60-plus",
+      "kicker": "Which walking pad?",
+      "title": "Merach W50 vs W60 Plus: auto-incline walking pads",
+      "titleSize": 56,
+      "pinTitleSize": 62,
+      "image": "/assets/img/products/merach-w60-plus.webp",
+      "chips": ["<b>$299.99</b> vs <b>$349.99</b>", "400 lb vs 330 lb"]
+    },
+    {
+      "id": "4-rowers",
+      "kicker": "Buying guide",
+      "title": "Air, magnetic or water? Pick the right Merach rower",
+      "titleSize": 56,
+      "pinTitleSize": 62,
+      "image": "/assets/img/products/merach-rs3.webp",
+      "chips": ["<b>$249.99</b> to <b>$499.99</b>", "4 rowers matched"]
+    }
+  ]
+}
