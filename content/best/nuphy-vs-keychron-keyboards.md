@@ -125,4 +125,6 @@ Neither brand has strong Trustpilot scores; both get complaints about after-sale
 
 More detail: [NuPhy review](/reviews/nuphy-review/), [which NuPhy keyboard to buy](/best/which-nuphy-keyboard-to-buy/), [Keychron review](/reviews/keychron-review/) and [Keychron K2 vs K8](/best/keychron-k2-vs-k8/).
 
+Also considering Epomaker? See [Epomaker vs Keychron vs NuPhy](/best/epomaker-vs-keychron-vs-nuphy/).
+
 {{product 1}}
