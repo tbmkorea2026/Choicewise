@@ -1,0 +1,41 @@
+{
+  "slug": "epomaker",
+  "posts": [
+    {
+      "id": "1-brand-review",
+      "kicker": "Brand review · 7.3/10",
+      "title": "Epomaker keyboards: big value, one return catch",
+      "titleSize": 56,
+      "pinTitleSize": 62,
+      "image": "/assets/img/products/epomaker-th80-v2-pro.webp",
+      "chips": ["Trustpilot <b>4.3</b> (154)", "Returns: <b>sealed only</b>"]
+    },
+    {
+      "id": "2-f75-vs-ak820",
+      "kicker": "Head to head",
+      "title": "AULA F75 vs AJAZZ AK820 Pro: which 75% keyboard?",
+      "titleSize": 54,
+      "pinTitleSize": 60,
+      "image": "/assets/img/products/epomaker-aula-f75.webp",
+      "chips": ["<b>$79.99</b> vs <b>$68.99</b>", "Knob vs screen"]
+    },
+    {
+      "id": "3-magnetic",
+      "kicker": "Gaming guide",
+      "title": "Which Epomaker magnetic keyboard? 5 HE boards matched",
+      "titleSize": 52,
+      "pinTitleSize": 58,
+      "image": "/assets/img/products/epomaker-he80.webp",
+      "chips": ["From <b>$49.99</b>", "Hall effect vs <b>TMR</b>"]
+    },
+    {
+      "id": "4-vs-keychron-nuphy",
+      "kicker": "Brand vs brand",
+      "title": "Epomaker vs Keychron vs NuPhy: who gives you more?",
+      "titleSize": 54,
+      "pinTitleSize": 60,
+      "image": "/assets/img/products/epomaker-ak820-pro.webp",
+      "chips": ["<b>$69.99</b> to <b>$99.95</b>", "Specs, returns, Trustpilot"]
+    }
+  ]
+}
