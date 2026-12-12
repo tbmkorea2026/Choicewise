@@ -14,7 +14,7 @@ Link: https://wisechoicekr.com/reviews/epomaker-review/
 Image: epomaker-1-brand-review-ig.png / -pin.png
 
 ### Facebook
-Gasket-mount, hot-swap, wireless keyboards for under $100. Is Epomaker worth it? ⌨
+Gasket-mount, hot-swap, wireless keyboards for under $100. Is Epomaker worth it? 💻
 
 ✅ Huge range: AULA, AJAZZ, TH, HE magnetic boards
 ✅ Trustpilot 4.3 from 154 reviews, replies to every negative one
@@ -27,7 +27,7 @@ Our verdict: 7.3/10
 🔎 Search "Epomaker review" on WiseChoiceKR
 
 ### Instagram
-Epomaker keyboards: worth it? ⌨
+Epomaker keyboards: worth it? 💻
 ✅ Lots of keyboard for the money
 ✅ Trustpilot 4.3 (154)
 ✅ 1-year warranty
@@ -49,7 +49,7 @@ Link: https://wisechoicekr.com/best/aula-f75-vs-ajazz-ak820-pro-epomaker/
 Image: epomaker-2-f75-vs-ak820-ig.png / -pin.png
 
 ### Facebook
-Epomaker's two most-reviewed keyboards, nearly twins on paper. Which one? ⌨
+Epomaker's two most-reviewed keyboards, nearly twins on paper. Which one? 💻
 
 1️⃣ AULA F75, $79.99: knob, PBT keycaps, 5 switch choices, 510 reviews (4.55)
 2️⃣ AJAZZ AK820 Pro, $68.99: TFT screen, 3 switch choices, 257 reviews (4.65)
@@ -61,7 +61,7 @@ Both: 75%, Bluetooth + 2.4 GHz + wired, gasket mount, 4000 mAh
 🔎 Search "AULA F75 vs AJAZZ AK820 Pro" on WiseChoiceKR
 
 ### Instagram
-AULA F75 vs AJAZZ AK820 Pro ⌨
+AULA F75 vs AJAZZ AK820 Pro 💻
 1️⃣ F75 $79.99: knob + PBT, 5 switches
 2️⃣ AK820 Pro $68.99: TFT screen
 Both: 75%, tri-mode, gasket, 4000 mAh
@@ -120,7 +120,7 @@ Link: https://wisechoicekr.com/best/epomaker-vs-keychron-vs-nuphy/
 Image: epomaker-4-vs-keychron-nuphy-ig.png / -pin.png
 
 ### Facebook
-Epomaker, Keychron or NuPhy: which keyboard brand gives you the most? ⌨
+Epomaker, Keychron or NuPhy: which keyboard brand gives you the most? 💻
 
 1️⃣ Epomaker: most specs per dollar (AULA F75 $79.99), Trustpilot 4.3, but sealed-box returns
 2️⃣ Keychron: cheapest K2 at $69.99, most reviews, fast US delivery, Bluetooth only
@@ -133,7 +133,7 @@ Epomaker, Keychron or NuPhy: which keyboard brand gives you the most? ⌨
 🔎 Search "Epomaker vs Keychron vs NuPhy" on WiseChoiceKR
 
 ### Instagram
-Epomaker vs Keychron vs NuPhy ⌨
+Epomaker vs Keychron vs NuPhy 💻
 1️⃣ Epomaker: most specs per $
 2️⃣ Keychron: cheapest, most reviews
 3️⃣ NuPhy: easiest returns
