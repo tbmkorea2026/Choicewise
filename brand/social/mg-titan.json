@@ -1,0 +1,41 @@
+{
+  "slug": "mg-titan",
+  "posts": [
+    {
+      "id": "1-brand-review",
+      "kicker": "Brand review · 5.6/10",
+      "title": "MG Titan: cheap MG accessories, costly returns",
+      "titleSize": 56,
+      "pinTitleSize": 62,
+      "image": "/assets/img/products/mgtitan-trunk-led.webp",
+      "chips": ["Trustpilot <b>2.5</b> (11)", "Returns: <b>15% fee</b>"]
+    },
+    {
+      "id": "2-mg-s5-kit",
+      "kicker": "MG S5 owners",
+      "title": "MG S5 starter kit: 7 accessories worth buying",
+      "titleSize": 56,
+      "pinTitleSize": 62,
+      "image": "/assets/img/products/mgtitan-lower-console-s5.webp",
+      "chips": ["From <b>$7.69</b>", "Code <b>PARKCHOICE</b> 5%"]
+    },
+    {
+      "id": "3-buy-vs-avoid",
+      "kicker": "Before you order",
+      "title": "MG Titan: what's safe to buy and what to skip",
+      "titleSize": 56,
+      "pinTitleSize": 62,
+      "image": "/assets/img/products/mgtitan-key-case.webp",
+      "chips": ["Low risk vs <b>high risk</b>", "Fit-critical parts"]
+    },
+    {
+      "id": "4-v2l-adapter",
+      "kicker": "EV gadget",
+      "title": "MG V2L adapter: what to check before you buy",
+      "titleSize": 56,
+      "pinTitleSize": 62,
+      "image": "/assets/img/products/mgtitan-v2l.webp",
+      "chips": ["<b>$40.69</b> · up to <b>3.5 kW</b>", "Check V2L support"]
+    }
+  ]
+}
