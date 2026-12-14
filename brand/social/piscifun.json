@@ -1,0 +1,41 @@
+{
+  "slug": "piscifun",
+  "posts": [
+    {
+      "id": "1-brand-review",
+      "kicker": "Brand review · 7.8/10",
+      "title": "Piscifun reels: budget price, solid reputation",
+      "titleSize": 56,
+      "pinTitleSize": 62,
+      "image": "/assets/img/products/piscifun-carbon-x-ii.webp",
+      "chips": ["Trustpilot <b>4.5</b> (572)", "<b>1-year</b> warranty"]
+    },
+    {
+      "id": "2-spinning-reels",
+      "kicker": "5 reels compared",
+      "title": "Which Piscifun spinning reel should you buy?",
+      "titleSize": 56,
+      "pinTitleSize": 62,
+      "image": "/assets/img/products/piscifun-viper-x.webp",
+      "chips": ["From <b>$34.99</b>", "Carbon X · Viper X · NautiX"]
+    },
+    {
+      "id": "3-baitcasters",
+      "kicker": "Pick by your fish",
+      "title": "Chaos XS vs AlinoX&nbsp;300 vs AlinoX&nbsp;400",
+      "titleSize": 58,
+      "pinTitleSize": 64,
+      "image": "/assets/img/products/piscifun-chaos-xs.webp",
+      "chips": ["Catfish · bass · musky", "Up to <b>38 lb</b> drag"]
+    },
+    {
+      "id": "4-ice-fishing",
+      "kicker": "Ice season",
+      "title": "Inline or spinning? Piscifun ice reels compared",
+      "titleSize": 56,
+      "pinTitleSize": 62,
+      "image": "/assets/img/products/piscifun-icx-frost.webp",
+      "chips": ["ICX Frost vs <b>Carbon X</b>", "+ heated bibs"]
+    }
+  ]
+}
