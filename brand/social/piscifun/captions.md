@@ -5,7 +5,7 @@ Store piscifun.com (US brand, ships from New Jersey, US only), USD prices, Decem
 Always mention honestly: US-only shipping; change-of-mind return shipping on the buyer; promotional items not refundable.
 Emoji note: avoid emojis with a variation selector (⬆️ 🌬️ 🤔 ⚠️ 👁️ ❤️ ☀️ ❄️).
 Facebook: no URL or store domain; write "search X on WiseChoiceKR" without ".com".
-Pinterest board: Camping & Outdoor Gear (existing).
+Pinterest board: Camping & Overlanding Gear (existing; no fishing board).
 
 ---
 
@@ -41,7 +41,7 @@ Full review: link in bio 🔗
 ### Pinterest
 Title: Piscifun Review: Are Piscifun Fishing Reels Good?
 Description: Honest review of Piscifun: Carbon X, Viper X and Chaos XS reels, prices from $34.99, Trustpilot 4.5 from 572 reviews, 1-year warranty, US shipping and the return rules to know.
-Board: Camping & Outdoor Gear
+Board: Camping & Overlanding Gear
 
 ---
 
@@ -74,7 +74,7 @@ Full guide: link in bio 🔗
 ### Pinterest
 Title: Which Piscifun Spinning Reel? Carbon X vs Carbon X II vs Viper X vs NautiX
 Description: Piscifun's five spinning reels compared: weights, drag, sizes, prices from $34.99 and store ratings, plus which one suits bass, trout, ice or saltwater fishing.
-Board: Camping & Outdoor Gear
+Board: Camping & Overlanding Gear
 
 ---
 
@@ -105,7 +105,7 @@ Full guide: link in bio 🔗
 ### Pinterest
 Title: Piscifun Chaos XS vs AlinoX 300 vs AlinoX 400: Which Baitcaster?
 Description: Piscifun's three best-selling baitcasting reels compared by target fish: round Chaos XS for catfish, low-profile AlinoX 300 for bass and pike, and the 38 lb-drag AlinoX 400 for musky.
-Board: Camping & Outdoor Gear
+Board: Camping & Overlanding Gear
 
 ---
 
@@ -137,4 +137,4 @@ Full guide: link in bio 🔗
 ### Pinterest
 Title: Piscifun Ice Fishing Reels: Inline vs Spinning, Plus Heated Bibs
 Description: ICX Frost Carbon inline ice reel vs Carbon X 500/1000 spinning reel compared, plus Piscifun's 3-zone heated ice fishing bibs. Prices, specs, ratings and cold-weather tips.
-Board: Camping & Outdoor Gear
+Board: Camping & Overlanding Gear
