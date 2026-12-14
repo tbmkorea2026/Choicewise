@@ -294,5 +294,13 @@
     "terms": "May not apply to every item or stack with sale prices.",
     "expires": "",
     "verified": "2026-12-11"
+  },
+  {
+    "store": "mgtitan.com",
+    "code": "PARKCHOICE",
+    "discount": "5% off",
+    "terms": "May not apply to every item or stack with other discounts.",
+    "expires": "",
+    "verified": "2026-12-14"
   }
 ]
