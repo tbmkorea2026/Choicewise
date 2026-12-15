@@ -1,0 +1,41 @@
+{
+  "slug": "guyker",
+  "posts": [
+    {
+      "id": "1-brand-review",
+      "kicker": "Brand review · 7.3/10",
+      "title": "Guyker: cheap guitar parts, measure first",
+      "titleSize": 56,
+      "pinTitleSize": 62,
+      "image": "/assets/img/products/guyker-gk-501d7sp.webp",
+      "chips": ["Trustpilot <b>4.3</b> (143)", "Code <b>TRUNGTRAN</b> −10%"]
+    },
+    {
+      "id": "2-locking-tuners",
+      "kicker": "Locking tuners compared",
+      "title": "GK&#8209;07SP vs GK&#8209;501D7SP vs Dopamine",
+      "titleSize": 54,
+      "pinTitleSize": 60,
+      "image": "/assets/img/products/guyker-gk-d-07sp.webp",
+      "chips": ["Sets from <b>$34.99</b>", "GK&#8209;501D7SP <b>4.81</b> (212)"]
+    },
+    {
+      "id": "3-fit-checklist",
+      "kicker": "Before you order",
+      "title": "Will Guyker parts fit your guitar?",
+      "titleSize": 58,
+      "pinTitleSize": 64,
+      "image": "/assets/img/products/guyker-ckb003.webp",
+      "chips": ["Knobs: <b>6</b> vs <b>6.35 mm</b>", "Neck screws rated <b>3.29</b>"]
+    },
+    {
+      "id": "4-lp-sg-bridges",
+      "kicker": "LP and SG-style guitars",
+      "title": "Which Guyker bridge or tremolo?",
+      "titleSize": 58,
+      "pinTitleSize": 64,
+      "image": "/assets/img/products/guyker-gm85.webp",
+      "chips": ["Bridge sets from <b>$23.49</b>", "Check <b>M8</b> studs"]
+    }
+  ]
+}
