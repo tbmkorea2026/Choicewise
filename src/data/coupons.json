@@ -310,5 +310,13 @@
     "terms": "Saguaro Spain/EU store (es.saguaro.com, prices in euros). May not apply to every item or stack with other discounts.",
     "expires": "",
     "verified": "2026-12-15"
+  },
+  {
+    "store": "guyker.com",
+    "code": "TRUNGTRAN",
+    "discount": "10% off",
+    "terms": "",
+    "expires": "",
+    "verified": "2026-12-16"
   }
 ]
