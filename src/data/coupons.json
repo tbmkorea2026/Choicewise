@@ -302,5 +302,13 @@
     "terms": "May not apply to every item or stack with other discounts.",
     "expires": "",
     "verified": "2026-12-14"
+  },
+  {
+    "store": "es.saguaro.com",
+    "code": "win88",
+    "discount": "10% off",
+    "terms": "Saguaro Spain/EU store (es.saguaro.com, prices in euros). May not apply to every item or stack with other discounts.",
+    "expires": "",
+    "verified": "2026-12-15"
   }
 ]
