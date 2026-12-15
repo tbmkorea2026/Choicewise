@@ -1,0 +1,41 @@
+{
+  "slug": "anbernic",
+  "posts": [
+    {
+      "id": "1-brand-review",
+      "kicker": "Brand review · 6.0/10",
+      "title": "Anbernic: great handhelds, weak after&#8209;sales",
+      "titleSize": 54,
+      "pinTitleSize": 60,
+      "image": "/assets/img/products/anbernic-rg-ds.webp",
+      "chips": ["From <b>$36.99</b>", "Trustpilot <b>2.1</b> (44)"]
+    },
+    {
+      "id": "2-dual-screen",
+      "kicker": "Dual-screen showdown",
+      "title": "RG&nbsp;DS vs RG&nbsp;DS&nbsp;Plus vs RG&nbsp;DDS",
+      "titleSize": 56,
+      "pinTitleSize": 62,
+      "image": "/assets/img/products/anbernic-rg-ds-plus.webp",
+      "chips": ["<b>$94.99</b> to <b>$364.99</b>", "Android or Linux"]
+    },
+    {
+      "id": "3-budget",
+      "kicker": "Under $70",
+      "title": "Best cheap Anbernic handheld?",
+      "titleSize": 58,
+      "pinTitleSize": 64,
+      "image": "/assets/img/products/anbernic-rg34xx.webp",
+      "chips": ["5 models compared", "RG&nbsp;34XX <b>4.90</b> (115)"]
+    },
+    {
+      "id": "4-vs-jsaux",
+      "kicker": "Store vs store",
+      "title": "Anbernic vs JSAUX: which store is safer?",
+      "titleSize": 56,
+      "pinTitleSize": 62,
+      "image": "/assets/img/products/anbernic-rg-sp.webp",
+      "chips": ["Trustpilot <b>2.1</b> vs <b>4.9</b>", "Returns compared"]
+    }
+  ]
+}
