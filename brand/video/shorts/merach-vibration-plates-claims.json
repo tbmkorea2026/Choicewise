@@ -1,0 +1,56 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "youtube": {
+    "title": "Merach Vibration Plates: Claims vs Facts #shorts",
+    "description": "Merach's best-selling vibration plates (CV30 Pro, CV40, CV30, V42 EMS): what the specs really say, which health claims have no sources, and which plate to buy. Full article: https://wisechoicekr.com/best/merach-vibration-plates-claims-checked/\n\nPrices from Merach's store at the time of writing (December 2026). Based on published specs and store info, not hands-on testing. Not medical advice: talk to a doctor before using a vibration plate if you have a health condition.\n\nDisclosure: links may be affiliate links; we may earn a commission at no extra cost to you.\n\nNarrated with an AI voice.\n\n#merach #vibrationplate #homegym #fitnessgear #homeworkout"
+  },
+  "scenes": [
+    {
+      "kicker": "Claims checked",
+      "title": "Merach vibration plates: <span style=\"color:#f5a524\">hype or help?</span>",
+      "images": ["/assets/img/products/merach-cv30-pro.webp", "/assets/img/products/merach-cv40.webp"],
+      "labels": ["$119.99", "$169.99"],
+      "say": "Merach vibration plates promise fat burn and lymphatic drainage. Here's what's actually backed up."
+    },
+    {
+      "kicker": "The facts",
+      "title": "Specs you can compare",
+      "bullets": ["CV30 Pro: up to <b>50 Hz</b>, 400 lb", "CV40: <b>13 mm</b> amplitude, 440 lb", "CV30 slim: <b>$99.99</b>"],
+      "images": ["/assets/img/products/merach-cv40.webp"],
+      "say": "The hardware specs are concrete. The CV30 Pro goes up to fifty vibrations per second, the CV40 has thirteen millimetre amplitude and holds four hundred forty pounds, and the slim CV30 costs ninety nine ninety nine."
+    },
+    {
+      "kicker": "The claims",
+      "tone": "warn",
+      "title": "No sources on the page",
+      "bullets": ["\"Weight loss\", \"fat burn\"", "\"Lymphatic drainage\"", "\"Relieves joint and back pain\""],
+      "images": ["/assets/img/products/merach-v42-ems.webp"],
+      "say": "The health claims are different. Weight loss, lymphatic drainage and pain relief appear on the pages with no studies or figures behind them. Treat them as marketing."
+    },
+    {
+      "kicker": "Safety first",
+      "tone": "warn",
+      "title": "Check with your doctor",
+      "bullets": ["Pregnancy, heart issues, high blood pressure", "Use EMS mode seated", "Stop if it feels wrong"],
+      "images": ["/assets/img/products/merach-cv30.webp"],
+      "say": "Merach's own pages say talk to a doctor first if you have a health condition, like pregnancy, heart problems or high blood pressure."
+    },
+    {
+      "kicker": "Which one",
+      "title": "Pick by need",
+      "bullets": ["Most people: <b>CV30 Pro</b>", "More power, 440 lb: <b>CV40</b>", "Small space: <b>CV30 slim</b>"],
+      "images": ["/assets/img/products/merach-cv30-pro.webp"],
+      "say": "For most people, the CV30 Pro is the best seller and the sensible default. Want more power and capacity? The CV40. Short on space? The slim CV30."
+    },
+    {
+      "kicker": "Verdict",
+      "title": "Buy it for the <span style=\"color:#f5a524\">shake</span>, not the&nbsp;promises",
+      "titleSize": 70,
+      "images": ["/assets/img/products/merach-cv30-pro.webp", "/assets/img/products/merach-cv40.webp"],
+      "url": "CLAIMS CHECKED · WISECHOICEKR.COM",
+      "say": "Buy a plate for what it does physically, not for promised fat loss. Full breakdown on WiseChoice K R dot com.",
+      "pause": 1.2
+    }
+  ]
+}
