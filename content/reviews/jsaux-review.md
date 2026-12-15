@@ -101,7 +101,7 @@ Choosing a dock? See [which JSAUX dock to buy](/best/which-jsaux-dock-to-buy/). 
 
 ## JSAUX vs GeekShare for Switch 2
 
-We also review GeekShare, known for cute Switch accessories. Compare the two in [JSAUX vs GeekShare](/best/jsaux-vs-geekshare-switch-2-accessories/).
+We also review GeekShare, known for cute Switch accessories. Compare the two in [JSAUX vs GeekShare](/best/jsaux-vs-geekshare-switch-2-accessories/). Shopping for the handheld itself? See [Anbernic vs JSAUX](/best/anbernic-vs-jsaux/) for how JSAUX compares with the retro-handheld maker Anbernic.
 
 ## The bottom line
 
