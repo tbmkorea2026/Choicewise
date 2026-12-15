@@ -1,0 +1,41 @@
+{
+  "slug": "saguaro",
+  "posts": [
+    {
+      "id": "1-brand-review",
+      "kicker": "Brand review · 7.2/10",
+      "title": "Saguaro barefoot shoes: cheap, popular, worth&nbsp;it?",
+      "titleSize": 54,
+      "pinTitleSize": 60,
+      "image": "/assets/img/products/saguaro-smart-2.webp",
+      "chips": ["From <b>€45.99</b>", "Code <b>win88</b> −10%"]
+    },
+    {
+      "id": "2-sneakers",
+      "kicker": "Best sellers compared",
+      "title": "Smart&nbsp;II vs Roam&nbsp;I vs Fast&nbsp;I",
+      "titleSize": 60,
+      "pinTitleSize": 66,
+      "image": "/assets/img/products/saguaro-roam-1.webp",
+      "chips": ["Soles <b>3–6 mm</b>", "<b>4.7</b> from 3,655"]
+    },
+    {
+      "id": "3-winter-boots",
+      "kicker": "Winter barefoot",
+      "title": "Will&nbsp;II vs Rover&nbsp;I: which winter shoe?",
+      "titleSize": 56,
+      "pinTitleSize": 62,
+      "image": "/assets/img/products/saguaro-will-2.webp",
+      "chips": ["Lined, rated to <b>−15°C</b>", "From <b>€46.99</b>"]
+    },
+    {
+      "id": "4-kids",
+      "kicker": "For parents",
+      "title": "Saguaro kids' barefoot shoes: which&nbsp;pair?",
+      "titleSize": 54,
+      "pinTitleSize": 60,
+      "image": "/assets/img/products/saguaro-kids-active-pro-2.webp",
+      "chips": ["From <b>€44.99</b>", "School · play · winter"]
+    }
+  ]
+}
