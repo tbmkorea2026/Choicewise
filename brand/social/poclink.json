@@ -1,0 +1,41 @@
+{
+  "slug": "poclink",
+  "posts": [
+    {
+      "id": "1-brand-review",
+      "kicker": "Brand review · 5.5/10",
+      "title": "Poclink 4G radios: real range, shaky store",
+      "titleSize": 56,
+      "pinTitleSize": 62,
+      "image": "/assets/img/products/poclink-poc-1-pro.webp",
+      "chips": ["Store <b>4.73</b> vs Trustpilot <b>3.0</b>", "Pairs from <b>$259</b>"]
+    },
+    {
+      "id": "2-models",
+      "kicker": "4 models compared",
+      "title": "POC&#8209;1 Lite vs Pro vs Ultra vs Titan",
+      "titleSize": 56,
+      "pinTitleSize": 62,
+      "image": "/assets/img/products/poclink-poc-1-ultra.webp",
+      "chips": ["Ultra works with <b>no signal</b>", "Lite: <b>10&#8209;day</b> standby"]
+    },
+    {
+      "id": "3-real-cost",
+      "kicker": "Before you pay",
+      "title": "What a Poclink really costs",
+      "titleSize": 60,
+      "pinTitleSize": 66,
+      "image": "/assets/img/products/poclink-poc-1-lite.webp",
+      "chips": ["Then <b>$29</b>/year per SIM", "Lifetime pays off at <b>~4.7 yrs</b>"]
+    },
+    {
+      "id": "4-range-check",
+      "kicker": "Claim check",
+      "title": "“Unlimited range”? Only with signal",
+      "titleSize": 56,
+      "pinTitleSize": 62,
+      "image": "/assets/img/products/poclink-poc-2-titan.webp",
+      "chips": ["Standard plan: <b>84</b> countries", "Starlink = <b>Wi&#8209;Fi</b> only"]
+    }
+  ]
+}
