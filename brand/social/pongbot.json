@@ -1,0 +1,41 @@
+{
+  "slug": "pongbot",
+  "posts": [
+    {
+      "id": "1-brand-review",
+      "kicker": "Brand review · 6.0/10",
+      "title": "Pongbot: clever ball machines, shaky delivery",
+      "titleSize": 56,
+      "pinTitleSize": 62,
+      "image": "/assets/img/products/pongbot-pace-s-pro.webp",
+      "chips": ["Store <b>4.8</b> vs Trustpilot <b>2.6</b>", "Robots from <b>$319.99</b>"]
+    },
+    {
+      "id": "2-table-tennis",
+      "kicker": "Ping pong robots",
+      "title": "Which Pongbot table tennis robot?",
+      "titleSize": 58,
+      "pinTitleSize": 64,
+      "image": "/assets/img/products/pongbot-nova-s-pro.webp",
+      "chips": ["Nova S Pro: <b>$319.99</b>", "Catch net from <b>Omni</b> up"]
+    },
+    {
+      "id": "3-pace",
+      "kicker": "Tennis ball machines",
+      "title": "Pace S vs Pace S Pro: worth $100&nbsp;more?",
+      "titleSize": 56,
+      "pinTitleSize": 62,
+      "image": "/assets/img/products/pongbot-pace-s.webp",
+      "chips": ["Same <b>80 mph</b> launcher", "Pro: <b>564+</b> drills"]
+    },
+    {
+      "id": "4-aura",
+      "kicker": "Before you pre-order",
+      "title": "Pongbot Aura: 7 checks first",
+      "titleSize": 60,
+      "pinTitleSize": 66,
+      "image": "/assets/img/products/pongbot-aura.webp",
+      "chips": ["Extra sport: <b>$129.99</b> each", "Delays of <b>months</b> reported"]
+    }
+  ]
+}
