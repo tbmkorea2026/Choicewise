@@ -1,0 +1,41 @@
+{
+  "slug": "imolove",
+  "posts": [
+    {
+      "id": "1-brand-review",
+      "kicker": "Brand review · 6.2/10",
+      "title": "IMOLOVE: big sparkle, but the plating can fade",
+      "titleSize": 56,
+      "pinTitleSize": 62,
+      "image": "/assets/img/products/imolove-pave-ring.webp",
+      "chips": ["Moissanite rings from <b>$39.99</b>", "Code <b>win88</b>: 10% off"]
+    },
+    {
+      "id": "2-which-ring",
+      "kicker": "Moissanite ring guide",
+      "title": "Which IMOLOVE ring should you buy?",
+      "titleSize": 58,
+      "pinTitleSize": 64,
+      "image": "/assets/img/products/imolove-solitaire-ring.webp",
+      "chips": ["Solitaire from <b>$51.99</b>", "Code <b>win88</b>: 10% off"]
+    },
+    {
+      "id": "3-tarnish",
+      "kicker": "Claim check",
+      "title": "Does IMOLOVE jewelry tarnish?",
+      "titleSize": 60,
+      "pinTitleSize": 66,
+      "image": "/assets/img/products/imolove-half-eternity-band.webp",
+      "chips": ["Stone: <b>no</b>", "Plated metal: <b>it can</b>"]
+    },
+    {
+      "id": "4-vs-evry",
+      "kicker": "Brand vs brand",
+      "title": "IMOLOVE vs EVRY Jewels: $26 or $6 sparkle?",
+      "titleSize": 56,
+      "pinTitleSize": 62,
+      "image": "/assets/img/products/imolove-stud-earrings.webp",
+      "chips": ["<b>Moissanite</b> vs <b>CZ</b>", "Returns: <b>30 days</b> vs <b>none</b>"]
+    }
+  ]
+}
