@@ -118,7 +118,7 @@ $26 studs or $6 huggies? 💎
 🔹 EVRY: CZ, all sales final
 👉 One pair to keep: IMOLOVE
 👉 Fun and colour: EVRY
-💸 win88 / TRANTRUNG
+💸 Codes: win88 / TRANTRUNG
 Compare: link in bio 🔗
 .
 #imolove #evryjewels #moissanite #cubiczirconia #studearrings #huggieearrings #affordablejewelry #jewelryhaul #giftsforher #everydayjewelry #wisechoicekr
