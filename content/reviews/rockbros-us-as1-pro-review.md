@@ -115,4 +115,4 @@ The AS110 page mixes in AS1 text and specs, so treat its figures with caution. S
 
 ## The bottom line
 
-The AS1 Pro brings the features that make a mini electric pump easy to use (presets, auto stop, a screen) in a 124 g package. Its battery is small, so treat it as a ride-saver rather than a garage pump. Our verdict: **7.6/10**.
+The AS1 Pro brings the features that make a mini electric pump easy to use (presets, auto stop, a screen) in a 124 g package. Its battery is small, so treat it as a ride-saver rather than a garage pump. Our verdict: **7.6/10**. Considering a cheaper rival? See [OutdoorMaster CHEETAH vs AS1 Pro](/best/outdoormaster-cheetah-vs-rockbros-as1-pro/).
