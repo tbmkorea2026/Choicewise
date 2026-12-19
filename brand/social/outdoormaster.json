@@ -1,0 +1,41 @@
+{
+  "slug": "outdoormaster",
+  "posts": [
+    {
+      "id": "1-brand-review",
+      "kicker": "Brand review · 7.4/10",
+      "title": "OutdoorMaster: great value, uneven support",
+      "titleSize": 56,
+      "pinTitleSize": 62,
+      "image": "/assets/img/products/outdoormaster-pro-goggles.webp",
+      "chips": ["Trustpilot <b>4.2</b>", "Code <b>PARK10</b>: 10% off"]
+    },
+    {
+      "id": "2-goggles",
+      "kicker": "Ski goggle guide",
+      "title": "Sun, cloud or storm: which ski goggles?",
+      "titleSize": 58,
+      "pinTitleSize": 64,
+      "image": "/assets/img/products/outdoormaster-pro-bundle.webp",
+      "chips": ["Two lenses: <b>$69.99</b>", "Code <b>PARK10</b>: 10% off"]
+    },
+    {
+      "id": "3-shark",
+      "kicker": "Paddle board pumps",
+      "title": "SHARK II vs SHARK&nbsp;3 vs 3&nbsp;Mini",
+      "titleSize": 60,
+      "pinTitleSize": 66,
+      "image": "/assets/img/products/outdoormaster-shark-3.webp",
+      "chips": ["Car power: <b>$109.99</b>", "Cordless: about <b>$180</b>"]
+    },
+    {
+      "id": "4-bike-pump",
+      "kicker": "Pocket bike pumps",
+      "title": "CHEETAH vs ROCKBROS AS1&nbsp;Pro",
+      "titleSize": 60,
+      "pinTitleSize": 66,
+      "image": "/assets/img/products/outdoormaster-cheetah.webp",
+      "chips": ["<b>$59.99</b> vs <b>$89.99</b>", "Both <b>120 PSI</b>"]
+    }
+  ]
+}
