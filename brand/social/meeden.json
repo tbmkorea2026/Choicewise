@@ -1,0 +1,41 @@
+{
+  "slug": "meeden",
+  "posts": [
+    {
+      "id": "1-brand-review",
+      "kicker": "Store review · 6.9/10",
+      "title": "MEEDEN: great easels, patchy support",
+      "titleSize": 60,
+      "pinTitleSize": 66,
+      "image": "/assets/img/products/meeden-dhj-3.webp",
+      "chips": ["Easels rated <b>4.7+</b>", "Trustpilot <b>3.6</b>"]
+    },
+    {
+      "id": "2-easels",
+      "kicker": "Easel chooser",
+      "title": "Measure your ceiling before buying an easel",
+      "titleSize": 58,
+      "pinTitleSize": 64,
+      "image": "/assets/img/products/meeden-w14.webp",
+      "chips": ["From <b>$49.95</b>", "Canvases to <b>82 in</b>"]
+    },
+    {
+      "id": "3-carts",
+      "kicker": "W13 vs W13H",
+      "title": "Art cart: open shelves or drawers?",
+      "titleSize": 60,
+      "pinTitleSize": 66,
+      "image": "/assets/img/products/meeden-w13h.webp",
+      "chips": ["W13 <b>$169.95</b>", "W13H <b>$399.95</b>"]
+    },
+    {
+      "id": "4-sets",
+      "kicker": "Gift for artists",
+      "title": "What’s really in a 141-piece art set?",
+      "titleSize": 60,
+      "pinTitleSize": 66,
+      "image": "/assets/img/products/meeden-141-set.webp",
+      "chips": ["<b>96</b> paint tubes", "Only <b>6</b> canvases"]
+    }
+  ]
+}
