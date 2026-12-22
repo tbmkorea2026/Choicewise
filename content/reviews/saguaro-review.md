@@ -64,7 +64,7 @@ faqs:
 
 ## Overview
 
-Saguaro sells budget barefoot shoes: wide toe box, zero drop (heel and toes at the same height) and thin, flexible soles. This review covers the **Spanish/EU store, es.saguaro.com**, which is in Spanish and priced in euros; the US store (saguaro.com) is a separate shop with its own prices and policies.
+Saguaro sells budget barefoot shoes: wide toe box, zero drop (heel and toes at the same height) and thin, flexible soles. This review covers the **Spanish/EU store, es.saguaro.com**, which is in Spanish and priced in euros; the US store (saguaro.com) is a separate shop with its own prices and policies, covered in our [Saguaro US store review](/reviews/saguaro-us-store-review/).
 
 We haven't worn Saguaro shoes. This review is based on the store's listings and policies, its on-site ratings (from the Loox review app), and Trustpilot, all checked in December 2026.
 
