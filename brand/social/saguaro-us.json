@@ -1,0 +1,41 @@
+{
+  "slug": "saguaro-us",
+  "posts": [
+    {
+      "id": "1-brand-review",
+      "kicker": "US store review · 7.6/10",
+      "title": "Saguaro barefoot shoes: worth the wait?",
+      "titleSize": 58,
+      "pinTitleSize": 64,
+      "image": "/assets/img/products/saguaro-us-active-2-pro.webp",
+      "chips": ["Trustpilot <b>4.4</b>", "First exchange <b>free</b>"]
+    },
+    {
+      "id": "2-pro-shoes",
+      "kicker": "Pick by activity",
+      "title": "Gym, walking or all day? 4 barefoot shoes",
+      "titleSize": 58,
+      "pinTitleSize": 64,
+      "image": "/assets/img/products/saguaro-us-fast-1-pro.webp",
+      "chips": ["From <b>$55.99</b>", "Rated <b>4.5–4.7</b>"]
+    },
+    {
+      "id": "3-office",
+      "kicker": "Work-friendly",
+      "title": "Barefoot shoes you can wear to work",
+      "titleSize": 60,
+      "pinTitleSize": 66,
+      "image": "/assets/img/products/saguaro-us-noble-2.webp",
+      "chips": ["From <b>$55.99</b>", "Wide toe box"]
+    },
+    {
+      "id": "4-sizing",
+      "kicker": "Before you buy",
+      "title": "Saguaro sizing: measure this first",
+      "titleSize": 60,
+      "pinTitleSize": 66,
+      "image": "/assets/img/products/saguaro-us-roam-1.webp",
+      "chips": ["<b>5-minute</b> checklist", "First exchange <b>free</b>"]
+    }
+  ]
+}
