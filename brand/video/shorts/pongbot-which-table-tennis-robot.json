@@ -1,0 +1,56 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "youtube": {
+    "title": "Which Pongbot Table Tennis Robot? $320 vs $1,600 #shorts",
+    "description": "Four Pongbot ping pong robots compared by player and table: Nova S Pro ($319.99), Omni S Plus ($899.99), Omni S Pro ($1,249.99) and Halo S Pro ($1,599.99). Full guide: https://wisechoicekr.com/best/which-pongbot-table-tennis-robot-to-buy/\n\nPrices from Pongbot's store at the time of writing (December 2026). Based on published specs, policies and buyer reviews, not hands-on testing.\n\nDisclosure: links may be affiliate links; we may earn a commission at no extra cost to you.\n\nNarrated with an AI voice.\n\n#pongbot #tabletennis #pingpong #tabletennisrobot #tabletennistraining"
+  },
+  "scenes": [
+    {
+      "kicker": "Table tennis robots",
+      "title": "<span style=\"color:#f5a524\">$320</span> or <span style=\"color:#f5a524\">$1,600</span> robot?",
+      "images": ["/assets/img/products/pongbot-nova-s-pro.webp", "/assets/img/products/pongbot-halo-s-pro.webp"],
+      "labels": ["Nova S Pro", "Halo S Pro"],
+      "say": "Pongbot sells four table tennis robots, from three hundred twenty dollars to sixteen hundred. Which one fits you?"
+    },
+    {
+      "kicker": "Nova S Pro · $319.99",
+      "title": "Home players and kids",
+      "bullets": ["Sits on the table, fits a backpack", "<b>264+</b> preset drills", "Catch net costs extra"],
+      "images": ["/assets/img/products/pongbot-nova-s-pro.webp"],
+      "say": "The Nova S Pro sits on your table and fits in a backpack. You get over two hundred sixty preset drills, but the catch net costs extra."
+    },
+    {
+      "kicker": "Omni S Plus $899.99 · Pro $1,249.99",
+      "title": "Clamp on, net included",
+      "bullets": ["Plus: <b>198+</b> preset drills", "Pro: <b>522+</b> drills, more spin control", "Net returns the balls"],
+      "images": ["/assets/img/products/pongbot-omni-s-plus.webp", "/assets/img/products/pongbot-omni-s-pro.webp"],
+      "labels": ["Omni S Plus", "Omni S Pro"],
+      "say": "The two Omni models clamp to the table and include a catch net. The Plus actually has fewer drills than the Nova. The Pro has over five hundred."
+    },
+    {
+      "kicker": "Halo S Pro · $1,599.99",
+      "title": "Made for clubs",
+      "bullets": ["Stands on the floor", "<b>702+</b> preset drills", "Needs space behind the table"],
+      "images": ["/assets/img/products/pongbot-halo-s-pro.webp"],
+      "say": "The Halo S Pro stands on the floor, so there's nothing to clamp. It has over seven hundred drills, but needs space behind the table."
+    },
+    {
+      "kicker": "Before you buy",
+      "tone": "warn",
+      "title": "Check the store's risks",
+      "bullets": ["Trustpilot: <b>2.6</b> and <b>1.7</b> on its two stores", "Not faulty? You pay return shipping", "Omni: check under your table edge"],
+      "images": ["/assets/img/products/pongbot-omni-s-pro.webp"],
+      "say": "Heads up. Pongbot's stores score low on Trustpilot, and you pay return shipping unless it's faulty. For an Omni, check under your table edge first."
+    },
+    {
+      "kicker": "Verdict",
+      "title": "Home → <span style=\"color:#f5a524\">Nova&nbsp;S&nbsp;Pro</span><br>League → <span style=\"color:#f5a524\">Omni&nbsp;S&nbsp;Pro</span><br>Club → <span style=\"color:#f5a524\">Halo&nbsp;S&nbsp;Pro</span>",
+      "titleSize": 68,
+      "images": ["/assets/img/products/pongbot-nova-s-pro.webp", "/assets/img/products/pongbot-omni-s-pro.webp"],
+      "url": "FULL GUIDE · WISECHOICEKR.COM",
+      "say": "Home player? Nova S Pro. League player? Omni S Pro. Club? Halo S Pro. Full guide on WiseChoice K R dot com.",
+      "pause": 1.2
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "youtube": {
+    "title": "Pongbot Aura: 3 Things to Know Before You Pre-Order #shorts",
+    "description": "Pongbot Aura feeds tennis, pickleball and padel balls, but it's a pre-order. Check delivery reports, sport unlock costs and return rules first. Full checklist: https://wisechoicekr.com/best/pongbot-aura-before-you-preorder-checklist/\n\nPrices from Pongbot's store at the time of writing (December 2026). Based on published specs, policies and Trustpilot reviews, not hands-on testing.\n\nDisclosure: links may be affiliate links; we may earn a commission at no extra cost to you.\n\nNarrated with an AI voice.\n\n#pongbot #tennis #pickleball #padel #ballmachine"
+  },
+  "scenes": [
+    {
+      "kicker": "Before you pre-order",
+      "title": "Pongbot <span style=\"color:#f5a524\">Aura</span>: 3 checks first",
+      "bullets": ["Tennis, pickleball and padel", "Light: <b>8.9 kg</b>", "From <b>$749.99</b>"],
+      "images": ["/assets/img/products/pongbot-aura.webp"],
+      "say": "One light ball machine for tennis, pickleball and padel. Pongbot's Aura sounds great, but check three things before you pre-order."
+    },
+    {
+      "kicker": "1 · Delivery",
+      "tone": "warn",
+      "title": "2 weeks, or months?",
+      "bullets": ["Pongbot says: ships in about <b>2 weeks</b>", "Some August 2026 buyers waited <b>3–4 months</b>", "Some orders were cancelled"],
+      "images": ["/assets/img/products/pongbot-aura.webp"],
+      "say": "One, delivery. Pongbot says about two weeks. But on Trustpilot, some buyers who ordered in August report waiting three to four months."
+    },
+    {
+      "kicker": "2 · Sports",
+      "title": "The base model unlocks one sport",
+      "bullets": ["Each extra sport: <b>$129.99</b>", "Aura 3-in-1: <b>$799.99</b>", "Only <b>$50</b> more than the base Aura"],
+      "images": ["/assets/img/products/pongbot-aura.webp"],
+      "say": "Two, sports. The base Aura unlocks only one. Each extra sport costs a hundred thirty dollars, while the three in one version is just fifty dollars more."
+    },
+    {
+      "kicker": "3 · Returns and warranty",
+      "tone": "warn",
+      "title": "Get the terms in writing",
+      "bullets": ["Not faulty? You pay return shipping", "It may go back to Shanghai", "No Aura warranty document found"],
+      "images": ["/assets/img/products/pongbot-aura.webp"],
+      "say": "Three, returns. If it isn't faulty, you pay to ship it back, possibly to Shanghai. And we found no warranty document for Aura, so ask first."
+    },
+    {
+      "kicker": "Verdict",
+      "title": "Tennis only → <span style=\"color:#f5a524\">Pace&nbsp;S&nbsp;Pro</span><br>Can wait → <span style=\"color:#f5a524\">Aura&nbsp;3&#8209;in&#8209;1</span>",
+      "titleSize": 70,
+      "images": ["/assets/img/products/pongbot-pace-s-pro.webp", "/assets/img/products/pongbot-aura.webp"],
+      "labels": ["$1,299.99", "$799.99"],
+      "url": "CHECKLIST · WISECHOICEKR.COM",
+      "say": "Only play tennis? Look at the Pace S Pro. Want several sports and can wait? Get the three in one, and pay by card or PayPal. Full checklist on WiseChoice K R dot com.",
+      "pause": 1.2
+    }
+  ]
+}
