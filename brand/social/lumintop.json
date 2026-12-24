@@ -1,0 +1,9 @@
+{
+  "slug": "lumintop",
+  "posts": [
+    {"id": "1-brand-review", "kicker": "Store review · 7.3/10", "title": "Great little lights, muddled small print", "titleSize": 62, "pinTitleSize": 68, "image": "/assets/img/products/lumintop-w3.webp", "chips": ["<b>368</b> reviews read", "Returns: <b>14 or 30</b> days?"]},
+    {"id": "2-gt-nano", "kicker": "Claim check · 7.7/10", "title": "Can a 30 g light reach 405 meters?", "titleSize": 62, "pinTitleSize": 68, "image": "/assets/img/products/lumintop-gt-nano.webp", "chips": ["From <b>$29.95</b>", "720 lumens for <b>1 minute</b>"]},
+    {"id": "3-lep-vs-led", "kicker": "LEP vs LED", "title": "What a white-laser flashlight can't do", "titleSize": 62, "pinTitleSize": 68, "image": "/assets/img/products/lumintop-thor3.webp", "chips": ["LEP: <b>2,500 m</b>", "LED: <b>5,600</b> lumens"]},
+    {"id": "4-thor-mini-vs-w3", "kicker": "Thor Mini vs W3 Mini", "title": "Is a second beam worth $6?", "titleSize": 66, "pinTitleSize": 72, "image": "/assets/img/products/lumintop-thor-mini.webp", "chips": ["Both rated <b>700 m</b>", "W3 adds a <b>floodlight</b>"]}
+  ]
+}
