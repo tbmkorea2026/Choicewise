@@ -1,0 +1,55 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "youtube": {
+    "title": "SHARK II vs SHARK 3 vs Mini: Best SUP Pump? #shorts",
+    "description": "Three OutdoorMaster electric paddle board pumps compared: SHARK II ($109.99, 12V), SHARK 3 ($179.99, cordless) and SHARK 3 Mini ($179, cordless). Full comparison: https://wisechoicekr.com/best/outdoormaster-shark-ii-vs-shark-3-vs-shark-3-mini/\n\nCode PARK10 takes 10% off at OutdoorMaster at the time of writing.\n\nPrices from OutdoorMaster's store at the time of writing (December 2026). Based on published specs, policies and buyer reviews, not hands-on testing.\n\nDisclosure: links may be affiliate links; we may earn a commission at no extra cost to you.\n\nNarrated with an AI voice.\n\n#paddleboard #suppump #paddleboarding #outdoormaster #sup"
+  },
+  "scenes": [
+    {
+      "kicker": "Paddle board pumps",
+      "title": "Is cordless worth <span style=\"color:#f5a524\">$70</span> more?",
+      "images": ["/assets/img/products/outdoormaster-shark-ii.webp", "/assets/img/products/outdoormaster-shark-3.webp"],
+      "labels": ["SHARK II · 12V", "SHARK 3 · cordless"],
+      "say": "Tired of pumping your paddle board by hand? OutdoorMaster has three electric pumps. The right one depends on where you park."
+    },
+    {
+      "kicker": "SHARK II · $109.99",
+      "title": "Pump next to your car",
+      "bullets": ["Plugs into a <b>12V</b> car socket", "About 9 minutes per board", "Rated <b>4.57</b> from 841 reviews"],
+      "images": ["/assets/img/products/outdoormaster-shark-ii.webp"],
+      "say": "The Shark Two is the best seller. It plugs into your car, and fills a standard board in about nine minutes. But there's no battery."
+    },
+    {
+      "kicker": "SHARK 3 · $179.99",
+      "title": "Fast, for a whole group",
+      "bullets": ["Battery or 12V power", "About <b>3–4 minutes</b> per board", "Heavy: 6.4 lb"],
+      "images": ["/assets/img/products/outdoormaster-shark-3.webp"],
+      "say": "The Shark Three is cordless, and fills a board in three to four minutes on battery. The catch? It's big, and weighs over six pounds."
+    },
+    {
+      "kicker": "SHARK 3 Mini · $179",
+      "title": "Easier to carry",
+      "bullets": ["About half the size", "About 5 minutes per board", "Carry bag costs <b>$15.99</b> extra"],
+      "images": ["/assets/img/products/outdoormaster-shark-3-mini.webp"],
+      "say": "The Shark Three Mini is about half the size, at almost the same price. It takes around five minutes, but the carry bag costs extra."
+    },
+    {
+      "kicker": "Before your first trip",
+      "tone": "warn",
+      "title": "Test it at home first",
+      "bullets": ["Some buyers report early failures", "Tesla? One SHARK II didn't work", "No original box, no return"],
+      "images": ["/assets/img/products/outdoormaster-shark-ii.webp"],
+      "say": "Heads up. Some buyers report pumps failing early, and one couldn't run the Shark Two from a Tesla. Test yours at home, and keep the box for returns."
+    },
+    {
+      "kicker": "Verdict",
+      "title": "By the car → <span style=\"color:#f5a524\">SHARK&nbsp;II</span><br>Walk&#8209;in → <span style=\"color:#f5a524\">3&nbsp;Mini</span><br>Group → <span style=\"color:#f5a524\">SHARK&nbsp;3</span>",
+      "titleSize": 72,
+      "images": ["/assets/img/products/outdoormaster-shark-ii.webp", "/assets/img/products/outdoormaster-shark-3-mini.webp"],
+      "url": "CODE PARK10 · WISECHOICEKR.COM",
+      "say": "By the car? Shark Two. Walking in? The Mini. A group? Shark Three. Code PARK ten takes ten percent off. More on WiseChoice K R dot com.",
+      "pause": 1.2
+    }
+  ]
+}

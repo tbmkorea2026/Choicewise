@@ -1,0 +1,57 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "youtube": {
+    "title": "Best Ski Goggle Lens for Sun, Cloud or Snow? #shorts",
+    "description": "Four OutdoorMaster ski goggles matched to the weather: PRO with spare lens ($69.99), PRO Photochromic ($69.99), ULTRA ($99.99) and FALCON Dual ZEISS ($179.99). Full guide with a plain-English VLT lens chart: https://wisechoicekr.com/best/outdoormaster-ski-goggles-by-weather/\n\nCode PARK10 takes 10% off at OutdoorMaster at the time of writing.\n\nPrices from OutdoorMaster's store at the time of writing (December 2026). Based on published specs, policies and buyer reviews, not hands-on testing.\n\nDisclosure: links may be affiliate links; we may earn a commission at no extra cost to you.\n\nNarrated with an AI voice.\n\n#skigoggles #skiing #snowboarding #outdoormaster #skigear"
+  },
+  "scenes": [
+    {
+      "kicker": "Ski goggles",
+      "title": "Wrong lens, <span style=\"color:#f5a524\">ruined</span> ski day",
+      "images": ["/assets/img/products/outdoormaster-pro-bundle.webp", "/assets/img/products/outdoormaster-ultra-goggles.webp"],
+      "labels": ["PRO + spare lens", "ULTRA"],
+      "say": "The best looking ski goggles can leave you guessing in fog. The lens matters more than the model."
+    },
+    {
+      "kicker": "Learn one number: VLT",
+      "title": "How much light gets in",
+      "bullets": ["Bright sun: about <b>5–18%</b>", "Cloudy: about <b>20–45%</b>", "Snowfall, flat light: <b>50–90%</b>"],
+      "images": ["/assets/img/products/outdoormaster-pro-goggles.webp"],
+      "say": "Look for V L T, the share of light that gets through. Go low for bright sun, twenty to forty-five percent for cloud, and fifty or more for snowfall."
+    },
+    {
+      "kicker": "Both $69.99",
+      "title": "Two lenses, or one that adapts",
+      "bullets": ["PRO bundle: dark lens + storm lens", "Photochromic: tint changes itself", "Bundle rated <b>4.47</b> from 715 reviews"],
+      "images": ["/assets/img/products/outdoormaster-pro-bundle.webp", "/assets/img/products/outdoormaster-pro-photochromic.webp"],
+      "labels": ["PRO bundle", "Photochromic"],
+      "say": "At seventy dollars, OutdoorMaster gives you a choice. The Pro bundle has two magnetic lenses. The photochromic Pro has one lens that changes tint by itself."
+    },
+    {
+      "kicker": "ULTRA $99.99 · FALCON $179.99",
+      "title": "Pay more for the view",
+      "bullets": ["ULTRA: wider lens + spare", "FALCON: two ZEISS lenses", "FALCON has only <b>25</b> store reviews"],
+      "images": ["/assets/img/products/outdoormaster-ultra-goggles.webp", "/assets/img/products/outdoormaster-falcon-goggles.webp"],
+      "labels": ["ULTRA", "FALCON"],
+      "say": "The Ultra costs a hundred and adds a wider view. The Falcon has two Zeiss lenses for a hundred eighty, but only twenty-five store reviews."
+    },
+    {
+      "kicker": "Before you hit the slopes",
+      "tone": "warn",
+      "title": "Try them on at home",
+      "bullets": ["Some buyers got the wrong lens", "Fit over glasses is hit or miss", "No original box, no return"],
+      "images": ["/assets/img/products/outdoormaster-pro-goggles.webp"],
+      "say": "Heads up. Some buyers got the wrong lens, and the fit over glasses is hit or miss. Try them at home, and keep the box, or you can't return them."
+    },
+    {
+      "kicker": "Verdict",
+      "title": "Most skiers → <span style=\"color:#f5a524\">PRO&nbsp;bundle</span><br>One lens → <span style=\"color:#f5a524\">Photochromic</span><br>Wide view → <span style=\"color:#f5a524\">ULTRA</span>",
+      "titleSize": 60,
+      "images": ["/assets/img/products/outdoormaster-pro-bundle.webp", "/assets/img/products/outdoormaster-ultra-goggles.webp"],
+      "url": "CODE PARK10 · WISECHOICEKR.COM",
+      "say": "Most skiers should start with the Pro bundle. Code PARK ten takes ten percent off. Full guide on WiseChoice K R dot com.",
+      "pause": 1.2
+    }
+  ]
+}
