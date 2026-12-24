@@ -358,5 +358,13 @@
     "terms": "Not yet tested in our cart; check that the total drops before you pay",
     "expires": "",
     "verified": ""
+  },
+  {
+    "store": "lumintoponline.com",
+    "code": "PARKCHOICE",
+    "discount": "10% off",
+    "terms": "Worked on sale prices in our cart",
+    "expires": "",
+    "verified": "2026-12-25"
   }
 ]
