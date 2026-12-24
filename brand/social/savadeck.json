@@ -1,0 +1,53 @@
+{
+  "slug": "savadeck",
+  "posts": [
+    {
+      "id": "1-brand-review",
+      "kicker": "Store review · 6.4/10",
+      "title": "SAVA bikes: cheap carbon, risky support",
+      "titleSize": 60,
+      "pinTitleSize": 66,
+      "image": "/assets/img/products/sava-a7l.webp",
+      "chips": [
+        "Site says <b>4.5</b>",
+        "Trustpilot <b>3.5</b>"
+      ]
+    },
+    {
+      "id": "2-a7l",
+      "kicker": "A7L vs Pro vs SE",
+      "title": "The cheaper carbon bike has better parts",
+      "titleSize": 60,
+      "pinTitleSize": 66,
+      "image": "/assets/img/products/sava-a7l-pro.webp",
+      "chips": [
+        "A7L <b>$1,699</b>",
+        "A7L Pro from <b>$1,599</b>"
+      ]
+    },
+    {
+      "id": "3-which-bike",
+      "kicker": "Bike chooser",
+      "title": "Road, gravel, trail or folding bike?",
+      "titleSize": 60,
+      "pinTitleSize": 66,
+      "image": "/assets/img/products/sava-gelaro-s6.webp",
+      "chips": [
+        "From <b>$999</b>",
+        "<b>5</b> riding styles"
+      ]
+    },
+    {
+      "id": "4-checklist",
+      "kicker": "Before you buy",
+      "title": "8 checks before buying a bike in a box",
+      "titleSize": 60,
+      "pinTitleSize": 66,
+      "image": "/assets/img/products/sava-ex7-s.webp",
+      "chips": [
+        "<b>14-day</b> returns",
+        "Must be <b>unridden</b>"
+      ]
+    }
+  ]
+}

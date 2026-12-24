@@ -342,5 +342,13 @@
     "terms": "",
     "expires": "",
     "verified": "2026-12-23"
+  },
+  {
+    "store": "savadeck-bike.com",
+    "code": "ParkCH80",
+    "discount": "$80 off",
+    "terms": "Worked on bikes from $1,199 in our cart, not on the $999 EX7-S; doesn't stack with store sales",
+    "expires": "",
+    "verified": "2026-12-24"
   }
 ]
