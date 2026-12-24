@@ -128,3 +128,5 @@ More on the brand in our [THINKCAR review](/reviews/thinkcar-review/).
 {{product 2}}
 
 Have an ATOTO car stereo? Compare its $27.90 OBD2 add-on in [ATOTO add-ons vs THINKCAR and AUTO-VOX](/best/atoto-addons-vs-thinkcar-autovox/).
+
+Weighing THINKCAR against Autel? See [Autel MX900 vs ThinkScan 689BT](/best/autel-mx900-vs-thinkscan-689bt/).

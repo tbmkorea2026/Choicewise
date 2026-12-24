@@ -1,0 +1,9 @@
+{
+  "slug": "autel-us",
+  "posts": [
+    {"id": "1-brand-review", "kicker": "Store review · 7.0/10", "title": "Is Autel-US.com really Autel?", "titleSize": 64, "pinTitleSize": 70, "image": "/assets/img/products/autel-ms906max.webp", "chips": ["<b>Authorized</b> dealer", "Sale items: <b>no returns</b>"]},
+    {"id": "2-updates", "kicker": "Real cost", "title": "1 or 5 years of scanner updates?", "titleSize": 62, "pinTitleSize": 68, "image": "/assets/img/products/autel-mx900.webp", "chips": ["1 year <b>$519</b>", "Renewal <b>$109</b>/year"]},
+    {"id": "3-tpms", "kicker": "Tire pressure light on?", "title": "Program your own tire sensors", "titleSize": 62, "pinTitleSize": 68, "image": "/assets/img/products/autel-ts508wf.webp", "chips": ["Tool <b>$179.99</b>", "4 sensors <b>$94</b>"]},
+    {"id": "4-vs-thinkscan", "kicker": "Autel vs THINKCAR", "title": "$20 apart today, $455 by year five", "titleSize": 60, "pinTitleSize": 66, "image": "/assets/img/products/thinkcar-689bt.webp", "chips": ["689BT: <b>lifetime</b> updates", "MX900: <b>1 year</b>"]}
+  ]
+}

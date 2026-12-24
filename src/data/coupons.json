@@ -350,5 +350,13 @@
     "terms": "Worked on bikes from $1,199 in our cart, not on the $999 EX7-S; doesn't stack with store sales",
     "expires": "",
     "verified": "2026-12-24"
+  },
+  {
+    "store": "autel-us.com",
+    "code": "PARKCHOICE",
+    "discount": "5% off",
+    "terms": "Not yet tested in our cart; check that the total drops before you pay",
+    "expires": "",
+    "verified": ""
   }
 ]

@@ -128,3 +128,5 @@ Sale prices, November 2026. If you skip renewing the ThinkDiag 2, it still works
 More in our [THINKCAR review](/reviews/thinkcar-review/) and [which THINKCAR scanner to buy](/best/which-thinkcar-scanner-to-buy/).
 
 {{product 2}}
+
+For a tablet that does charge renewals, see the sums in [Autel MX900: one or five years of updates?](/best/autel-mx900-1-year-vs-5-year-updates/)
