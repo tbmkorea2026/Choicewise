@@ -1,0 +1,56 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "youtube": {
+    "title": "Autel MX900 vs THINKCAR 689BT: Which Scanner? #shorts",
+    "description": "Two 8-inch car scan tools at about the same price: the Autel MX900 ($519, one year of updates) and the THINKCAR ThinkScan 689BT ($499.94, lifetime updates). Full comparison: https://wisechoicekr.com/best/autel-mx900-vs-thinkscan-689bt/\n\nCode QVVGOFDI is for 10% off at THINKCAR at the time of writing. Check that the total drops before you pay.\n\nPrices from each store at the time of writing (December 2026). Based on published specs, policies and buyer reviews, not hands-on testing.\n\nDisclosure: links may be affiliate links; we may earn a commission at no extra cost to you.\n\nNarrated with an AI voice.\n\n#obd2 #autel #thinkcar #carrepair #scantool"
+  },
+  "scenes": [
+    {
+      "kicker": "Autel vs THINKCAR",
+      "title": "Same price today. <span style=\"color:#f5a524\">Double</span> later?",
+      "images": ["/assets/img/products/autel-mx900.webp", "/assets/img/products/thinkcar-689bt.webp"],
+      "labels": ["Autel MX900 · $519", "689BT · $499.94"],
+      "say": "These two car scanners cost about the same today. But after five years, one could cost you nearly twice as much."
+    },
+    {
+      "kicker": "What they share",
+      "title": "Both cover the basics",
+      "bullets": ["<b>8-inch</b> tablet", "Reads all car systems", "Can run parts to test them"],
+      "images": ["/assets/img/products/autel-mx900.webp", "/assets/img/products/thinkcar-689bt.webp"],
+      "labels": ["Autel MX900", "689BT"],
+      "say": "Both are eight inch tablets. Both read every system in a supported car, and both can switch parts on to test them."
+    },
+    {
+      "kicker": "THINKCAR 689BT · $499.94",
+      "title": "No yearly software bill",
+      "bullets": ["<b>Lifetime</b> free updates", "Connects by Bluetooth", "ECU coding listed"],
+      "images": ["/assets/img/products/thinkcar-689bt.webp"],
+      "say": "The Think Car lists lifetime free updates. It connects without a cable, and it lists E C U coding too."
+    },
+    {
+      "kicker": "Autel MX900 · $519",
+      "title": "Big name, yearly fee",
+      "bullets": ["1 year of updates, then <b>$109/year</b>", "40+ service functions", "US service center"],
+      "images": ["/assets/img/products/autel-mx900.webp"],
+      "say": "The Autel includes one year of updates. After that, it's a hundred and nine dollars a year. You do get a US service center."
+    },
+    {
+      "kicker": "Before you buy",
+      "tone": "warn",
+      "title": "Ask about <span style=\"color:#f5a524\">your</span> car first",
+      "bullets": ["No scanner does every job on every car", "Send the seller your VIN", "Autel-US: sale items can't be returned"],
+      "images": ["/assets/img/products/autel-mx900.webp"],
+      "say": "Owners of both complain about missing functions. So send the seller your VIN and the job you need. At Autel U S, sale items can't be returned."
+    },
+    {
+      "kicker": "Verdict",
+      "title": "Home garage → <span style=\"color:#f5a524\">689BT</span><br>US service → <span style=\"color:#f5a524\">MX900</span>",
+      "titleSize": 72,
+      "images": ["/assets/img/products/thinkcar-689bt.webp", "/assets/img/products/autel-mx900.webp"],
+      "url": "COMPARISON · WISECHOICEKR.COM",
+      "say": "For a home garage, we'd pick the Think Car. For the Autel name and US service, the M X nine hundred. Full comparison on WiseChoice K R dot com.",
+      "pause": 1.2
+    }
+  ]
+}
