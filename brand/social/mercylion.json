@@ -1,0 +1,9 @@
+{
+  "slug": "mercylion",
+  "posts": [
+    {"id": "1-brand-review", "kicker": "Store review · 7.1/10", "title": "The dash cam that looks factory-fitted", "titleSize": 62, "pinTitleSize": 68, "image": "/assets/img/products/mercylion-g32-audi.webp", "chips": ["Trustpilot: <b>4.1</b>/5", "Wrong fit? <b>Costly</b> return"]},
+    {"id": "2-fit-guide", "kicker": "Before you buy", "title": "Will a hidden dash cam fit your car?", "titleSize": 62, "pinTitleSize": 68, "image": "/assets/img/products/mercylion-g27-mini.webp", "chips": ["Take <b>3 photos</b> first", "Check the <b>plug</b> too"]},
+    {"id": "3-three-types", "kicker": "Hidden vs universal vs mirror", "title": "Which dash cam type suits you?", "titleSize": 66, "pinTitleSize": 72, "image": "/assets/img/products/mercylion-a980-pro.webp", "chips": ["All about <b>$180-$200</b>", "One has <b>4 cameras</b>"]},
+    {"id": "4-vs-cpmc", "kicker": "Mercylion vs CPMC", "title": "Motorcycle dash cam or CarPlay screen?", "titleSize": 62, "pinTitleSize": 68, "image": "/assets/img/products/mercylion-m3500.webp", "chips": ["Front <b>4K</b>, rear <b>1080p</b>", "X6: <b>2K</b> front + rear"]}
+  ]
+}

@@ -116,6 +116,8 @@ These are not clip-on screens. You'll run **two camera cables**, power, the remo
 
 Both are covered by CPMC's terms: free shipping with duties covered, **60-day returns**, and a **1-year warranty** that excludes water ingress. Change-of-mind returns cost return shipping plus **15%**. See the [CPMC review](/reviews/cpmc-review/) for details. On a BMW with a nav cradle, the [B6/B7 Pro](/reviews/cpmc-b6-b7-bmw-review/) adds dual 1080p cameras to a cradle-mounted screen instead.
 
+Don't need CarPlay? See how the X6 compares with two dedicated recorders in [Mercylion vs CPMC](/best/mercylion-vs-cpmc-motorcycle-dash-cam/).
+
 ## Bottom line
 
 The **X6** is the better all-rounder: bigger screen, 2K cameras, lower price. The **Z55B** is the specialist for **traffic and street parking**, thanks to its radar blind-spot unit and Sentinel mode. Both have small review counts (22 and 13), all 4–5 stars.
