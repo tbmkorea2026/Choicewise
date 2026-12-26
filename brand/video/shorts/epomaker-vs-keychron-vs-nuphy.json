@@ -1,0 +1,87 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "youtube": {
+    "title": "Epomaker vs Keychron vs NuPhy: Best 75% Keyboard? #shorts",
+    "description": "Three wireless 75% mechanical keyboards compared: the EPOMAKER x AULA F75 ($65.99 on sale), Keychron K2 ($69.99) and NuPhy Node75 ($99.95). Full comparison: https://wisechoicekr.com/best/epomaker-vs-keychron-vs-nuphy/\n\nPrices from each store on 27 December 2026 and may change. Based on published specs, store policies and buyer ratings, not hands-on testing.\n\nDisclosure: links may be affiliate links; we may earn a commission at no extra cost to you.\n\nNarrated with an AI voice.\n\n#mechanicalkeyboard #keychron #epomaker #nuphy #keyboard"
+  },
+  "scenes": [
+    {
+      "kicker": "Keyboard showdown",
+      "title": "Three brands. <span style=\"color:#f5a524\">One</span> easy pick?",
+      "images": [
+        "/assets/img/products/keyboard-trio.webp"
+      ],
+      "say": "Epomaker, Keychron or NuPhy? They all sell compact wireless keyboards. But one is much harder to send back.",
+      "bullets": [
+        "Epomaker AULA F75",
+        "Keychron K2",
+        "NuPhy Node75"
+      ]
+    },
+    {
+      "kicker": "Epomaker AULA F75 · $65.99",
+      "title": "Most features for the money",
+      "bullets": [
+        "2.4 GHz dongle + Bluetooth",
+        "Tough <b>PBT</b> keycaps",
+        "Volume knob"
+      ],
+      "images": [
+        "/assets/img/products/epomaker-aula-f75.webp"
+      ],
+      "say": "The Epomaker Aula F seventy five is on sale for about sixty six dollars. You get a wireless dongle, tougher keycaps and a volume knob."
+    },
+    {
+      "kicker": "Keychron K2 · $69.99",
+      "title": "The proven choice for Mac",
+      "bullets": [
+        "<b>4.87/5</b> from 950 store reviews",
+        "Mac and Windows keycaps",
+        "Bluetooth or cable, no dongle"
+      ],
+      "images": [
+        "/assets/img/products/keychron-k2.webp"
+      ],
+      "say": "The Keychron K two is seventy dollars, with keycaps for Mac and Windows. It has the most reviews here, but there's no wireless dongle for gaming."
+    },
+    {
+      "kicker": "NuPhy Node75 · $99.95",
+      "title": "Costs more, easier to return",
+      "bullets": [
+        "2.4 GHz at 1000 Hz",
+        "<b>30 days</b> to return it unused",
+        "Box doesn't have to be sealed"
+      ],
+      "images": [
+        "/assets/img/products/nuphy-node75-hp.webp"
+      ],
+      "say": "The NuPhy Node seventy five costs a hundred dollars. But you get thirty days to return it unused, and the box doesn't have to be sealed."
+    },
+    {
+      "kicker": "Before you buy",
+      "tone": "warn",
+      "title": "Check the <span style=\"color:#f5a524\">return rules</span>",
+      "bullets": [
+        "Epomaker: sealed box only, no sale items",
+        "Keychron: ask within <b>7 days</b>",
+        "Changed your mind? You pay shipping"
+      ],
+      "images": [
+        "/assets/img/products/epomaker-aula-f75.webp"
+      ],
+      "say": "If you change your mind, Epomaker won't take back sale items or opened boxes. Keychron gives you just seven days to ask. And you pay for shipping."
+    },
+    {
+      "kicker": "Verdict",
+      "title": "Value → <span style=\"color:#f5a524\">AULA&nbsp;F75</span><br>Mac → <span style=\"color:#f5a524\">K2</span><br>Returns → <span style=\"color:#f5a524\">Node75</span>",
+      "titleSize": 70,
+      "images": [
+        "/assets/img/products/keyboard-trio.webp"
+      ],
+      "url": "COMPARISON · WISECHOICEKR.COM",
+      "say": "For value, get the F seventy five. For a Mac, the K two. For easier returns, the NuPhy. Full comparison on WiseChoice K R dot com.",
+      "pause": 1.2
+    }
+  ]
+}

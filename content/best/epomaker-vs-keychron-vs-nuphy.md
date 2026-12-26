@@ -6,13 +6,13 @@ description: "Three popular mechanical keyboard stores compared: Epomaker (AULA 
 category: tech
 author: editorial-team
 date: 2026-12-13
-updated: 2026-12-13
+updated: 2026-12-27
 intro: |
   **Epomaker**, **Keychron** and **NuPhy** all sell 75% wireless mechanical keyboards for roughly **$70 to $100**, and all three are reviewed on WiseChoiceKR. They differ more than their photos suggest. **Epomaker** offers the most hardware for the money, plus the best Trustpilot score, but the strictest returns. **Keychron** has the cheapest well-known board and the fastest US delivery. **NuPhy** has the most forgiving return window. Below are four comparable 75% boards and the three stores' policies, from each brand's pages and our earlier reviews (November–December 2026). We haven't tested these keyboards.
 products:
   - name: "EPOMAKER x AULA F75"
     badge: "Epomaker · Best Spec for the Price"
-    price: "$79.99"
+    price: "$79.99 ($65.99 on sale)"
     merchant: "Epomaker"
     link: "https://epomaker.com/products/epomaker-aula-f75?sca_ref=12945829.XraNU3h7J9"
     linkId: epomaker-aula-f75
@@ -86,6 +86,8 @@ faqs:
 ---
 
 ## The short answer
+
+**Price update, 27 December 2026:** the AULA F75 was on sale for $65.99, which made it cheaper than the Keychron K2. Epomaker does not accept change-of-mind returns on sale items. The K2 ($69.99) and Node75 ($99.95) had not changed.
 
 - **Most keyboard for the money:** Epomaker's **AULA F75** ($79.99). It has a 2.4 GHz dongle, PBT keycaps, a gasket mount and 5 switch choices.
 - **Longest battery and a screen:** Epomaker **TH80 V2 Pro** ($77.99), with a 10,000 mAh battery.
