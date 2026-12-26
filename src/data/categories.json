@@ -94,5 +94,13 @@
     "icon": "shapes",
     "hue": 175,
     "description": "Indoor climbing gyms, Montessori furniture and play gear for children, compared on materials, safety information, dimensions and store policies."
+  },
+  {
+    "slug": "hobbies",
+    "name": "Hobbies & Building Sets",
+    "short": "Hobbies",
+    "icon": "grid",
+    "hue": 12,
+    "description": "Building-block kits, model sets and other hobby projects, compared on piece counts, instructions, missing-part support and store policies."
   }
 ]

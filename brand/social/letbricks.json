@@ -1,0 +1,9 @@
+{
+  "slug": "letbricks",
+  "posts": [
+    {"id": "1-brand-review", "kicker": "Store review · 6.6/10", "title": "Brick kits LEGO doesn't make: worth it?", "titleSize": 62, "pinTitleSize": 68, "image": "/assets/img/products/letbricks-mead-hall.webp", "chips": ["Trustpilot: <b>4.1</b>/5", "<b>1 in 5</b> mention a missing part"]},
+    {"id": "2-big-boy", "kicker": "Bestseller review · 6.9/10", "title": "3,200-piece Big Boy: shelf or track?", "titleSize": 62, "pinTitleSize": 68, "image": "/assets/img/products/letbricks-big-boy.webp", "chips": ["<b>89 cm</b> long", "Motors: <b>weak</b>, say owners"]},
+    {"id": "3-first-moc", "kicker": "First MOC kit", "title": "5 brick sets under $70 to start with", "titleSize": 64, "pinTitleSize": 70, "image": "/assets/img/products/letbricks-viking-longship.webp", "chips": ["<b>211-776</b> pieces", "From <b>$23.99</b>"]},
+    {"id": "4-lego-vs-moc", "kicker": "Before you build", "title": "LEGO set, MOC kit or your own parts?", "titleSize": 62, "pinTitleSize": 68, "image": "/assets/img/products/letbricks-kingfisher.webp", "chips": ["LEGO: <b>90-day</b> returns", "MOC kit: <b>unbuilt</b> only"]}
+  ]
+}
