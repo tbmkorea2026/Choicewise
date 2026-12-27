@@ -1,0 +1,99 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "youtube": {
+    "title": "LEP vs LED Flashlight: Which Should You Buy? #shorts",
+    "description": "Two Lumintop flashlights with opposite jobs: the Thor 3 LEP (rated to 2,500 m) and the PK90 LED (5,600 lumens peak). Full comparison: https://wisechoicekr.com/best/lep-vs-led-flashlight-lumintop-thor-3-vs-pk90/\n\nCode PARKCHOICE takes 10% off at Lumintop (checked 27 December 2026).\n\nSafety: never aim an LEP light at eyes, vehicles or aircraft.\n\nPrices from Lumintop on 27 December 2026 and may change. Based on published specs and buyer reviews, not hands-on testing.\n\nDisclosure: links may be affiliate links; we may earn a commission at no extra cost to you.\n\nNarrated with an AI voice.\n\n#flashlight #lep #lumintop #edc #outdoorgear"
+  },
+  "scenes": [
+    {
+      "kicker": "LEP vs LED",
+      "title": "Which light reaches <span style=\"color:#f5a524\">2,500 m?</span>",
+      "bullets": [
+        "Thor 3: LEP, 400 lumens",
+        "PK90: LED, 5,600 lumens"
+      ],
+      "images": [
+        "/assets/img/products/lumintop-thor3.webp",
+        "/assets/img/products/lumintop-pk90.webp"
+      ],
+      "labels": [
+        "Thor 3",
+        "PK90"
+      ],
+      "say": "One of these flashlights makes fourteen times more light. But the other one reaches further. How?"
+    },
+    {
+      "kicker": "Thor 3 LEP · $159.95",
+      "title": "One tight, distant spot",
+      "bullets": [
+        "Rated to <b>2,500 m</b>",
+        "About 254 g",
+        "The beam can't be widened"
+      ],
+      "images": [
+        "/assets/img/products/lumintop-thor3.webp"
+      ],
+      "say": "The Thor three is an L E P light. It packs just four hundred lumens into one tiny spot, rated to two and a half kilometers. But you can't widen the beam."
+    },
+    {
+      "kicker": "PK90 LED · $139.95",
+      "title": "Lights the whole area",
+      "bullets": [
+        "<b>5,600 lumens</b> for 90 seconds",
+        "Then 1,300 lumens, about 5.5 hours",
+        "Heavy: 843 g"
+      ],
+      "images": [
+        "/assets/img/products/lumintop-pk90.webp"
+      ],
+      "say": "The P K ninety is an L E D light. It lights up the area around your target too. Full power lasts ninety seconds, then it drops to thirteen hundred lumens."
+    },
+    {
+      "kicker": "Good to know",
+      "title": "2,500 m means <span style=\"color:#f5a524\">moonlight</span>",
+      "bullets": [
+        "Rated distance = faint, like a full moon",
+        "At half the distance: 4 times stronger",
+        "Fog, rain and snow cut it further"
+      ],
+      "images": [
+        "/assets/img/products/lumintop-thor3.webp"
+      ],
+      "say": "Don't expect to see clearly at two and a half kilometers. At that distance, the light is only as strong as a full moon."
+    },
+    {
+      "kicker": "Safety",
+      "tone": "warn",
+      "title": "Never aim it at <span style=\"color:#f5a524\">eyes or cars</span>",
+      "bullets": [
+        "Not at vehicles or aircraft",
+        "Keep LEP lights away from children",
+        "Returns: you pay the shipping"
+      ],
+      "images": [
+        "/assets/img/products/lumintop-thor3.webp"
+      ],
+      "say": "Be careful with an L E P. Never aim it at eyes, cars or aircraft, and keep it away from children."
+    },
+    {
+      "kicker": "Verdict",
+      "title": "Most people → <span style=\"color:#f5a524\">PK90</span><br>Pure distance → <span style=\"color:#f5a524\">Thor&nbsp;3</span>",
+      "titleSize": 66,
+      "images": [
+        "/assets/img/products/lumintop-pk90.webp",
+        "/assets/img/products/lumintop-thor3.webp"
+      ],
+      "labels": [
+        "PK90",
+        "Thor 3"
+      ],
+      "url": "FULL GUIDE · WISECHOICEKR.COM",
+      "say": "Most people should get the P K ninety. For pure distance, the Thor three. Code park choice takes ten percent off. More on WiseChoice K R dot com.",
+      "pause": 1.2,
+      "bullets": [
+        "Code <b>PARKCHOICE</b>: 10% off"
+      ]
+    }
+  ]
+}
