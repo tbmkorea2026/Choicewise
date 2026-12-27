@@ -1,0 +1,88 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "youtube": {
+    "title": "3,200-Piece Big Boy Train: Shelf or Track? #shorts",
+    "description": "The Letbricks Big Boy 4014 is a 3,200+ piece brick train, 89 cm long ($216.99). We read all 41 store reviews before you buy. Full review: https://wisechoicekr.com/reviews/letbricks-big-boy-review/\n\nNot an official LEGO set. It's a fan design made with compatible bricks.\n\nPrice from Letbricks on 27 December 2026 and may change. Based on published specs, store policies and buyer reviews, not hands-on testing.\n\nDisclosure: links may be affiliate links; we may earn a commission at no extra cost to you.\n\nNarrated with an AI voice.\n\n#moc #bigboy4014 #brickbuilding #steamlocomotive #modeltrain"
+  },
+  "scenes": [
+    {
+      "kicker": "Big Boy 4014",
+      "title": "3,200 pieces. <span style=\"color:#f5a524\">Shelf or track?</span>",
+      "bullets": [
+        "<b>89 cm</b> long",
+        "Compatible bricks, not LEGO"
+      ],
+      "images": [
+        "/assets/img/products/letbricks-big-boy.webp"
+      ],
+      "say": "This brick train has over three thousand two hundred pieces. But should it sit on your shelf, or run on a track?"
+    },
+    {
+      "kicker": "Letbricks · $216.99",
+      "title": "A stunning display model",
+      "bullets": [
+        "<b>4.4/5</b> from 41 store reviews",
+        "Buyers praise the size and detail",
+        "About 7 cents a piece"
+      ],
+      "images": [
+        "/assets/img/products/letbricks-big-boy.webp"
+      ],
+      "say": "It's the Union Pacific Big Boy from Letbricks, for two hundred seventeen dollars. It's almost three feet long, and buyers love the detail."
+    },
+    {
+      "kicker": "On the track",
+      "tone": "warn",
+      "title": "Running it is <span style=\"color:#f5a524\">a gamble</span>",
+      "bullets": [
+        "Some owners say the motors are weak",
+        "Two said LEGO curves were too tight",
+        "Another ran it on wider curves"
+      ],
+      "images": [
+        "/assets/img/products/letbricks-big-boy-rear.webp"
+      ],
+      "say": "Running it is harder. Some owners say the motors are too weak. Two said normal LEGO curves were too tight, though another ran it well on wider ones."
+    },
+    {
+      "kicker": "41 reviews read",
+      "tone": "warn",
+      "title": "<span style=\"color:#f5a524\">15 buyers</span> mention missing pieces",
+      "bullets": [
+        "Usually a few small parts",
+        "Bags aren't numbered",
+        "Report missing parts within <b>30 days</b>"
+      ],
+      "images": [
+        "/assets/img/products/letbricks-big-boy.webp"
+      ],
+      "say": "We read all forty one reviews. Fifteen mention missing pieces, usually small ones. So check your parts early, and send one list within thirty days."
+    },
+    {
+      "kicker": "Before you order",
+      "tone": "warn",
+      "title": "Ask if <span style=\"color:#f5a524\">motors</span> are included",
+      "bullets": [
+        "The listing isn't clear",
+        "Started kits <b>can't be returned</b>",
+        "Measure your shelf first"
+      ],
+      "images": [
+        "/assets/img/products/letbricks-big-boy-rear.webp"
+      ],
+      "say": "Before you order, ask if motors are included. And once you start building, you can't return it."
+    },
+    {
+      "kicker": "Verdict · 6.9/10",
+      "title": "Shelf → <span style=\"color:#f5a524\">Yes</span><br>Track → <span style=\"color:#f5a524\">Risky</span>",
+      "titleSize": 80,
+      "images": [
+        "/assets/img/products/letbricks-big-boy.webp"
+      ],
+      "url": "FULL REVIEW · WISECHOICEKR.COM",
+      "say": "For your shelf, yes. For the track, it's risky. Full review on WiseChoice K R dot com.",
+      "pause": 1.2
+    }
+  ]
+}
