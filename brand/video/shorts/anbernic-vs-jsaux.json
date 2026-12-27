@@ -1,0 +1,111 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "youtube": {
+    "title": "Anbernic vs JSAUX: Which Gaming Store Is Safer? #shorts",
+    "description": "Anbernic sells retro handhelds (from $37.99). JSAUX sells docks, cases and coolers for Steam Deck, ROG Ally and Switch 2. We compare Trustpilot scores and return fees. Full comparison: https://wisechoicekr.com/best/anbernic-vs-jsaux/\n\nPrices, policies and Trustpilot scores checked on 27 December 2026 and may change. Based on published store information and buyer reviews, not hands-on testing.\n\nDisclosure: links may be affiliate links; we may earn a commission at no extra cost to you.\n\nNarrated with an AI voice.\n\n#anbernic #jsaux #steamdeck #retrohandheld #handheldgaming"
+  },
+  "scenes": [
+    {
+      "kicker": "Handheld gaming",
+      "title": "Which store is <span style=\"color:#f5a524\">safer?</span>",
+      "bullets": [
+        "Anbernic: retro handhelds",
+        "JSAUX: docks, cases, coolers"
+      ],
+      "images": [
+        "/assets/img/products/anbernic-rg34xx.webp",
+        "/assets/img/products/jsaux-4in1-dock.webp"
+      ],
+      "labels": [
+        "Anbernic",
+        "JSAUX"
+      ],
+      "say": "Anbernic and Jay Sawks both sell handheld gaming gear. But one is much riskier if something goes wrong."
+    },
+    {
+      "kicker": "Anbernic",
+      "title": "Retro handhelds from $37.99",
+      "bullets": [
+        "RG 35XX Pro: <b>$51.99</b>",
+        "RG 34XX: <b>$56.99</b>",
+        "12-month warranty"
+      ],
+      "images": [
+        "/assets/img/products/anbernic-rg34xx.webp",
+        "/assets/img/products/anbernic-rg35xx-pro.webp"
+      ],
+      "labels": [
+        "RG 34XX",
+        "RG 35XX Pro"
+      ],
+      "say": "Anbernic makes retro handhelds. They start at thirty eight dollars, and the popular R G thirty four double X is fifty seven."
+    },
+    {
+      "kicker": "JSAUX",
+      "title": "Gear for Steam Deck and more",
+      "bullets": [
+        "4-in-1 dock: <b>$21.99</b>",
+        "ModCase basic set: <b>$29.99</b>",
+        "Also for ROG Ally and Switch 2"
+      ],
+      "images": [
+        "/assets/img/products/jsaux-4in1-dock.webp",
+        "/assets/img/products/jsaux-modcase-steam-deck.webp"
+      ],
+      "labels": [
+        "4-in-1 dock",
+        "ModCase"
+      ],
+      "say": "Jay Sawks doesn't sell handhelds. It sells docks, cases and coolers, mostly for the Steam Deck. A basic dock is twenty two dollars."
+    },
+    {
+      "kicker": "Trustpilot",
+      "title": "2.1 vs <span style=\"color:#f5a524\">4.9</span>",
+      "bullets": [
+        "Anbernic: <b>2.1</b> from 45 reviews",
+        "JSAUX: <b>4.9</b> from 925 reviews",
+        "Checked Dec 27, 2026"
+      ],
+      "images": [
+        "/assets/img/products/anbernic-rg-sp.webp",
+        "/assets/img/products/jsaux-7in1-rgb-cooling-dock.webp"
+      ],
+      "labels": [
+        "Anbernic 2.1",
+        "JSAUX 4.9"
+      ],
+      "say": "Now look at Trustpilot. Anbernic's store scores just two point one, from forty five reviews. Jay Sawks scores four point nine, from over nine hundred."
+    },
+    {
+      "kicker": "Return fees",
+      "tone": "warn",
+      "title": "Changed your mind? <span style=\"color:#f5a524\">$35 or more</span>",
+      "bullets": [
+        "Anbernic: 25%, <b>at least $35</b>, plus label",
+        "JSAUX: you pay return shipping",
+        "Both: only <b>15 days</b>, some JSAUX items 7"
+      ],
+      "images": [
+        "/assets/img/products/anbernic-rg34xx.webp"
+      ],
+      "say": "Returns are different too. If you change your mind, Anbernic keeps at least thirty five dollars, even on a fifty seven dollar handheld. With Jay Sawks, you pay the return shipping."
+    },
+    {
+      "kicker": "Verdict",
+      "title": "Accessories → <span style=\"color:#f5a524\">JSAUX</span><br>Retro handheld → <span style=\"color:#f5a524\">Anbernic</span><br>Test it <span style=\"color:#f5a524\">on day one</span>",
+      "titleSize": 62,
+      "images": [
+        "/assets/img/products/anbernic-rg34xx.webp",
+        "/assets/img/products/jsaux-4in1-dock.webp"
+      ],
+      "labels": [
+        "Anbernic",
+        "JSAUX"
+      ],
+      "url": "COMPARISON · WISECHOICEKR.COM",
+      "say": "Jay Sawks is the safer store. Buying an Anbernic? Test it the day it arrives. Full comparison on WiseChoice K R dot com.",
+      "pause": 1.2
+    }
+  ]
+}
