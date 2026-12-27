@@ -1,0 +1,102 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "youtube": {
+    "title": "$26 vs $6 Sparkly Earrings: IMOLOVE vs EVRY Jewels #shorts",
+    "description": "Moissanite studs from IMOLOVE (from $25.99) or CZ hoops from EVRY Jewels (about $6 on sale)? Materials, reviews and return rules compared. Full comparison: https://wisechoicekr.com/best/imolove-vs-evry-jewels/\n\nCodes that worked in our carts on 27 December 2026: win88, 10% off at IMOLOVE. TRANTRUNG, 5% off at EVRY Jewels.\n\nPrices checked on 27 December 2026 and may change. Based on published specs, store policies and buyer reviews, not hands-on testing.\n\nDisclosure: links may be affiliate links; we may earn a commission at no extra cost to you.\n\nNarrated with an AI voice.\n\n#earrings #moissanite #jewelry #affordablejewelry #giftideas"
+  },
+  "scenes": [
+    {
+      "kicker": "Earrings",
+      "title": "$26 or <span style=\"color:#f5a524\">$6 sparkle?</span>",
+      "bullets": [
+        "IMOLOVE: moissanite studs",
+        "EVRY Jewels: CZ hoops"
+      ],
+      "images": [
+        "/assets/img/products/imolove-stud-earrings.webp",
+        "/assets/img/products/evry-eternity-earrings.webp"
+      ],
+      "labels": [
+        "IMOLOVE",
+        "EVRY Jewels"
+      ],
+      "say": "Twenty six dollar earrings, or six dollar earrings? Both sparkle. But there's a big difference if you want to send them back."
+    },
+    {
+      "kicker": "IMOLOVE · from $25.99",
+      "title": "Closer to fine jewelry",
+      "bullets": [
+        "<b>Moissanite</b> stones",
+        "Gold-plated sterling silver",
+        "4.9/5, but only 17 reviews"
+      ],
+      "images": [
+        "/assets/img/products/imolove-stud-earrings.webp"
+      ],
+      "say": "I M O LOVE uses moissanite, a hard stone that looks like diamond, on gold plated sterling silver. They start at twenty six dollars."
+    },
+    {
+      "kicker": "EVRY Jewels · about $6",
+      "title": "Fun, cheap and trendy",
+      "bullets": [
+        "CZ stones, plated",
+        "4.1/5 from <b>1,907</b> store reviews",
+        "Trustpilot 4.0 from 12,038"
+      ],
+      "images": [
+        "/assets/img/products/evry-eternity-earrings.webp"
+      ],
+      "say": "EVRY Jewels uses softer C Z stones, for about six dollars on sale. It also has far more reviews, over twelve thousand on Trustpilot."
+    },
+    {
+      "kicker": "Return rules",
+      "tone": "warn",
+      "title": "EVRY: <span style=\"color:#f5a524\">all sales final</span>",
+      "bullets": [
+        "EVRY: no returns or exchanges",
+        "IMOLOVE: 30 days, unworn",
+        "You pay the postage back"
+      ],
+      "images": [
+        "/assets/img/products/evry-eternity-earrings.webp"
+      ],
+      "say": "Now the big difference. At EVRY, all sales are final. I M O LOVE takes back unworn earrings within thirty days, but you pay the postage."
+    },
+    {
+      "kicker": "Good to know",
+      "tone": "warn",
+      "title": "Both are <span style=\"color:#f5a524\">plated</span>",
+      "bullets": [
+        "Plating can fade over time",
+        "IMOLOVE has no Trustpilot reviews",
+        "Start with a small order"
+      ],
+      "images": [
+        "/assets/img/products/imolove-stud-earrings.webp",
+        "/assets/img/products/evry-eternity-earrings.webp"
+      ],
+      "labels": [
+        "IMOLOVE",
+        "EVRY Jewels"
+      ],
+      "say": "Neither is solid gold, so the color can fade. And I M O LOVE has no Trustpilot reviews yet, so start with a small order."
+    },
+    {
+      "kicker": "Verdict",
+      "title": "One pair to keep → <span style=\"color:#f5a524\">IMOLOVE</span><br>Fun under $10 → <span style=\"color:#f5a524\">EVRY</span>",
+      "titleSize": 58,
+      "images": [
+        "/assets/img/products/imolove-stud-earrings.webp",
+        "/assets/img/products/evry-eternity-earrings.webp"
+      ],
+      "labels": [
+        "IMOLOVE",
+        "EVRY Jewels"
+      ],
+      "url": "FULL GUIDE · WISECHOICEKR.COM",
+      "say": "One pair to keep? I M O LOVE. Fun under ten dollars? EVRY. Codes and details on WiseChoice K R dot com.",
+      "pause": 1.2
+    }
+  ]
+}

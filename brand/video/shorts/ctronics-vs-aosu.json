@@ -1,0 +1,101 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "youtube": {
+    "title": "Solar Security Camera: Ctronics vs aosu #shorts",
+    "description": "Three solar security cameras compared: Ctronics 3K Wi-Fi and Ctronics 4G (both €89.99, French store) and the aosu T2 Ultra 4K ($169.99, US store). Full comparison: https://wisechoicekr.com/best/ctronics-vs-aosu-solar-cameras/\n\nPrices checked on 27 December 2026 and may change. Based on published specs, store policies and buyer reviews, not hands-on testing.\n\nDisclosure: links may be affiliate links; we may earn a commission at no extra cost to you.\n\nNarrated with an AI voice.\n\n#securitycamera #solarcamera #homesecurity #aosu #ctronics"
+  },
+  "scenes": [
+    {
+      "kicker": "Solar cameras",
+      "title": "No Wi-Fi? <span style=\"color:#f5a524\">Pick carefully</span>",
+      "bullets": [
+        "Ctronics: cheaper, has a 4G model",
+        "aosu: 4K and auto tracking"
+      ],
+      "images": [
+        "/assets/img/products/ctronics-4g-solar.webp",
+        "/assets/img/products/aosu-t2-ultra.webp"
+      ],
+      "labels": [
+        "Ctronics",
+        "aosu"
+      ],
+      "say": "Want a solar security camera with no monthly plan? First question: do you have Wi-Fi where you'll put it?"
+    },
+    {
+      "kicker": "Ctronics 4G · €89.99",
+      "title": "Works without Wi-Fi",
+      "bullets": [
+        "Uses a SIM card",
+        "1080p video",
+        "You pay for mobile data"
+      ],
+      "images": [
+        "/assets/img/products/ctronics-4g-solar.webp"
+      ],
+      "say": "No Wi-Fi? The Ctronics four G uses a SIM card instead. It's about ninety euros. But video is only ten eighty P, and you pay for the data."
+    },
+    {
+      "kicker": "Ctronics 3K · €89.99",
+      "title": "Cheap, if you have Wi-Fi",
+      "bullets": [
+        "Sharper <b>3K</b> video",
+        "Pan and tilt, no auto tracking",
+        "SD card not included"
+      ],
+      "images": [
+        "/assets/img/products/ctronics-solar-3k.webp"
+      ],
+      "say": "Got Wi-Fi? The Ctronics three K costs the same and looks sharper. It can turn, but it won't follow people automatically."
+    },
+    {
+      "kicker": "aosu T2 Ultra · $169.99",
+      "title": "Sharper, and it follows",
+      "bullets": [
+        "<b>4K</b> video",
+        "360° auto tracking",
+        "2-camera kit with storage: $259.99"
+      ],
+      "images": [
+        "/assets/img/products/aosu-t2-ultra.webp"
+      ],
+      "say": "The A O S U T two Ultra costs more, one seventy for one camera. But you get four K video, and it follows movement on its own."
+    },
+    {
+      "kicker": "Be careful",
+      "tone": "warn",
+      "title": "Both score <span style=\"color:#f5a524\">low on Trustpilot</span>",
+      "bullets": [
+        "Ctronics: <b>1.5</b> from 109 reviews",
+        "aosu: <b>2.8</b> from 177 reviews",
+        "Buy one and test it first"
+      ],
+      "images": [
+        "/assets/img/products/ctronics-solar-3k.webp",
+        "/assets/img/products/aosu-t2-ultra.webp"
+      ],
+      "labels": [
+        "Ctronics 1.5",
+        "aosu 2.8"
+      ],
+      "say": "Here's the warning. Both score badly on Trustpilot. Ctronics gets one point five, A O S U two point eight. So buy one and test it right away."
+    },
+    {
+      "kicker": "Verdict",
+      "title": "No Wi-Fi → <span style=\"color:#f5a524\">Ctronics&nbsp;4G</span><br>Best video → <span style=\"color:#f5a524\">aosu&nbsp;T2&nbsp;Ultra</span>",
+      "titleSize": 60,
+      "images": [
+        "/assets/img/products/ctronics-4g-solar.webp",
+        "/assets/img/products/aosu-t2-ultra.webp"
+      ],
+      "labels": [
+        "Ctronics 4G",
+        "aosu T2 Ultra"
+      ],
+      "url": "FULL GUIDE · WISECHOICEKR.COM",
+      "say": "No Wi-Fi? Ctronics four G. Best video? The A O S U. Full comparison on WiseChoice K R dot com.",
+      "pause": 1.2
+    }
+  ]
+}

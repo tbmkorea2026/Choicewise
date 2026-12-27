@@ -124,7 +124,7 @@ We list the first five batteries on WattCycle's "All" page sorted by best-sellin
 - **Don't install until you're sure:** installed batteries can't be returned for change of mind, and you pay return shipping on unused ones.
 - **Register within 3 months** for the extra 2 warranty years.
 - **Report damage within 48 hours** of delivery.
-- **Use code TRANTRUNG** for 5% off. See our full [WattCycle review](/reviews/wattcycle-review/).
+- **Code TRANTRUNG** (5% off) wasn't accepted in our cart on 27 December 2026. Try it, but don't count on it. See our full [WattCycle review](/reviews/wattcycle-review/).
 
 Read the [Group 24 review](/reviews/wattcycle-12v-100ah-group-24-review/) for the #1 best seller.
 

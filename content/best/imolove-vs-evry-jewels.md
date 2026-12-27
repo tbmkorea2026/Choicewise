@@ -6,7 +6,7 @@ description: "IMOLOVE sets moissanite in plated sterling silver from $25.99. EVR
 category: fashion
 author: editorial-team
 date: 2026-12-19
-updated: 2026-12-19
+updated: 2026-12-27
 intro: |
   Both stores sell affordable sparkle, but they solve different problems. **IMOLOVE** copies the look of fine jewelry with moissanite and silver. **EVRY Jewels** sells trends you can swap for the price of a coffee. Here's which suits you, starting with their closest match: sparkly everyday earrings. IMOLOVE details are from December 2026, EVRY's from our October 2026 review. We haven't tested either.
 products:
@@ -28,7 +28,7 @@ products:
       Store rating: "4.88 (17)"
   - name: "EVRY Jewels Eternity Earrings"
     badge: "Best on a Budget"
-    price: "$5.99"
+    price: "About $6 on sale"
     merchant: "EVRY Jewels"
     link: "https://evryjewels.com/products/eternity-earrings?ref=win93"
     linkId: evry-eternity-earrings
@@ -64,7 +64,7 @@ faqs:
   - q: "Which store has the better return policy?"
     a: "IMOLOVE. It accepts unworn, non-custom items within 30 days, though you pay the postage. EVRY Jewels treats all sales as final."
   - q: "Which has better reviews?"
-    a: "EVRY has much stronger evidence: 3.9 on Trustpilot from over 10,000 reviews in October 2026. IMOLOVE's store ratings are higher, but based on few and apparently imported reviews, and its Trustpilot profile was empty in December 2026."
+    a: "EVRY has much stronger evidence: 4.0 on Trustpilot from over 12,000 reviews on 27 December 2026. IMOLOVE's store ratings are higher, but based on few and apparently imported reviews, and its Trustpilot profile was empty in December 2026."
   - q: "Are there discount codes for both?"
     a: "Yes. At the time of writing, win88 takes 10% off at IMOLOVE and TRANTRUNG takes 5% off at EVRY Jewels."
 ---
@@ -92,7 +92,7 @@ faqs:
 
 | | IMOLOVE | EVRY Jewels |
 | --- | --- | --- |
-| Trustpilot | No reviews | 3.9 from 10,070 (20% one-star) |
+| Trustpilot | No reviews | 4.0 from 12,038 (19% one-star) |
 | Based in | Guangzhou, China | Quebec, Canada |
 | Returns | 30 days, unworn, you pay postage | None, all sales final |
 | Warranty | Manufacturing defects | 30 days, replacement or store credit |
@@ -102,6 +102,8 @@ faqs:
 This is the real trade-off. EVRY has the track record but won't take anything back. IMOLOVE takes returns on paper, but there's little independent proof of how refunds go. With either, start with a small order.
 
 ## Cost per piece
+
+**Price check, 27 December 2026:** the Eternity earrings were $13.99, cut to $6.30 by an automatic sale, and $5.99 with code TRANTRUNG. Only the clear, big size was in stock.
 
 After the codes, IMOLOVE's smallest studs come to about **$23.39** and EVRY's Eternity huggies to about **$5.69**, before shipping. You could buy four pairs from EVRY for the price of one from IMOLOVE. If you change styles every season, that's the better deal. If you want one neutral pair for work and weekends, the moissanite studs make more sense.
 

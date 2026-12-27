@@ -106,4 +106,4 @@ WattCycle's **12V 314Ah Mini** with **Bluetooth and self-heating** was **$419.99
 
 ## Verdict
 
-A capable, well-rated winter battery with Bluetooth and a 5-year warranty. At **$629.99** (about $598 with code **FLASH5OFF**) you pay a premium for the brand; buy it if self-heating matters and you value Vatrer's support, or compare WattCycle if price matters most.
+A capable, well-rated winter battery with Bluetooth and a 5-year warranty. At **$629.99** (code FLASH5OFF was no longer accepted on 27 December 2026) you pay a premium for the brand; buy it if self-heating matters and you value Vatrer's support, or compare WattCycle if price matters most.

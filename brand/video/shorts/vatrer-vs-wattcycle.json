@@ -1,0 +1,101 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "youtube": {
+    "title": "Same Size, $210 Cheaper: Vatrer vs WattCycle Battery #shorts",
+    "description": "Two self-heating 12V lithium batteries in the same size case: Vatrer 300Ah ($629.99) and WattCycle 314Ah ($419.99). Full comparison: https://wisechoicekr.com/best/vatrer-vs-wattcycle-12v-lithium-batteries/\n\nPrices checked on 27 December 2026 and may change. Based on published specs, store policies and buyer reviews, not hands-on testing.\n\nDisclosure: links may be affiliate links; we may earn a commission at no extra cost to you.\n\nNarrated with an AI voice.\n\n#lifepo4 #rvlife #vanlife #solar #lithiumbattery"
+  },
+  "scenes": [
+    {
+      "kicker": "12V RV batteries",
+      "title": "Same size. <span style=\"color:#f5a524\">$210 apart</span>",
+      "bullets": [
+        "Vatrer 300Ah heated: <b>$629.99</b>",
+        "WattCycle 314Ah heated: <b>$419.99</b>"
+      ],
+      "images": [
+        "/assets/img/products/vatrer-12v-300ah-heated.webp",
+        "/assets/img/products/wattcycle-12v-314ah-mini-bt.webp"
+      ],
+      "labels": [
+        "Vatrer",
+        "WattCycle"
+      ],
+      "say": "These two R V batteries are the same size. But one costs two hundred ten dollars less. What's the catch?"
+    },
+    {
+      "kicker": "What they share",
+      "title": "Nearly twins on paper",
+      "bullets": [
+        "200A BMS",
+        "Bluetooth app",
+        "Self-heating for winter charging"
+      ],
+      "images": [
+        "/assets/img/products/vatrer-12v-300ah-heated.webp",
+        "/assets/img/products/wattcycle-12v-314ah-mini-bt.webp"
+      ],
+      "labels": [
+        "Vatrer",
+        "WattCycle"
+      ],
+      "say": "Both are twelve volt lithium batteries with a two hundred amp limit, a Bluetooth app and self heating for cold weather."
+    },
+    {
+      "kicker": "WattCycle · $419.99",
+      "title": "More energy for less",
+      "bullets": [
+        "<b>4,019 Wh</b> vs 3,840 Wh",
+        "7-year warranty if you register",
+        "Trustpilot 4.7 from 1,014 reviews"
+      ],
+      "images": [
+        "/assets/img/products/wattcycle-12v-314ah-mini-bt.webp"
+      ],
+      "say": "The WattCycle holds slightly more energy. And you get a seven year warranty if you register it."
+    },
+    {
+      "kicker": "Vatrer · $629.99",
+      "title": "More feedback on this model",
+      "bullets": [
+        "<b>4.8/5</b> from 128 store reviews",
+        "Trustpilot 4.7, just 1% one-star",
+        "5-year warranty"
+      ],
+      "images": [
+        "/assets/img/products/vatrer-12v-300ah-heated.webp"
+      ],
+      "say": "The Vatrer costs more, but this exact battery has over a hundred reviews. And only one percent of its Trustpilot reviews are one star."
+    },
+    {
+      "kicker": "Before you install",
+      "tone": "warn",
+      "title": "Report damage in <span style=\"color:#f5a524\">48 hours</span>",
+      "bullets": [
+        "Check it the day it arrives",
+        "Installed batteries may not be returnable",
+        "Register the warranty first"
+      ],
+      "images": [
+        "/assets/img/products/wattcycle-12v-314ah-mini-bt.webp"
+      ],
+      "say": "Check it as soon as it arrives. Both brands want damage reported within forty eight hours, and once it's installed, you may not be able to return it."
+    },
+    {
+      "kicker": "Verdict",
+      "title": "Most RVs → <span style=\"color:#f5a524\">WattCycle</span><br>Track record → <span style=\"color:#f5a524\">Vatrer</span>",
+      "titleSize": 64,
+      "images": [
+        "/assets/img/products/wattcycle-12v-314ah-mini-bt.webp",
+        "/assets/img/products/vatrer-12v-300ah-heated.webp"
+      ],
+      "labels": [
+        "WattCycle",
+        "Vatrer"
+      ],
+      "url": "FULL GUIDE · WISECHOICEKR.COM",
+      "say": "For most people, the WattCycle is better value. Full comparison on WiseChoice K R dot com.",
+      "pause": 1.2
+    }
+  ]
+}

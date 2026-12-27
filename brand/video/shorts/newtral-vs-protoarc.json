@@ -1,0 +1,101 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "youtube": {
+    "title": "Newtral vs ProtoArc: Which $200 Office Chair? #shorts",
+    "description": "Two budget ergonomic chairs compared: Newtral Magic H003 ($239.99) and ProtoArc EC200 ($189.99). Full comparison: https://wisechoicekr.com/best/newtral-vs-protoarc-ergonomic-chairs/\n\nCodes that worked in our carts on 27 December 2026: PARKCHOICE, 15% off at Newtral. GFPTRANTRUNG, 10% off at ProtoArc.\n\nPrices checked on 27 December 2026 and may change. Based on published specs, store policies and buyer reviews, not hands-on testing.\n\nDisclosure: links may be affiliate links; we may earn a commission at no extra cost to you.\n\nNarrated with an AI voice.\n\n#officechair #ergonomicchair #homeoffice #workfromhome #desksetup"
+  },
+  "scenes": [
+    {
+      "kicker": "Office chairs",
+      "title": "Back support that <span style=\"color:#f5a524\">moves or stays?</span>",
+      "bullets": [
+        "Newtral H003: follows your back",
+        "ProtoArc EC200: you set it once"
+      ],
+      "images": [
+        "/assets/img/products/newtral-magic-h003.webp",
+        "/assets/img/products/protoarc-ec200.webp"
+      ],
+      "labels": [
+        "Newtral H003",
+        "ProtoArc EC200"
+      ],
+      "say": "Two office chairs around two hundred dollars. One has back support that moves with you. The other stays where you set it."
+    },
+    {
+      "kicker": "Newtral H003 · $239.99",
+      "title": "For people who move around",
+      "bullets": [
+        "Lumbar pad follows your back",
+        "Holds up to <b>300 lb</b>",
+        "Leans back to 126°"
+      ],
+      "images": [
+        "/assets/img/products/newtral-magic-h003.webp"
+      ],
+      "say": "The Newtral H double oh three is two hundred forty dollars. Its lower back pad follows you as you move, and it holds up to three hundred pounds."
+    },
+    {
+      "kicker": "ProtoArc EC200 · $189.99",
+      "title": "Cheaper, set it once",
+      "bullets": [
+        "Lumbar height and depth adjust",
+        "Headrest and sliding seat",
+        "Limit: <b>220 lb</b>"
+      ],
+      "images": [
+        "/assets/img/products/protoarc-ec200.webp"
+      ],
+      "say": "The ProtoArc E C two hundred is fifty dollars cheaper. You set the back support yourself, and it includes a headrest. But the limit is two hundred twenty pounds."
+    },
+    {
+      "kicker": "Return rules",
+      "title": "Newtral pays <span style=\"color:#f5a524\">return shipping</span>",
+      "bullets": [
+        "Newtral: 30 days, like new and boxed",
+        "US, EU and UK only",
+        "ProtoArc: 30 days, you pay shipping"
+      ],
+      "images": [
+        "/assets/img/products/newtral-magic-h003.webp",
+        "/assets/img/products/protoarc-ec200.webp"
+      ],
+      "labels": [
+        "Newtral",
+        "ProtoArc"
+      ],
+      "say": "If you don't like it, Newtral says it pays for return shipping within thirty days. With ProtoArc, you pay."
+    },
+    {
+      "kicker": "Be careful",
+      "tone": "warn",
+      "title": "Newtral: <span style=\"color:#f5a524\">2.5 on Trustpilot</span>",
+      "bullets": [
+        "72% of 95 reviews are one star",
+        "ProtoArc: 3.3, but only 6 reviews",
+        "Keep the box for 30 days"
+      ],
+      "images": [
+        "/assets/img/products/newtral-magic-h003.webp"
+      ],
+      "say": "But be careful. Newtral scores just two point five on Trustpilot, with many complaints. ProtoArc has only six reviews there. So keep the box."
+    },
+    {
+      "kicker": "Verdict",
+      "title": "Tight budget → <span style=\"color:#f5a524\">EC200</span><br>Over 220 lb → <span style=\"color:#f5a524\">H003</span>",
+      "titleSize": 66,
+      "images": [
+        "/assets/img/products/protoarc-ec200.webp",
+        "/assets/img/products/newtral-magic-h003.webp"
+      ],
+      "labels": [
+        "ProtoArc EC200",
+        "Newtral H003"
+      ],
+      "url": "FULL GUIDE · WISECHOICEKR.COM",
+      "say": "On a budget, get the E C two hundred. Over two hundred twenty pounds, the Newtral. Discount codes are on WiseChoice K R dot com.",
+      "pause": 1.2
+    }
+  ]
+}

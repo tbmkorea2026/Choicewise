@@ -1,0 +1,86 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "youtube": {
+    "title": "\"Unlimited Range\" Walkie Talkie: Is It True? #shorts",
+    "description": "Poclink sells walkie talkies with \"unlimited range\". We checked the fine print on the POC-1 Ultra and POC-1 Pro ($399 a pair each). Full claim check: https://wisechoicekr.com/best/poclink-unlimited-range-claim-check/\n\nPrices checked on 27 December 2026 and may change. Based on published specs, store policies and buyer reviews, not hands-on testing.\n\nDisclosure: links may be affiliate links; we may earn a commission at no extra cost to you.\n\nNarrated with an AI voice.\n\n#walkietalkie #offgrid #camping #overlanding #poclink"
+  },
+  "scenes": [
+    {
+      "kicker": "Claim check",
+      "title": "Unlimited range. <span style=\"color:#f5a524\">Really?</span>",
+      "bullets": [
+        "Poclink walkie talkies",
+        "We read the fine print"
+      ],
+      "images": [
+        "/assets/img/products/poclink-poc-1-ultra.webp"
+      ],
+      "say": "A walkie talkie with unlimited range? Poclink says so. We checked the fine print."
+    },
+    {
+      "kicker": "How it works",
+      "title": "It works like a phone",
+      "bullets": [
+        "Your voice travels over <b>4G</b>",
+        "Both radios need a signal",
+        "No signal, no talking"
+      ],
+      "images": [
+        "/assets/img/products/poclink-poc-1-pro.webp"
+      ],
+      "say": "It's true, with one condition. These radios send your voice over the mobile network, like a phone. So both radios need a signal."
+    },
+    {
+      "kicker": "POC-1 Ultra · $399 a pair",
+      "title": "The one for dead zones",
+      "bullets": [
+        "4G, plus <b>16 analog channels</b>",
+        "Up to 35+ miles, per Poclink",
+        "Expect less in forests and cities"
+      ],
+      "images": [
+        "/assets/img/products/poclink-poc-1-ultra.webp"
+      ],
+      "say": "Going where there's no signal? Get the Ultra. It also works like a classic walkie talkie. Poclink says over thirty five miles, but expect much less in forests or cities."
+    },
+    {
+      "kicker": "POC-1 Pro · $399 a pair",
+      "title": "Starlink? Only by Wi-Fi",
+      "bullets": [
+        "Uses 4G or 2.4 GHz Wi-Fi",
+        "Doesn't talk to satellites",
+        "Good for a cabin, ranch or RV"
+      ],
+      "images": [
+        "/assets/img/products/poclink-poc-1-pro.webp"
+      ],
+      "say": "The Pro is sold as Starlink compatible. That just means it can use Wi-Fi from a Starlink dish. It doesn't connect to satellites itself."
+    },
+    {
+      "kicker": "Before you buy",
+      "tone": "warn",
+      "title": "Test it <span style=\"color:#f5a524\">right away</span>",
+      "bullets": [
+        "Trustpilot: <b>3.0</b> from 43 reviews",
+        "Report defects within 7 days",
+        "Return window: 30 days"
+      ],
+      "images": [
+        "/assets/img/products/poclink-poc-1-ultra.webp"
+      ],
+      "say": "Poclink scores three out of five on Trustpilot. So test the coverage right away. You have seven days to report a defect."
+    },
+    {
+      "kicker": "Verdict",
+      "title": "Unlimited → <span style=\"color:#f5a524\">only with signal</span><br>Off grid → <span style=\"color:#f5a524\">Ultra</span>",
+      "titleSize": 58,
+      "images": [
+        "/assets/img/products/poclink-poc-1-ultra.webp"
+      ],
+      "url": "CLAIM CHECK · WISECHOICEKR.COM",
+      "say": "So, unlimited range? Only with a signal. For off grid trips, choose the Ultra. More on WiseChoice K R dot com.",
+      "pause": 1.2
+    }
+  ]
+}

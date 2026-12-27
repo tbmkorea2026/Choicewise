@@ -121,4 +121,4 @@ All five are compared in [best WattCycle batteries](/best/best-wattcycle-lifepo4
 
 ## The bottom line
 
-WattCycle offers some of the best value in LiFePO4 batteries, with free shipping, detailed specs, a strong Trustpilot record and up to 7 years of warranty. Its return rules are strict once a battery is installed or 30 days have passed. Use **TRANTRUNG** for 5% off. Our verdict: **8.0/10**. See our [Group 24 review](/reviews/wattcycle-12v-100ah-group-24-review/), the [Top 5](/best/best-wattcycle-lifepo4-batteries/) and [Group 24 vs Mini Bluetooth](/best/wattcycle-12v-100ah-group-24-vs-mini-bluetooth/).
+WattCycle offers some of the best value in LiFePO4 batteries, with free shipping, detailed specs, a strong Trustpilot record and up to 7 years of warranty. Its return rules are strict once a battery is installed or 30 days have passed. Code TRANTRUNG (5% off) was not accepted in our cart on 27 December 2026. Our verdict: **8.0/10**. See our [Group 24 review](/reviews/wattcycle-12v-100ah-group-24-review/), the [Top 5](/best/best-wattcycle-lifepo4-batteries/) and [Group 24 vs Mini Bluetooth](/best/wattcycle-12v-100ah-group-24-vs-mini-bluetooth/).

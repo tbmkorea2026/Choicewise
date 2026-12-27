@@ -59,7 +59,7 @@ faqs:
   - q: "Can I return a Vatrer battery?"
     a: "You can request a return within 30 days of delivery. Defective, damaged or wrong items must be reported within 48 hours. For other returns you may pay shipping and a restocking fee, and used or installed batteries may not be accepted."
   - q: "Is there a Vatrer discount code?"
-    a: "Product pages show FLASH5OFF for 5% off. It may not apply to every item."
+    a: "Product pages show FLASH5OFF for 5% off. It may not apply to every item: our cart rejected it on the 12V 300Ah heated battery on 27 December 2026."
 ---
 
 ## Overview
