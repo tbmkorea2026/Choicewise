@@ -5,7 +5,7 @@ description: "MEEDEN sells beechwood easels, art carts and paint sets with store
 category: home-kitchen
 author: editorial-team
 date: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-28
 rating: 6.9
 product:
   name: "MEEDEN Art (meedenart.com)"
@@ -110,6 +110,10 @@ It covers late, lost or damaged deliveries, so it may be worth keeping on a heav
 - **An easel.** Start with our guide to [choosing a MEEDEN easel by canvas size and ceiling height](/best/which-meeden-easel-to-buy/).
 - **A rolling cart.** The $170 and $400 versions suit different painters. See [W13 vs W13H](/best/meeden-w13-vs-w13h-art-cart/).
 - **A complete gift set.** We counted what's really in the box in [141-piece set vs acrylic set](/best/meeden-141-piece-set-vs-acrylic-set/).
+
+## Ordering from Europe?
+
+Use MEEDEN's euro store, not the US one. The range and stock differ, our US code was rejected there, and some items may carry a non-refundable import surcharge. We checked it all in [Buying MEEDEN in Europe](/best/buying-meeden-in-europe/).
 
 ## If you order
 

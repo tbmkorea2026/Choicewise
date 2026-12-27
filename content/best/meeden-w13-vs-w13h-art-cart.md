@@ -108,4 +108,6 @@ Oil painters should copy another buyer's idea: line the shelves with heavy paper
 
 See our [MEEDEN store review](/reviews/meeden-review/) for returns and support, or [find the right MEEDEN easel](/best/which-meeden-easel-to-buy/) to go with it.
 
+**In Europe?** Both carts were in stock in the EU store on 28 December 2026, from €159.95 for the W13 and €455.95 for the W13H. Read [Buying MEEDEN in Europe](/best/buying-meeden-in-europe/) for the fees and returns.
+
 *Based on MEEDEN's listings and store reviews in December 2026. We haven't used either cart.*

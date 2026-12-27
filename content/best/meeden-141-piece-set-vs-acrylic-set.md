@@ -119,4 +119,6 @@ The **141-piece set** is the better gift for a curious beginner. The **acrylic s
 
 For a sturdier easel at home, see [which MEEDEN easel to buy](/best/which-meeden-easel-to-buy/). For returns and support, read our [MEEDEN store review](/reviews/meeden-review/).
 
+**In Europe?** The 141-piece set was sold out in the EU store on 28 December 2026, while the acrylic set was €165.95. See [Buying MEEDEN in Europe](/best/buying-meeden-in-europe/).
+
 *Contents, prices and ratings are from MEEDEN's store in December 2026. We haven't used the sets ourselves.*

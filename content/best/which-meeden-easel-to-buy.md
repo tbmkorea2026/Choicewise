@@ -156,6 +156,8 @@ Choose the **W10B** if you never go above 59 inches and like the shelf. Move up 
 
 {{product 1}}
 
+**In Europe?** The W14, W10B and HJ-4F were sold out in the EU store on 28 December 2026. See [what is in stock and what it costs](/best/buying-meeden-in-europe/).
+
 Before you order, read our [MEEDEN store review](/reviews/meeden-review/) for the warranty and returns fine print. Need somewhere to put your paints? Compare the [W13 and W13H carts](/best/meeden-w13-vs-w13h-art-cart/).
 
 *We haven't tested these easels ourselves. Specs, prices and ratings come from MEEDEN's store in December 2026.*
