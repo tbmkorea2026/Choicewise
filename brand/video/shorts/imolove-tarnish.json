@@ -1,0 +1,93 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "youtube": {
+    "title": "Does IMOLOVE Moissanite Jewelry Tarnish? #shorts",
+    "description": "Does IMOLOVE moissanite jewelry tarnish? What buyers reported after 2, 3 and 11 months, and which pieces carry less risk. Full wear timeline: https://wisechoicekr.com/best/does-imolove-jewelry-tarnish/\n\nCode win88 took 10% off in our cart on 27 December 2026.\n\nBased on a small number of store reviews read in December 2026, not our own wear test. Prices may change.\n\nDisclosure: links may be affiliate links; we may earn a commission at no extra cost to you.\n\nNarrated with an AI voice.\n\n#moissanite #jewelry #rings #jewelrycare #earrings"
+  },
+  "scenes": [
+    {
+      "kicker": "IMOLOVE jewelry",
+      "title": "\"Won't tarnish.\" <span style=\"color:#f5a524\">Really?</span>",
+      "bullets": [
+        "Moissanite rings and earrings",
+        "We read what buyers saw"
+      ],
+      "images": [
+        "/assets/img/products/imolove-pave-ring.webp"
+      ],
+      "say": "I M O LOVE says its moissanite won't tarnish. Is that true? We read what buyers saw after months of wear."
+    },
+    {
+      "kicker": "The short answer",
+      "title": "The stone won't. <span style=\"color:#f5a524\">The metal can</span>",
+      "bullets": [
+        "Moissanite: hard, doesn't tarnish",
+        "Most pieces: gold-plated silver"
+      ],
+      "images": [
+        "/assets/img/products/imolove-half-eternity-band.webp"
+      ],
+      "say": "The stone is fine. Moissanite doesn't tarnish. But the metal is usually silver with a thin layer of gold, and that part can change."
+    },
+    {
+      "kicker": "What buyers saw",
+      "title": "Two to eleven months",
+      "bullets": [
+        "<b>2 months</b>, daily: gold turned silver",
+        "<b>3 months</b>, daily: no real fading",
+        "<b>11 months</b>: starting to tarnish"
+      ],
+      "images": [
+        "/assets/img/products/imolove-pave-ring.webp",
+        "/assets/img/products/imolove-half-eternity-band.webp"
+      ],
+      "labels": [
+        "Pavé ring",
+        "Eternity band"
+      ],
+      "say": "One buyer's gold ring turned silver after two months of daily wear. Another saw no real fading after three. One started to tarnish at eleven months."
+    },
+    {
+      "kicker": "Lower risk · from $25.99",
+      "title": "Pick earrings or white gold",
+      "bullets": [
+        "Earrings rub less than rings",
+        "Fading shows less on white gold",
+        "Take rings off around water"
+      ],
+      "images": [
+        "/assets/img/products/imolove-stud-earrings.webp"
+      ],
+      "say": "Want less risk? Choose earrings, because they rub less. Or white gold plating, where fading is harder to see. And take rings off before you shower."
+    },
+    {
+      "kicker": "Before you buy",
+      "tone": "warn",
+      "title": "Don't count on the <span style=\"color:#f5a524\">warranty</span>",
+      "bullets": [
+        "It covers manufacturing defects",
+        "Returns: 30 days, unworn, you pay",
+        "Few reviews, none on Trustpilot"
+      ],
+      "images": [
+        "/assets/img/products/imolove-half-eternity-band.webp"
+      ],
+      "say": "The warranty covers defects, so don't count on it for fading. Returns must be unworn, within thirty days. And there are only a few reviews so far."
+    },
+    {
+      "kicker": "Verdict",
+      "title": "Now and then → <span style=\"color:#f5a524\">fine</span><br>All day, every day → <span style=\"color:#f5a524\">risky</span>",
+      "titleSize": 62,
+      "bullets": [
+        "Code <b>win88</b>: 10% off"
+      ],
+      "images": [
+        "/assets/img/products/imolove-stud-earrings.webp"
+      ],
+      "url": "FULL GUIDE · WISECHOICEKR.COM",
+      "say": "For occasional wear, it looks fine. For a ring you never take off, plated silver is risky. More on WiseChoice K R dot com.",
+      "pause": 1.2
+    }
+  ]
+}
