@@ -5,7 +5,7 @@ description: "An honest review of Piscifun, the US fishing brand behind the Carb
 category: fitness-outdoors
 author: editorial-team
 date: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-27
 rating: 7.8
 product:
   name: "Piscifun (piscifun.com)"
@@ -84,7 +84,7 @@ This review is based on Piscifun's product pages, policies and ratings, plus Tru
 | # | Reel | Type | Price | Store rating |
 | --- | --- | --- | --- | --- |
 | 1 | Carbon X | Carbon spinning | $56.99–$69.99 | 4.79 (48) |
-| 2 | Carbon X II | Carbon spinning | $64.99–$76.99 | 4.90 (59) |
+| 2 | Carbon X II | Carbon spinning | $67.99–$76.99 | 4.90 (59) |
 | 3 | AlinoX 300 | Low-profile baitcaster | $104.99–$109.99 | 4.92 (26) |
 | 4 | Chaos XS | Round baitcaster | $52.99–$57.99 | 4.80 (487) |
 | 6 | Viper X | Graphite spinning | $34.99–$59.99 | 4.80 (369) |

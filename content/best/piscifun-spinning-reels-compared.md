@@ -6,7 +6,7 @@ description: "Piscifun's five spinning reels side by side: the $34.99 Viper X, t
 category: fitness-outdoors
 author: editorial-team
 date: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-27
 intro: |
   Piscifun sells five spinning reel lines, and their names don't make the differences obvious. In short: the **Viper X** is the budget graphite reel, the **Carbon X** and **Carbon X II** are the light carbon-body reels most people buy, the **Carbon Prism** is a lighter-spooled, colourful take on the X II, and the **NautiX** is the aluminium-bodied saltwater option. Below we match each one to a use, from **cheapest to most specialised**. Specs and claims are Piscifun's own; ratings are from its store (December 2026). We haven't tested these reels.
 products:
@@ -46,7 +46,7 @@ products:
       Store rating: "4.79 (48)"
   - name: "Piscifun Carbon X II Lightweight Spinning Reel"
     badge: "Best Rated"
-    price: "$64.99–$76.99"
+    price: "$67.99–$76.99"
     merchant: "Piscifun"
     link: "https://www.piscifun.com/products/piscifun-carbon-x-ii-spinning-reels?ref=win88"
     linkId: piscifun-carbon-x-ii
@@ -111,7 +111,7 @@ faqs:
 | --- | --- | --- | --- | --- | --- |
 | Viper X | Graphite | 500–5000 | Not quoted | **$34.99**–$59.99 | 4.80 (**369**) |
 | Carbon X | Carbon | 500–4000 | 5.1 oz | $56.99–$69.99 | 4.79 (48) |
-| Carbon X II | Carbon | 1000–3000 | 5.5 oz (1000) | $64.99–$76.99 | **4.90** (59) |
+| Carbon X II | Carbon | 1000–3000 | 5.5 oz (1000) | $67.99–$76.99 | **4.90** (59) |
 | Carbon Prism | Carbon | 2000 | 7.2 oz (2000) | $76.99 | 4.80 (65) |
 | NautiX | Aluminium | 3000–6000 | Not quoted | $94.99–$109.99 | 4.60 (28) |
 
@@ -127,6 +127,8 @@ Weights are Piscifun's figures for specific sizes, so they aren't directly compa
 
 ## Before you order
 
+- **Stock on 27 December 2026:** the NautiX was only available in size 4000 ($99.99); 3000, 5000 and 6000 were sold out. The Carbon X II in Seafoam Mint and the Viper X in purple were sold out too.
+- **Store code:** ICE15 took 15% off the Viper X and the ice-fishing Carbon X listing in our cart test that day, but not the Carbon X II.
 - **US only.** Piscifun ships to the United States only, free over $48.99.
 - **Flash-sale listings:** promotional items aren't refundable, so be sure about the size before ordering.
 - **Warranty:** 1 year on defects. Rinse reels after saltwater use, since poor maintenance isn't covered.

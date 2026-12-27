@@ -1,0 +1,87 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "youtube": {
+    "title": "Which Piscifun Spinning Reel? $35 vs $68 vs $100 #shorts",
+    "description": "Three Piscifun spinning reels compared: the Viper X (from $34.99), Carbon X II (from $67.99) and NautiX for saltwater ($99.99 in size 4000). Full comparison: https://wisechoicekr.com/best/piscifun-spinning-reels-compared/\n\nShips to the US only.\n\nPrices from Piscifun on 27 December 2026 and may change. Based on published specs, store policies and buyer ratings, not hands-on testing.\n\nDisclosure: links may be affiliate links; we may earn a commission at no extra cost to you.\n\nNarrated with an AI voice.\n\n#fishing #piscifun #spinningreel #bassfishing #fishinggear"
+  },
+  "scenes": [
+    {
+      "kicker": "Spinning reels",
+      "title": "$35, $68 or <span style=\"color:#f5a524\">$100</span>?",
+      "bullets": [
+        "Viper X",
+        "Carbon X II",
+        "NautiX"
+      ],
+      "images": [
+        "/assets/img/products/piscifun-spinning-trio.webp"
+      ],
+      "say": "Three Piscifun spinning reels. Thirty five, sixty eight or a hundred dollars. Which one do you need?"
+    },
+    {
+      "kicker": "Viper X · from $34.99",
+      "title": "The easy first reel",
+      "bullets": [
+        "<b>4.8/5</b> from 369 store ratings",
+        "Sizes 500 to 5000",
+        "Graphite body"
+      ],
+      "images": [
+        "/assets/img/products/piscifun-viper-x.webp"
+      ],
+      "say": "The Viper X starts at thirty five dollars. It scores four point eight out of five from three hundred sixty nine ratings, and it comes in six sizes. Great for beginners."
+    },
+    {
+      "kicker": "Carbon X II · from $67.99",
+      "title": "Light, for bass and trout",
+      "bullets": [
+        "Carbon body, <b>5.5 oz</b> (size 1000)",
+        "Up to 22 lb drag",
+        "<b>4.9/5</b> from 59 store ratings"
+      ],
+      "images": [
+        "/assets/img/products/piscifun-carbon-x-ii.webp"
+      ],
+      "say": "The Carbon X two starts at sixty eight dollars. The carbon body weighs just five and a half ounces in the smallest size. It has the highest rating here, four point nine."
+    },
+    {
+      "kicker": "NautiX 4000 · $99.99",
+      "title": "Made for saltwater",
+      "bullets": [
+        "Aluminum body",
+        "<b>4.6/5</b> from 28 store ratings",
+        "Only size 4000 in stock on Dec 27"
+      ],
+      "images": [
+        "/assets/img/products/piscifun-nautix.webp"
+      ],
+      "say": "The NautiX costs a hundred dollars. Its aluminum body is made for saltwater. But only size four thousand was in stock when we checked."
+    },
+    {
+      "kicker": "Before you buy",
+      "tone": "warn",
+      "title": "Sale items <span style=\"color:#f5a524\">can't be refunded</span>",
+      "bullets": [
+        "Only full-price items get refunds",
+        "You pay return shipping",
+        "Ships to the <b>US only</b>"
+      ],
+      "images": [
+        "/assets/img/products/piscifun-carbon-x-ii.webp"
+      ],
+      "say": "Pick your size carefully. Piscifun only refunds full price items, and most of these are on sale. It also ships to the U S only."
+    },
+    {
+      "kicker": "Verdict",
+      "title": "Budget → <span style=\"color:#f5a524\">Viper&nbsp;X</span><br>Bass, trout → <span style=\"color:#f5a524\">Carbon&nbsp;X&nbsp;II</span><br>Saltwater → <span style=\"color:#f5a524\">NautiX</span>",
+      "titleSize": 64,
+      "images": [
+        "/assets/img/products/piscifun-spinning-trio.webp"
+      ],
+      "url": "COMPARISON · WISECHOICEKR.COM",
+      "say": "On a budget, get the Viper X. For bass and trout, the Carbon X two. For saltwater, the NautiX. Full comparison on WiseChoice K R dot com.",
+      "pause": 1.2
+    }
+  ]
+}

@@ -128,7 +128,7 @@ Rule: panfish jigging = inline. Walleye, trout, pike = spinning.
 ### Instagram
 Inline or spinning ice reel? 🧊🎣
 🔹 ICX Frost: inline, magnetic drop
-🔹 Carbon X 500/1000: more drag
+🔹 Carbon X 500/1000: costs less, very light
 🔥 Heated bibs for long days
 Full guide: link in bio 🔗
 .
