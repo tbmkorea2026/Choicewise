@@ -1,0 +1,100 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "youtube": {
+    "title": "Motorcycle Dash Cam or CarPlay Screen? Mercylion vs CPMC #shorts",
+    "description": "Three ways to record your ride: the Mercylion M1000 ($199), CPMC X6 with CarPlay (from $275) and Mercylion M3500 with a 4K front camera ($359). Full comparison: https://wisechoicekr.com/best/mercylion-vs-cpmc-motorcycle-dash-cam/\n\nCode PARKCHOICE took 18% off the CPMC X6 in our cart on 27 December 2026.\n\nPrices from each store on 27 December 2026 and may change. Based on published specs, store policies and owner reviews, not hands-on testing.\n\nDisclosure: links may be affiliate links; we may earn a commission at no extra cost to you.\n\nNarrated with an AI voice.\n\n#motorcycle #dashcam #carplay #motorcyclegear #motovlog"
+  },
+  "scenes": [
+    {
+      "kicker": "Motorcycle dash cams",
+      "title": "Camera only, or <span style=\"color:#f5a524\">CarPlay too?</span>",
+      "bullets": [
+        "Mercylion: dash cams",
+        "CPMC: CarPlay + cameras"
+      ],
+      "images": [
+        "/assets/img/products/mercylion-m1000.webp",
+        "/assets/img/products/cpmc-x6.webp"
+      ],
+      "labels": [
+        "Mercylion M1000",
+        "CPMC X6"
+      ],
+      "say": "Want a dash cam for your motorcycle? First decide: just cameras, or maps and music too?"
+    },
+    {
+      "kicker": "Mercylion M1000 · $199",
+      "title": "Fit it and forget it",
+      "bullets": [
+        "1080p front and rear",
+        "No screen on the handlebar",
+        "Records bumps while parked"
+      ],
+      "images": [
+        "/assets/img/products/mercylion-m1000.webp"
+      ],
+      "say": "The Mercylion M one thousand costs two hundred dollars. It has no screen, so there's nothing on your handlebar to steal. You watch clips on your phone."
+    },
+    {
+      "kicker": "CPMC X6 · from $275",
+      "title": "Maps, calls and cameras",
+      "bullets": [
+        "6.25-inch CarPlay screen",
+        "<b>2K</b> front and rear",
+        "No parking mode listed"
+      ],
+      "images": [
+        "/assets/img/products/cpmc-x6.webp"
+      ],
+      "say": "The C P M C X six starts at two seventy five. You get wireless CarPlay on a big screen, plus two K cameras front and rear."
+    },
+    {
+      "kicker": "Mercylion M3500 · $359",
+      "tone": "warn",
+      "title": "4K? <span style=\"color:#f5a524\">Only the front</span>",
+      "bullets": [
+        "Title says 4K front and rear",
+        "Specs list a <b>1080p</b> rear camera",
+        "No CarPlay listed"
+      ],
+      "images": [
+        "/assets/img/products/mercylion-m3500.webp"
+      ],
+      "say": "Watch out with the M thirty five hundred. The title says four K front and rear, but its own specs list just ten eighty P for the rear."
+    },
+    {
+      "kicker": "Before you buy",
+      "tone": "warn",
+      "title": "Returns <span style=\"color:#f5a524\">cost you</span>",
+      "bullets": [
+        "Mercylion: shipping + tariffs to China",
+        "CPMC: shipping + <b>15%</b> fee",
+        "Test it before you run the cables"
+      ],
+      "images": [
+        "/assets/img/products/cpmc-x6-back.webp"
+      ],
+      "say": "Changing your mind is expensive with both. Mercylion returns go to China, and C P M C charges fifteen percent. So test it before you run the cables."
+    },
+    {
+      "kicker": "Verdict",
+      "title": "Simple → <span style=\"color:#f5a524\">M1000</span><br>Maps too → <span style=\"color:#f5a524\">CPMC&nbsp;X6</span>",
+      "titleSize": 72,
+      "bullets": [
+        "CPMC code <b>PARKCHOICE</b>: 18% off"
+      ],
+      "images": [
+        "/assets/img/products/mercylion-m1000.webp",
+        "/assets/img/products/cpmc-x6.webp"
+      ],
+      "labels": [
+        "M1000",
+        "CPMC X6"
+      ],
+      "url": "FULL GUIDE · WISECHOICEKR.COM",
+      "say": "Keep it simple with the M one thousand. Want maps? Get the X six. Code park choice takes eighteen percent off. More on WiseChoice K R dot com.",
+      "pause": 1.2
+    }
+  ]
+}

@@ -6,7 +6,7 @@ description: "Mercylion's M1000 ($199) and M3500 ($359) are dedicated motorcycle
 category: tech
 author: editorial-team
 date: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 intro: |
   All three of these record the road in front of and behind your motorcycle. The question is what else you want on the handlebar. The **Mercylion M1000** has no screen at all. The **Mercylion M3500** has a small screen for the cameras and ride data. The **CPMC X6** is a CarPlay and Android Auto display that also records.
 products:
@@ -69,7 +69,7 @@ faqs:
   - q: "Which one records while the bike is parked?"
     a: "Mercylion lists collision-triggered parking recording for both the M1000 and M3500. CPMC doesn't list a parking mode for the X6."
   - q: "Which one is cheapest after discounts?"
-    a: "The M1000. During the Christmas sale, Mercylion's cart took 20% off, making it about $159 and the M3500 about $287. CPMC's X6 drops from $275 to about $226 with code PARKCHOICE, if it applies to sale-priced items."
+    a: "The M1000. During the Christmas sale, Mercylion's cart took 20% off, making it about $159 and the M3500 about $287. CPMC's X6 dropped from $275 to $225.50 with code PARKCHOICE in our cart on 27 December 2026."
   - q: "Can I install one myself?"
     a: "Owners of all three describe doing it, but allow a few hours. You need to run cables to the front, rear and battery, which may mean removing fairings."
 ---
