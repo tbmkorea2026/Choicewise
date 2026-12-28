@@ -20,7 +20,7 @@ function pill(c, s, x, y, size, bg, fg, o = {}) {
   c.fillStyle = bg; rr(c, x - w / 2, y - size * 0.85, w, size * 1.7, size * 0.85); c.fill(); text(c, s, x, y + size * 0.04, size, fg, o);
 }
 // Word-by-word captions: up to 3 words / 16 characters at a time, the spoken word in orange.
-const CAPY = 1385;
+let CAPY = 1385;
 function captions(c, t, TL) {
   const l = TL.find((q) => t >= q.s && t < q.e) || (t >= TL[TL.length - 1].s ? TL[TL.length - 1] : null);
   if (!l) return;
@@ -41,3 +41,8 @@ function captions(c, t, TL) {
   cur.forEach((q, i) => { const on = t >= q.s; text(c, q.w, x, 0, size, on && t < q.e ? OR : '#fff', { align: 'left', stroke: 26 }); x += ws[i] + sp; });
   c.restore();
 }
+// Product photo on a white rounded card.
+function card(c, im, x, y, w, h, r = 0) {
+  at(c, x, y, 1, r, () => { c.fillStyle = 'rgba(0,0,0,.35)'; rr(c, -w / 2 + 8, -h / 2 + 18, w, h, 44); c.fill(); c.save(); rr(c, -w / 2, -h / 2, w, h, 44); c.fillStyle = '#fff'; c.fill(); c.clip(); const q = Math.min((w - 40) / im.width, (h - 40) / im.height); c.drawImage(im, -im.width * q / 2, -im.height * q / 2, im.width * q, im.height * q); c.restore(); });
+}
+function flash(c, t, TL, ids) { for (const k of ids) { const d = Math.abs(t - TL.find((q) => q.id === k).s); if (d < 0.09) { c.fillStyle = `rgba(255,255,255,${0.6 * (1 - d / 0.09)})`; c.fillRect(0, 0, W, H); } } }
