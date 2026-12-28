@@ -144,6 +144,7 @@ function build({ includeDrafts = process.argv.includes('--drafts'), devReload = 
   }
 
   const ctx = {
+    shorts: readJson('shorts.json'),
     site, categories: visibleCategories, catMap, authors, authorMap, content, devReload,
     year: YEAR,
     month: new Date().toLocaleDateString('en-US', { month: 'long', timeZone: 'UTC' }),
@@ -170,6 +171,7 @@ function build({ includeDrafts = process.argv.includes('--drafts'), devReload = 
   write('/reviews/', pages.reviewsIndex(ctx));
   write('/best/', pages.bestIndex(ctx));
   write('/search/', pages.searchPage(ctx));
+  write('/shorts/', pages.shortsPage(ctx));
   write('/404.html', pages.notFound(ctx));
   for (const cat of builtCategories) write(`/category/${cat.slug}/`, pages.category(ctx, cat));
   for (const r of content.reviews) write(r.url, pages.review(ctx, r));

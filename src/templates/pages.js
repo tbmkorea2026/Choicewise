@@ -567,6 +567,37 @@ ${listingHead('Search', 'Find reviews, best-of guides and products.', crumbs)}
   return layout(ctx, { title: 'Search', description: 'Search WiseChoiceKR reviews and guides.', url: '/search/', noindex: true }, body);
 }
 
+/** Landing page for the YouTube channel link: products from each Short, newest first (src/data/shorts.json). */
+function shortsPage(ctx) {
+  const { content } = ctx;
+  const all = new Map([...content.roundups, ...content.reviews].map((r) => [r.url, r]));
+  const now = Date.now();
+  const items = ctx.shorts.map((s) => {
+    const r = all.get(s.url);
+    if (!r) throw new Error(`shorts.json: no article at ${s.url}`);
+    const products = (r.type === 'review' ? [r.product] : r.products.slice(0, 3)).filter((p) => p.goUrl);
+    const codes = products.map((p) => p.coupon && p.coupon.code);
+    const shared = codes.length > 1 && codes[0] && codes.every((x) => x === codes[0]);
+    const later = s.at && Date.parse(s.at) > now;
+    return html`<article class="short"${later ? ` data-at="${esc(s.at)}" hidden` : ''}>
+      <h2 class="short__title"><a href="${r.url}">${esc(s.title)}</a></h2>
+      <ul class="short__products">${products.map((p) => html`<li class="short__product">
+        <img src="${esc(p.image)}" alt="" width="72" height="72" loading="lazy" decoding="async">
+        <div><p class="short__name">${esc(p.name)}</p>${p.price ? html`<p class="short__price">${esc(p.price)}</p>` : ''}</div>
+        ${c.ctaButton(p, { size: 'sm', label: 'Visit Site' })}
+        ${shared ? '' : c.coupon(p, { compact: true })}
+      </li>`)}</ul>
+      ${shared ? c.coupon(products[0], { compact: true }) : ''}
+      <a class="link-arrow" href="${r.url}">Read the full guide ${icon('arrowRight', { size: 16 })}</a>
+    </article>`;
+  });
+  const body = html`
+${listingHead('Products from our Shorts', 'Saw a video on YouTube? Find the product, today\u2019s code and the full guide here. Newest videos first. We may earn a commission if you buy through these links.', [HOME_CRUMB, { name: 'Shorts' }])}
+<section class="section section--tight"><div class="container container--narrow shorts">${items}</div></section>
+<script>document.querySelectorAll('.short[data-at]').forEach(function(e){if(Date.parse(e.getAttribute('data-at'))<=Date.now())e.hidden=false})</script>`;
+  return layout(ctx, { title: 'Products from Our YouTube Shorts', description: 'Products, discount codes and full buying guides from WiseChoiceKR YouTube Shorts.', url: '/shorts/', noindex: true }, body);
+}
+
 function notFound(ctx) {
   const { content, catMap } = ctx;
   const body = html`
@@ -592,4 +623,4 @@ function goRedirect(url) {
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><meta name="referrer" content="strict-origin-when-cross-origin"><title>Redirecting…</title><meta http-equiv="refresh" content="0;url=${safe}"><script>location.replace(${JSON.stringify(url).replace(/</g, '\\u003c')})</script></head><body><p>Redirecting to the retailer… <a href="${safe}" rel="sponsored nofollow">Continue</a></p></body></html>`;
 }
 
-module.exports = { home, review, roundup, category, categoriesIndex, reviewsIndex, bestIndex, authorPage, staticPage, searchPage, notFound, goRedirect };
+module.exports = { home, review, roundup, category, categoriesIndex, reviewsIndex, bestIndex, authorPage, staticPage, searchPage, shortsPage, notFound, goRedirect };

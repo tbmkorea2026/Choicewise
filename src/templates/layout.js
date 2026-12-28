@@ -97,6 +97,7 @@ function footer(ctx) {
         <li><a href="/best/">Best-of Guides</a></li>
         <li><a href="/reviews/">All Reviews</a></li>
         <li><a href="/categories/">All Categories</a></li>
+        <li><a href="/shorts/">From Our Shorts</a></li>
         <li><a href="/search/">Search</a></li>
       </ul>
     </div>
