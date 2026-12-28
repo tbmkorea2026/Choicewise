@@ -1,0 +1,58 @@
+/*
+{
+  "voice": "am_puck", "speed": 1.12, "wind": 0, "tail": 0.9, "font": "Press Start 2P",
+  "images": { "rg": "assets/img/products/anbernic-rg34xx.webp", "dock": "assets/img/products/jsaux-4in1-dock.webp" },
+  "lines": [
+    { "id": "hook", "text": "New handheld. You don't like it. Now what?", "gap": 0.35, "sfx": [["coin", 0.1], ["beep", 1.1], ["beep", 1.35], ["lose", 1.9]] },
+    { "id": "fee", "text": "Sending it back to Anbernic costs at least {$35.|thirty-five dollars.}", "gap": 0.25, "sfx": [["thud", 0.3], ["coin", 1.6], ["coin", 1.8], ["coin", 2.0], ["lose", 2.5]] },
+    { "id": "frac", "text": "Even if you only paid {57.|fifty-seven.}", "gap": 0.25, "sfx": [["beep", 0.5], ["lose", 1.2]] },
+    { "id": "js", "text": "At {JSAUX,|Jay Sawks,} you just pay the postage.", "gap": 0.2, "sfx": [["whoosh", 0], ["coin", 1.2]] },
+    { "id": "hp", "text": "Trustpilot? 2.1, against 4.9.", "gap": 0.35, "sfx": [["thud", 0.1], ["lose", 0.9], ["coin", 1.9]] },
+    { "id": "but", "text": "But {JSAUX|Jay Sawks} doesn't sell consoles. Just docks, cases and coolers.", "sfx": [["beep", 0.4], ["coin", 2.0], ["coin", 2.4], ["coin", 2.9]] },
+    { "id": "love", "text": "And on Anbernic's own store, buyers rate this one 4.9.", "gap": 0.2, "sfx": [["whoosh", 0], ["coin", 2.6]] },
+    { "id": "tip", "text": "So if you buy it, test it on day one. Defects get a free exchange for 15 days.", "gap": 0.2, "sfx": [["coin", 0.6], ["beep", 2.4], ["beep", 3.2]] },
+    { "id": "q", "text": "What was your first handheld?", "gap": 0.3, "sfx": [["coin", 0.2]] },
+    { "id": "link", "text": "Links are on our channel page.", "sfx": [["coin", 0.1]] }
+  ],
+  "youtube": {
+    "title": "Read This Before You Buy an Anbernic (The $35 Return Fee)",
+    "description": "Changing your mind about an Anbernic handheld costs 25% of the order, at least $35, plus a label fee. JSAUX, which sells docks, cases and coolers, only asks you to pay return shipping. Both give you 15 days (7 on some JSAUX items).\n\nLinks: open our channel page and tap the first link (wisechoicekr.com/shorts).\n\nFull comparison: https://wisechoicekr.com/best/anbernic-vs-jsaux/\n\nShown: Anbernic RG 34XX ($56.99; 4.9 from 115 reviews on Anbernic's own store). Trustpilot: anbernic.com 2.1 from 45 reviews, JSAUX 4.9 from 925. Prices, policies and scores checked on 27 December 2026 and may change.\n\nThe scenes are illustrations. Based on published store information and buyer reviews, not hands-on testing.\n\nDisclosure: links may be affiliate links; we may earn a commission at no extra cost to you.\n\nNarrated with an AI voice.\n\n#anbernic #jsaux #retrogaming #handheld #steamdeck "
+  }
+}
+*/
+FONT = '"Press Start 2P"'; FW = 400; CAPY = 1330; CAPON = '#ffe14d'; CAPSC = '#0b0820'; CAPSIZE = 66; CAPSTROKE = 24;
+// The world is drawn at 270×480 and scaled up 4×, so everything has real pixels.
+let px;
+const R = (c, col, x, y, w, h) => { c.fillStyle = col; c.fillRect(Math.round(x), Math.round(y), Math.round(w), Math.round(h)); };
+function spr(c, rows, pal, x, y, s = 1) { rows.forEach((r, j) => [...r].forEach((ch, i) => { if (pal[ch]) R(c, pal[ch], x + i * s, y + j * s, s, s); })); }
+const HERO = ['..rrrr..', '.rrrrrr.', '.hssks..', '.hsssss.', '..ssss..', '.bbybb..', 'sbbbbbs.', '.bbbbb..', '.nn.nn..', '.kk.kk..'], HP = { r: '#e8304a', h: '#6b3a1e', s: '#ffcf9e', k: '#201a33', b: '#2f7df0', y: '#ffe14d', n: '#1b3f8f' };
+const BOSS = ['.p......p.', '.pp....pp.', '.pppppppp.', 'pppppppppp', 'ppwwppwwpp', 'ppwkppkwpp', 'pppppppppp', 'pkwkwkwkwp', 'ppkkkkkkpp', '.pppppppp.', 'pp.pppp.pp', 'pp..pp..pp'], BP = { p: '#a336d9', w: '#fff', k: '#1a0f2e' };
+const COIN = ['.yyy.', 'ywyoy', 'ywyoy', 'ywyoy', '.ooo.'], CP = { y: '#ffd23f', w: '#fff6c2', o: '#d98a12' };
+function sky(c, a, b, t, d = 0) { for (let i = 0; i < 24; i++) R(c, mixc(a, b, i / 23), 0, i * 20, 270, 20); for (let i = 0; i < 40; i++) if (Math.sin(t * 3 + i * 2) > -0.4) R(c, '#fff', hash(i) * 270, hash(i + 40) * 200, 1 + (i % 5 === 0), 1 + (i % 5 === 0)); for (let i = 0; i < 9; i++) { const h = 30 + hash(i + 7) * 60; R(c, mixc(b, '#0b0820', 0.45), ((i * 38 - t * d * 0.3) % 342 + 342) % 342 - 40, 285 - h, 34, h); } for (let i = -1; i < 19; i++) { const x = ((i * 16 - t * d) % 304 + 304) % 304 - 20; R(c, '#c8552e', x, 285, 16, 16); R(c, '#e8824f', x, 285, 15, 3); R(c, '#8a3418', x, 300, 16, 1); for (let j = 1; j < 13; j++) { R(c, j % 2 ? '#8a3418' : '#9c4122', x + (j % 2) * 8 - 8, 285 + j * 16, 15, 15); } } }
+function handheld(c, x, y, s, scr) { at(c, x, y, s, 0, () => { R(c, '#1a1433', -92, -46, 184, 96); R(c, '#7d6bd6', -90, -48, 180, 92); R(c, '#9c8cf0', -90, -48, 180, 4); R(c, '#1a1433', -52, -40, 104, 76); c.save(); c.beginPath(); c.rect(-48, -36, 96, 68); c.clip(); scr(c); c.restore(); R(c, '#2b2150', -80, -12, 20, 6); R(c, '#2b2150', -73, -19, 6, 20); for (const [a, b, col] of [[72, -18, '#e8304a'], [80, -10, '#ffd23f'], [64, -10, '#3fc46a'], [72, -2, '#2f7df0']]) R(c, col, a - 3, b - 3, 7, 7); R(c, '#2b2150', -20, 39, 12, 3); R(c, '#2b2150', 6, 39, 12, 3); }); }
+function pw(c, s, x, y, size, col, o = {}) { text(c, s, x, y, size, col, { stroke: size * 0.32, sc: '#0b0820', ...o }); }
+function draw(c, t, TL, IMG) {
+  const { l, id, u, wd } = now(t, TL); if (!px) { px = document.createElement('canvas'); px.width = 270; px.height = 480; } const q = px.getContext('2d'); q.setTransform(1, 0, 0, 1, 0, 0); q.globalAlpha = 1; q.imageSmoothingEnabled = false; const over = []; const hop = (k) => Math.abs(Math.sin(t * 8 + k)) * 4;
+  const coin = (x, y, s = 2) => { const w = Math.abs(Math.cos(t * 6 + x)); at(q, x, y, 1, 0, () => { q.scale(Math.max(0.2, w), 1); spr(q, COIN, CP, -2.5 * s, -2.5 * s, s); }); };
+  if (id === 'hook') {
+    sky(q, '#1c1050', '#7a3fd0', t, 20); const no = u > 1.35, over2 = u > 1.85; handheld(q, 135, 175 + Math.sin(t * 3) * 3, 1.42, (g) => { R(g, over2 ? '#3a0a18' : '#0f3a2a', -48, -36, 96, 68); });
+    if (!over2) { over.push(() => { text(c, 'LIKE IT?', 540, 600, 54, '#b8ffcf'); text(c, 'YES', 440, 730, 48, !no ? '#ffe14d' : '#6fb58a'); text(c, 'NO', 660, 730, 48, no ? '#ffe14d' : '#6fb58a'); if (Math.sin(t * 16) > -0.5) text(c, '>', no ? 580 : 344, 730, 48, '#fff'); }); } else over.push(() => { if (Math.sin(t * 14) > -0.6) { text(c, 'GAME', 540, 630, 88, '#ff5a6e'); text(c, 'OVER', 540, 750, 88, '#ff5a6e'); } }); over.push(() => pw(c, 'NEW ITEM!', 540, 250, 92, '#ffe14d'));
+  } else if (id === 'fee' || id === 'frac') {
+    sky(q, '#2a0a3a', '#d1386a', t, 0); const pay = id === 'fee' ? clamp((u - 1.5) / 1) : 1, left = Math.round(57 - 35 * pay); spr(q, HERO, HP, 34, 285 - 60 - (id === 'fee' ? 0 : 0) + (pay > 0 && pay < 1 ? Math.sin(t * 40) * 1 : 0), 6); const by = 285 - 120 + Math.sin(t * 5) * 4; spr(q, BOSS, BP, 140, by, 10); for (let i = 0; i < 8; i++) { const k = (pay * 1.6 - i * 0.09); if (k > 0 && k < 1) coin(mixn(60, 190, k), 220 - Math.sin(k * Math.PI) * 70); }
+    over.push(() => { pw(c, id === 'fee' ? 'RETURN FEE' : 'YOU PAID $57', 540, 220, id === 'fee' ? 96 : 78, '#fff'); if (pay > 0.3) pw(c, '-$35', 540, 400, 150, '#ff5a6e'); if (id === 'frac') { const k = ease((u - 0.4) / 0.8); c.fillStyle = '#0b0820'; c.fillRect(100, 530, 880, 84); c.fillStyle = '#3fc46a'; c.fillRect(112, 542, 856, 60); c.fillStyle = '#e8304a'; c.fillRect(112 + 856 * (1 - 0.614 * k), 542, 856 * 0.614 * k, 60); pw(c, '+ LABEL FEE', 700, 572, 36, '#fff'); } });
+  } else if (id === 'js') {
+    sky(q, '#0a3a4a', '#2fc4a8', t, 40); spr(q, HERO, HP, 40, 225 - hop(0), 6); R(q, '#d99a5b', 150, 225, 70, 60); R(q, '#eab57a', 150, 225, 70, 10); R(q, '#b0763f', 181, 225, 8, 60); const k = clamp((u - 0.9) / 0.6); if (k > 0) coin(mixn(70, 185, k), 215 - Math.sin(k * 3.14) * 60, 3); over.push(() => { pw(c, 'JSAUX', 540, 230, 140, '#7dffd8'); pw(c, 'POSTAGE ONLY', 540, 420, 68, '#fff'); });
+  } else if (id === 'hp') {
+    sky(q, '#101a5a', '#3f6fe0', t, 0); const a = wd(/2.1/), b = wd(/4.9/), ka = ease((t - a + 0.1) * 2), kb = ease((t - b + 0.1) * 2); handheld(q, 72, 232 + (ka > 0 ? Math.sin(t * 30) * 1.5 : 0), 0.66, (g) => R(g, '#3a0a18', -48, -36, 96, 68)); at(q, 200, 240 - hop(1), 1, 0, () => { R(q, '#1a1433', -36, -14, 72, 30); R(q, '#c9d3da', -34, -12, 68, 26); R(q, '#1a1433', -24, 0, 10, 6); R(q, '#1a1433', -6, 0, 10, 6); R(q, '#1a1433', 12, 0, 10, 6); R(q, '#7dffd8', 26, -8, 4, 4); });
+    over.push(() => { pw(c, 'TRUSTPILOT', 540, 200, 92, '#fff'); [['ANBERNIC', 2.1, ka, 280, '#ff5a6e'], ['JSAUX', 4.9, kb, 800, '#3fe07a']].forEach(([n, v, k, x, col]) => { pw(c, n, x, 380, 46, '#fff'); c.fillStyle = '#0b0820'; c.fillRect(x - 220, 440, 440, 76); c.fillStyle = '#3a3560'; c.fillRect(x - 208, 452, 416, 52); c.fillStyle = col; c.fillRect(x - 208, 452, Math.round(416 * mixn(1, v / 5, k) / 16) * 16, 52); if (k > 0.2) pw(c, String(v), x, 620, 104, col); }); pw(c, 'VS', 540, 780, 80, '#ffe14d'); });
+  } else if (id === 'but') {
+    sky(q, '#0a3a4a', '#2fc4a8', t, 30); spr(q, HERO, HP, 20, 225 - hop(0), 6); over.push(() => { pw(c, t < wd(/Just/) ? 'NO CONSOLES' : 'ONLY GEAR', 540, 230, 84, '#7dffd8'); [[/docks/, 'DOCKS', 440], [/cases/, 'CASES', 660], [/coolers/, 'COOLERS', 880]].forEach(([re, s, y], i) => { const k = t - wd(re); if (k < -0.05) return; c.fillStyle = '#0b0820'; c.fillRect(420, y - 84, 600, 168); c.fillStyle = '#7dffd8'; c.fillRect(432, y - 72, 576, 144); c.fillStyle = '#0f4a50'; c.fillRect(444, y - 60, 552, 120); pw(c, s, 720, y, 60, '#fff'); }); });
+  } else if (id === 'love' || id === 'tip') {
+    sky(q, '#1c1050', '#7a3fd0', t, 26); const tip = id === 'tip'; if (tip) { spr(q, HERO, HP, 20, 225 - hop(0), 6); for (let i = 0; i < 15; i++) { const on = i < Math.floor((t - wd(/free/)) * 9); R(q, on ? '#3fc46a' : '#2b2150', 104 + (i % 5) * 32, 175 + Math.floor(i / 5) * 34, 28, 30); R(q, on ? '#8ff0ac' : '#433680', 104 + (i % 5) * 32, 175 + Math.floor(i / 5) * 34, 28, 3); } over.push(() => { for (let i = 0; i < 15; i++) text(c, String(i + 1), 472 + (i % 5) * 128, 766 + Math.floor(i / 5) * 136, 34, '#fff'); }); }
+    over.push(() => { if (tip) { pw(c, 'QUEST:', 540, 210, 70, '#ffe14d'); pw(c, 'TEST ON DAY 1', 540, 340, 70, '#fff'); pw(c, 'FREE SWAP', 540, 520, 62, '#8ff0ac'); return; } c.fillStyle = '#0b0820'; c.fillRect(120, 330, 840, 720); c.fillStyle = '#ffe14d'; c.fillRect(136, 346, 808, 688); c.fillStyle = '#fff'; c.fillRect(156, 366, 768, 648); imgIn(c, IMG.rg, 540, 640, 700, 500); pw(c, 'RG 34XX $56.99', 540, 950, 44, '#fff'); pw(c, 'OWN STORE', 540, 180, 80, '#fff'); if (t > wd(/4.9/) - 0.1) for (let i = 0; i < 5; i++) text(c, '★', 260 + i * 140, 1110 - 0, 110, '#ffe14d', { stroke: 24, sc: '#0b0820' }); });
+  } else {
+    sky(q, '#1c1050', '#d1386a', t, 60); const lk = id === 'link'; spr(q, HERO, HP, 106, 225 - hop(0) * 2, 6); for (let i = 0; i < 6; i++) coin(((i * 60 - t * 60) % 360 + 360) % 360 - 30, 205 - (i % 2) * 24, 3);
+    over.push(() => { if (!lk) { pw(c, 'YOUR FIRST', 540, 300, 84, '#fff'); pw(c, 'HANDHELD?', 540, 440, 94, '#ffe14d'); if (Math.sin(t * 9) > -0.3) pw(c, 'PRESS COMMENT', 540, 620, 52, '#7dffd8'); } else { [['rg', 'RG 34XX', '$56.99', 290], ['dock', 'JSAUX DOCK', '$21.99', 790]].forEach(([k, a, b, x]) => { c.fillStyle = '#0b0820'; c.fillRect(x - 230, 200, 460, 480); c.fillStyle = '#fff'; c.fillRect(x - 216, 214, 432, 452); imgIn(c, IMG[k], x, 390, 390, 300); text(c, a, x, 570, 36, '#0b0820'); text(c, b, x, 625, 42, '#c2331f'); }); pw(c, 'LINKS ON OUR', 540, 1210 - 420, 56, '#fff'); pw(c, 'CHANNEL PAGE', 540, 870, 56, '#ffe14d'); } });
+  }
+  c.imageSmoothingEnabled = false; c.drawImage(px, 0, 0, 1080, 1920); c.imageSmoothingEnabled = true; over.forEach((f) => f()); c.fillStyle = 'rgba(0,0,0,.07)'; for (let y = 0; y < H; y += 8) c.fillRect(0, y, W, 3);
+}

@@ -80,6 +80,14 @@ function mix(TL, audio, total, file, wind) {
     snap: (at) => add(at, 0.07, (s, p) => (rnd() * 0.5 + Math.sin(2 * Math.PI * 1800 * s)) * (1 - p) ** 6 * 0.35),
     thud: (at) => add(at, 0.28, (s, p) => Math.sin(2 * Math.PI * (95 - 45 * p) * s) * (1 - p) ** 2 * 0.6),
     ding: (at) => add(at, 0.6, (s, p) => (Math.sin(2 * Math.PI * 1318 * s) + 0.5 * Math.sin(2 * Math.PI * 1976 * s)) * (1 - p) ** 3 * 0.11),
+    key: (at) => add(at, 0.06, (s, p) => (rnd() * 0.6 + Math.sin(2 * Math.PI * 260 * s)) * (1 - p) ** 5 * 0.4),
+    coin: (at) => add(at, 0.32, (s, p) => Math.sign(Math.sin(2 * Math.PI * (s < 0.07 ? 988 : 1319) * s)) * (1 - p) ** 2 * 0.09),
+    lose: (at) => add(at, 0.5, (s, p) => Math.sign(Math.sin(2 * Math.PI * (420 - 300 * p) * s)) * (1 - p) * 0.09),
+    beep: (at) => add(at, 0.12, (s, p) => Math.sin(2 * Math.PI * 1050 * s) * (p < 0.85 ? 0.13 : 0)),
+    bubble: (at) => add(at, 0.16, (s, p) => Math.sin(2 * Math.PI * (260 + 700 * p * p) * s) * Math.sin(Math.PI * p) * 0.22),
+    splash: (at) => { let lp = 0; add(at, 0.6, (s, p) => { lp += (rnd() - lp) * 0.35; return lp * (1 - p) ** 2 * Math.min(1, p * 20) * 0.5; }); },
+    crack: (at) => add(at, 0.3, (s, p) => rnd() * (Math.sin(s * 170) > 0.2 ? 1 : 0.1) * (1 - p) ** 3 * 0.55),
+    static: (at) => add(at, 0.35, (s, p) => rnd() * (0.6 + 0.4 * Math.sin(s * 90)) * Math.sin(Math.PI * p) * 0.16),
   };
   TL.forEach((l) => l.sfx.forEach(([name, at]) => FX[name](at < 0 ? l.v + at : l.s + at)));
   if (wind) { let lp = 0; for (let k = 0; k < n; k++) { lp += (rnd() - lp) * 0.03; m[k] += lp * wind * (0.7 + 0.3 * Math.sin(k / SR * 1.3)); } }
@@ -129,9 +137,9 @@ async function browser(stage) {
   const img = {};
   for (const [k, p] of Object.entries(cfg.images || {})) img[k] = `data:image/webp;base64,${fs.readFileSync(path.join(ROOT, 'src', p)).toString('base64')}`;
   const html = path.join(stage, 'page.html');
-  fs.writeFileSync(html, `<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@600;800;900&display=block"><canvas id="c" width="1080" height="1920"></canvas><script>${fs.readFileSync(path.join(__dirname, 'anim', 'lib.js'), 'utf8')}\n${src}
+  fs.writeFileSync(html, `<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@600;800;900${cfg.font ? '&family=' + cfg.font.replace(/ /g, '+') : ''}&display=block"><canvas id="c" width="1080" height="1920"></canvas><script>${fs.readFileSync(path.join(__dirname, 'anim', 'lib.js'), 'utf8')}\n${src}
 const TL=${JSON.stringify(TL)},TOTAL=${total},IMG={};const ctx=document.getElementById('c').getContext('2d');
-window.ready=(async()=>{await Promise.all(['600','800','900'].map(w=>document.fonts.load(w+' 40px Inter')));for(const [k,u] of Object.entries(${JSON.stringify(img)})){const i=new Image();await new Promise((r,j)=>{i.onload=r;i.onerror=j;i.src=u});IMG[k]=i}return document.fonts.check('900 40px Inter')})();
+window.ready=(async()=>{await Promise.all(['600','800','900'].map(w=>document.fonts.load(w+' 40px Inter')).concat(${JSON.stringify(cfg.font ? cfg.font.split(':')[0] : 'Inter')}.split('|').map(f=>document.fonts.load('900 40px "'+f+'"'))));for(const [k,u] of Object.entries(${JSON.stringify(img)})){const i=new Image();await new Promise((r,j)=>{i.onload=r;i.onerror=j;i.src=u});IMG[k]=i}return [...document.fonts].some(f=>f.status==='loaded'&&f.family.replace(/"/g,'')===${JSON.stringify(cfg.font ? cfg.font.split(':')[0] : 'Inter')})})();
 window.frame=t=>{ctx.setTransform(1,0,0,1,0,0);ctx.globalAlpha=1;ctx.globalCompositeOperation='source-over';draw(ctx,t,TL,IMG);captions(ctx,t,TL);return document.getElementById('c').toDataURL('image/jpeg',0.93).slice(23)};</script>`);
   const br = await browser(stage);
   try {
