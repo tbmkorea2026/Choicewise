@@ -1,0 +1,9 @@
+{
+  "slug": "crewbright",
+  "posts": [
+    {"id": "1-brand-review", "kicker": "UK training review · 5.2/10", "title": "Who checks this certificate?", "titleSize": 70, "pinTitleSize": 76, "image": "/assets/img/products/crewbright-team.webp", "chips": ["Accreditor: <b>shared ownership</b>", "Trustpilot: <b>0</b> reviews yet"]},
+    {"id": "2-need-certificate", "kicker": "UK food jobs · the rule", "title": "Do you really need a food hygiene certificate?", "titleSize": 58, "pinTitleSize": 66, "image": "/assets/img/products/crewbright-level-1.webp", "chips": ["The law: <b>trained</b>, not certified", "Free Level 1 option"]},
+    {"id": "3-levels", "kicker": "Food hygiene levels", "title": "Free, £15 or £99: which level is yours?", "titleSize": 62, "pinTitleSize": 68, "image": "/assets/img/products/crewbright-level-2.webp", "chips": ["Most kitchens: <b>Level 2</b>", "£99 has <b>less</b> to read"]},
+    {"id": "4-which-course", "kicker": "Course picker", "title": "£28.80 for a 2-minute read?", "titleSize": 68, "pinTitleSize": 74, "image": "/assets/img/products/crewbright-warehouse.webp", "chips": ["5-course bundle: <b>£9.80</b> each", "Check the reading time"]}
+  ]
+}
