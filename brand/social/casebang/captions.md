@@ -82,9 +82,9 @@ $18.99 or $37.59? The cheaper phone case isn't always cheaper. 💸
 
 The $18.99 CASEBANG base comes without a design. The $37.59 QuadGuard includes one.
 
-Want two looks? Our US carts with the store's NY15 code:
-🔹 Regular base + 2 covers: $48.43
-🔹 QuadGuard set + 1 cover: $48.10
+Want two looks? Store prices before any code:
+🔹 Regular base + 2 covers: $56.97
+🔹 QuadGuard set + 1 cover: $56.58
 
 ✅ QuadGuard: raised corners and 4 strap holes
 ✅ Regular base: fits more phones, including iPhone 13 and 14
@@ -93,9 +93,9 @@ Want two looks? Our US carts with the store's NY15 code:
 
 ### Instagram
 The tougher case can cost less 💸
-Two looks, with code NY15:
-🔹 Regular base + 2 covers: $48.43
-🔹 QuadGuard set + 1 cover: $48.10
+Two looks, before any code:
+🔹 Regular base + 2 covers: $56.97
+🔹 QuadGuard set + 1 cover: $56.58
 ✅ QuadGuard: 4 strap holes
 ✅ Regular base: fits more phones
 .
@@ -121,7 +121,7 @@ Before you order from CASEBANG:
 2️⃣ Add a cover. It can't work alone
 3️⃣ Choose "Base Stand + Back Cover" if you want a working grip ($25.98)
 
-💸 Two designs is the sweet spot: about $48 with free US shipping
+💸 Two designs is the sweet spot: you also get free US shipping
 ❗ We'd skip the $46.79 power bank
 
 👉 See all 5 carts we priced: https://wisechoicekr.com/best/casebang-first-order-guide/ 
@@ -131,7 +131,7 @@ That $8.99 grip is only the top disc 😅
 1️⃣ Base case first
 2️⃣ Then a cover for the same phone
 3️⃣ Grip with stand: $25.98
-💸 Two designs: about $48 with free US shipping
+💸 Two designs = free US shipping
 .
 #casebang #phonecase #iphonecase #magsafe #snaponcase #iphone17pro #iphone18pro #cutephonecase #phoneaccessories #techaccessories #wisechoicekr
 .

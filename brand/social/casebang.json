@@ -3,7 +3,7 @@
   "posts": [
     {"id": "1-brand-review", "kicker": "Store review · 6.2/10", "title": "Cute cases. But will yours arrive?", "titleSize": 66, "pinTitleSize": 72, "image": "/assets/img/products/casebang-cover.webp", "chips": ["<b>63</b> one-star reviews read", "<b>42</b> say: not arrived"]},
     {"id": "2-base-case", "kicker": "Bestseller review · 7.3/10", "title": "Does the magnetic back stay on?", "titleSize": 66, "pinTitleSize": 72, "image": "/assets/img/products/casebang-base-case.webp", "chips": ["<b>764</b> reviews read", "<b>$18.99</b>, cover not included"]},
-    {"id": "3-quadguard-vs-base", "kicker": "QuadGuard vs regular base", "title": "The tougher case can cost less", "titleSize": 66, "pinTitleSize": 72, "image": "/assets/img/products/casebang-quadguard.webp", "chips": ["2 looks: <b>$48.10</b> vs $48.43", "Strap holes: <b>4</b>"]},
+    {"id": "3-quadguard-vs-base", "kicker": "QuadGuard vs regular base", "title": "The tougher case can cost less", "titleSize": 66, "pinTitleSize": 72, "image": "/assets/img/products/casebang-quadguard.webp", "chips": ["2 looks: <b>$56.58</b> vs $56.97", "Strap holes: <b>4</b>"]},
     {"id": "4-first-order", "kicker": "First-order guide", "title": "This $8.99 grip is only the top disc", "titleSize": 62, "pinTitleSize": 68, "image": "/assets/img/products/casebang-grip-stand.webp", "chips": ["With stand: <b>$25.98</b>", "<b>5</b> carts priced"]}
   ]
 }
