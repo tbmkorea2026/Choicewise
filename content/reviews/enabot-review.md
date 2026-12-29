@@ -1,11 +1,11 @@
 ---
 title: "Enabot Review: Are EBO Pet Camera Robots Worth It?"
 seoTitle: "Enabot EBO Review ({{year}}): Pet Camera Robots, Prices, Shipping, Returns & Warranty"
-description: "Enabot makes rolling pet camera robots (EBO and ROLA) from $139 with 2K cameras, laser play, two-way audio and auto-recharge. We cover best sellers, free shipping with duties included in major markets, a 14-day return window, a 1-year warranty and a 3.3 Trustpilot score. Verdict: 7.1/10."
+description: "Enabot makes rolling pet camera robots (EBO and ROLA) from $139 with 2K cameras, laser play, two-way audio and auto-recharge. We cover best sellers, free shipping with duties included in major markets, a 14-day return window, a 1-year warranty and a 3.2 Trustpilot score. Verdict: 7.1/10."
 category: pets
 author: editorial-team
 date: 2026-10-13
-updated: 2026-10-13
+updated: 2026-12-29
 pinned: true
 rating: 7.1
 product:
@@ -27,7 +27,7 @@ scores:
   Customer Ratings: 6.5
   Shipping: 7.8
   Returns & Warranty: 6.5
-verdict: "Enabot makes small rolling camera robots for pet owners: you drive them around your home from the app, talk through them, record 24/7 to an SD card and, on most models, play with your cat using a built-in laser. Best sellers run from $139 (EBO SE, 1080p) to $399 (EBO Air 2 Plus, 3K), and most include a 32 GB SD card, so a subscription isn't required for local recording. Shipping is free with taxes and duties included to the US, Canada, Europe, Asia, Australia and New Zealand, and you get 14 days to return for any reason. Downsides: you pay return shipping, returns must be in like-new condition, accessories can't be returned, the warranty is 1 year (2 in Europe), and Trustpilot shows a mixed 3.3/5 with complaints about motors failing and slow returns. A fun, useful gadget if you accept its limits; code TRANTRUNG saves 10%."
+verdict: "Enabot makes small rolling camera robots for pet owners: you drive them around your home from the app, talk through them, record 24/7 to an SD card and, on most models, play with your cat using a built-in laser. Best sellers run from $139 (EBO SE, 1080p) to $399 (EBO Air 2 Plus, 3K), and most include a 32 GB SD card, so a subscription isn't required for local recording. Shipping is free with taxes and duties included to the US, Canada, Europe, Asia, Australia and New Zealand, and you get 14 days to return for any reason. Downsides: you pay return shipping, returns must be in like-new condition, accessories can't be returned, the warranty is 1 year (2 in Europe), and Trustpilot shows a mixed 3.2/5 with complaints about motors failing and slow returns. A fun, useful gadget if you accept its limits; code TRANTRUNG saves 10%."
 pros:
   - Camera that moves around the house, not stuck in one spot
   - 2K or 3K video, night vision, two-way audio, 24/7 recording to SD card
@@ -37,7 +37,7 @@ pros:
   - Free shipping with taxes and duties included in major markets
   - 14-day return for any reason
 cons:
-  - "Trustpilot: 3.3/5 from 74 reviews, 34% 1-star (motors failing, slow returns)"
+  - "Trustpilot: 3.2/5 from 87 reviews, 35% 1-star (motors failing, slow returns)"
   - Customer pays return shipping for change-of-mind returns
   - Returns must have no signs of use and be in original packaging
   - Accessories can't be returned
@@ -52,10 +52,10 @@ specs:
   Delivery: "US 5–15 days, Canada ~10, Europe 7–15, Asia-Pacific 7–10"
   Returns: "14 days for any reason (buyer pays return shipping if not defective); 7-day DOA exchange or refund"
   Warranty: "1 year (2 years in Europe), country of purchase only"
-  Trustpilot: "3.3/5 from 74 reviews (claimed, replies to most negative reviews)"
+  Trustpilot: "3.2/5 from 87 reviews (claimed, replies to most negative reviews)"
 faqs:
   - q: "Is Enabot legit?"
-    a: "Yes. Enabot sells its EBO robots through its own store and big retailers, and its terms name WeHome Technology Company Limited. Trustpilot lists the company in Shenzhen, China, with a 3.3/5 score from 74 reviews: praise for the camera and features, complaints about motors failing and slow return handling. Enabot replies to most negative reviews."
+    a: "Yes. Enabot sells its EBO robots through its own store and big retailers, and its terms name WeHome Technology Company Limited. Trustpilot lists the company in Shenzhen, China, with a 3.2/5 score from 87 reviews: praise for the camera and features, complaints about motors failing and slow return handling. Enabot replies to most negative reviews."
   - q: "Does Enabot need a subscription?"
     a: "No subscription is needed for local recording: the robots record to a microSD card (up to 256 GB), and several models include a 32 GB card. Enabot says it also offers an optional cloud storage subscription; the price isn't listed on its store pages."
   - q: "What is Enabot's return policy?"
@@ -72,7 +72,7 @@ faqs:
 
 **Enabot** makes small **rolling camera robots** for homes with pets. Instead of a fixed camera on a shelf, an EBO or ROLA robot drives around your home while you steer it from the app. You can watch in 2K or 3K, talk through it, record around the clock to an SD card and, on most models, play with your cat using a **built-in laser**. Enabot's terms name **WeHome Technology Company Limited**; Trustpilot lists the company in **Shenzhen, China**. Its robots are also sold by retailers like MediaMarkt.
 
-This review covers prices, best sellers, ratings, shipping, returns and warranty, based on Enabot's store and policies as of October 2026. We haven't used these robots ourselves.
+This review covers prices, best sellers, ratings, shipping, returns and warranty, based on Enabot's store and policies as of December 2026. We haven't used these robots ourselves.
 
 {{cta Browse Enabot robots and current prices.}}
 
@@ -100,12 +100,12 @@ Per Enabot's product pages, the best sellers share:
 | Robot | Camera | Price at time of writing |
 | --- | --- | --- |
 | EBO SE | 1080p | $139 |
-| EBO SE 2 | 2K | $169.99 |
+| EBO SE 2 | 2K | $159.99 |
 | ROLA Mini Pet Monitor | 2K | $169 |
-| EBO Air 2 | 2K | $199 |
+| EBO Air 2 | 2K | $149.99 (out of stock on 29 Dec 2026) |
 | EBO Air 2 Plus | 3K | $399 |
 
-With code **TRANTRUNG** (10% off at the time of writing), the EBO SE 2 drops to about **$153** and the Air 2 to about **$179**, if the code applies to your order.
+With code **TRANTRUNG** (10% off at the time of writing), the EBO SE 2 drops to **$144.00** and the Air 2 Plus to **$359.10**. Both worked in our test cart on 29 December 2026.
 
 ## Best sellers
 
@@ -113,17 +113,17 @@ Enabot's best-selling robots at the time of writing (accessories skipped):
 
 | Robot | Store reviews | Price |
 | --- | --- | --- |
-| **EBO SE 2** | None yet (new) | $169.99 |
-| **EBO Air 2** | 77 | $199 |
-| **EBO Air 2 Plus** | 46 | $399 |
-| **ROLA Mini Pet Monitor** | 77 | $169 |
-| **EBO SE** | 94 | $139 |
+| **EBO SE 2** | 4.69/5 (13) | $159.99 |
+| **EBO Air 2** | 4.73/5 (86) | $149.99 (out of stock) |
+| **EBO Air 2 Plus** | 4.74/5 (47) | $399 |
+| **EBO SE** | 4.70/5 (94) | $139 |
+| **ROLA Mini Pet Monitor** | 4.82/5 (78) | $169 |
 
-Enabot's store shows review counts, but we couldn't see star averages on the product pages. See our [best Enabot robots](/best/best-enabot-pet-robots/) guide, the [EBO SE 2 review](/reviews/enabot-ebo-se-2-review/) and the [EBO SE 2 vs EBO Air 2](/best/enabot-ebo-se-2-vs-ebo-air-2/) comparison.
+These star averages come from Enabot's own store and are far higher than its Trustpilot score below, so weigh both. See our [best Enabot robots](/best/best-enabot-pet-robots/) guide, the [EBO SE 2 review](/reviews/enabot-ebo-se-2-review/) and the [EBO SE 2 vs EBO Air 2](/best/enabot-ebo-se-2-vs-ebo-air-2/) comparison.
 
 ## Ratings: mixed on Trustpilot
 
-**Trustpilot** shows **3.3/5 from 74 reviews**: **42% 5-star** and **34% 1-star**. Positive reviews praise the **camera, night vision and playful features**, and some praise support. Negative reviews describe **motors or wheels failing within weeks**, slow or unanswered **return requests**, navigation bumps and dropped connections. Enabot **replies to most negative reviews** (87%, per Trustpilot).
+**Trustpilot** shows **3.2/5 from 87 reviews**: **41% 5-star** and **35% 1-star**. Positive reviews praise the **camera, night vision and playful features**, and some praise support. Negative reviews describe **motors, wheels or motherboards failing**, some within weeks, **pairing problems**, slow or unanswered **return requests**, navigation bumps and dropped connections. Enabot **replies to most negative reviews** (81%, per Trustpilot).
 
 ## Shipping
 

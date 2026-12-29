@@ -1,18 +1,18 @@
 ---
-title: "Enabot EBO SE 2 Review: A $169.99 2K Pet Camera Robot with a Laser"
+title: "Enabot EBO SE 2 Review: A $159.99 2K Pet Camera Robot with a Laser"
 seoTitle: "Enabot EBO SE 2 Review ({{year}}): 2K Pet Camera Robot Specs, Pros & Cons"
-description: "Enabot's best-selling EBO SE 2 is a rolling 2K pet camera robot with Wi-Fi 6, a built-in laser, two-way audio, 24/7 recording, auto-recharge and a 32 GB SD card for $169.99. Specs, upgrades over the EBO SE, limits and our 7.2/10 verdict."
+description: "Enabot's best-selling EBO SE 2 is a rolling 2K pet camera robot with Wi-Fi 6, a built-in laser, two-way audio, 24/7 recording, auto-recharge and a 32 GB SD card for $159.99. Specs, upgrades over the EBO SE, limits and our 7.2/10 verdict."
 category: pets
 author: editorial-team
 date: 2026-10-13
-updated: 2026-10-13
+updated: 2026-12-29
 pinned: true
 rating: 7.2
 product:
   name: "Enabot EBO SE 2 FamilyBot"
   brand: "Enabot"
   image: "/assets/img/products/enabot-ebo-se-2.webp"
-  price: "$169.99"
+  price: "$159.99"
   merchant: "Enabot"
   ctaLabel: "Check Price on Enabot"
   link: "https://store.enabot.com/products/ebo-se-2-familybot?ref=win88"
@@ -27,7 +27,7 @@ scores:
   Customer Ratings: 6.0
   Ease of Use: 7.5
   Returns & Warranty: 6.5
-verdict: "The EBO SE 2 is Enabot's newest and best-selling robot: a tennis-ball-sized rolling camera with a 2K, 137° camera, night vision, two-way audio, a built-in laser and feather toy for cats, 24/7 recording to a 32 GB SD card (included) and auto-recharge on its dock, for $169.99. Compared with the original EBO SE it adds 2K video, Wi-Fi 6, animated eyes, the laser and more accurate docking. Limits: a 4–7 hour battery, it only crosses 6 mm obstacles and 4° slopes, it has no store reviews yet, and Enabot's Trustpilot record (3.3/5) and 1-year warranty are average. A good-value pet robot for flat floors; about $153 with code TRANTRUNG."
+verdict: "The EBO SE 2 is Enabot's newest and best-selling robot: a tennis-ball-sized rolling camera with a 2K, 137° camera, night vision, two-way audio, a built-in laser and feather toy for cats, 24/7 recording to a 32 GB SD card (included) and auto-recharge on its dock, for $159.99. Compared with the original EBO SE it adds 2K video, Wi-Fi 6, animated eyes, the laser and more accurate docking. Limits: a 4–7 hour battery, it only crosses 6 mm obstacles and 4° slopes, it has only 13 store reviews so far (4.69/5), and Enabot's Trustpilot record (3.2/5) and 1-year warranty are average. A good-value pet robot for flat floors; about $144 with code TRANTRUNG."
 pros:
   - 2K camera (2304×1296), 137° view, night vision
   - Built-in laser, feather toy and Pet Fun Patrol mode
@@ -38,9 +38,9 @@ pros:
 cons:
   - "Battery: 4–7 hours"
   - "Only crosses 6 mm obstacles and 4° slopes; thick carpet is a problem"
-  - No reviews on Enabot's store yet (new model)
+  - Only 13 reviews on Enabot's store so far
   - "61 dB operating noise"
-  - Enabot's Trustpilot score is 3.3/5
+  - Enabot's Trustpilot score is 3.2/5
 specs:
   Camera: "2K (2304×1296), 137°, night vision"
   Connectivity: "Wi-Fi 6, 2.4 GHz and 5 GHz"
@@ -50,7 +50,7 @@ specs:
   Size and weight: "95 × 95 × 89 mm, about 290 g"
   Noise: "61 dB"
   Pet features: "Built-in laser, feather toy, Pet Fun Patrol"
-  Price: "$169.99"
+  Price: "$159.99"
   Warranty: "1 year (2 years in Europe)"
 faqs:
   - q: "What's new in the EBO SE 2 compared to the EBO SE?"
@@ -69,7 +69,7 @@ faqs:
 
 The **Enabot EBO SE 2 FamilyBot** is the #1 best seller in Enabot's store and the successor to the popular EBO SE. It's a small, round robot camera you **drive around your home from your phone**. You can watch your pets in 2K, talk to them, record around the clock and play with your cat using a **built-in laser**. It comes in "Sunshine Eyes" and "Starlight Eyes" styles.
 
-This review is based on Enabot's product page, policies and public ratings as of October 2026. We haven't used the EBO SE 2 ourselves.
+This review is based on Enabot's product page, policies and public ratings as of December 2026. We haven't used the EBO SE 2 ourselves.
 
 {{cta See the EBO SE 2 and its current price.}}
 
@@ -101,11 +101,11 @@ The low obstacle and slope limits mean it's best on **hard floors and thin rugs*
 
 ## EBO SE 2 vs EBO SE
 
-The original **EBO SE** ($139) has a 1080p camera, standard 2.4/5 GHz Wi-Fi, simple indicator lights and no laser. The SE 2 adds **2K video**, **Wi-Fi 6**, **animated eyes**, the **laser and feather toy**, and **more accurate docking**, per Enabot. For about $31 more, the SE 2 is the better buy for cat owners.
+The original **EBO SE** ($139) has a 1080p camera, standard 2.4/5 GHz Wi-Fi, simple indicator lights and no laser. The SE 2 adds **2K video**, **Wi-Fi 6**, **animated eyes**, the **laser and feather toy**, and **more accurate docking**, per Enabot. For about $21 more, the SE 2 is the better buy for cat owners.
 
 ## Ratings
 
-The EBO SE 2 is new and had **no reviews** on Enabot's store when we checked. Enabot's **Trustpilot** score is **3.3/5 from 74 reviews**: buyers like the camera and features, but some report motors failing and slow returns. See our [Enabot review](/reviews/enabot-review/).
+The EBO SE 2 is new and has **4.69/5 from 13 reviews** on Enabot's own store, which is a small sample. Enabot's **Trustpilot** score is a much lower **3.2/5 from 87 reviews**: buyers like the camera and features, but some report motors failing, pairing problems and slow returns. See our [Enabot review](/reviews/enabot-review/).
 
 ## Safety and privacy
 
@@ -115,14 +115,14 @@ The EBO SE 2 is new and had **no reviews** on Enabot's store when we checked. En
 
 ## Price, coupon and returns
 
-- **Price:** **$169.99**. Code **TRANTRUNG** takes **10% off** at the time of writing, bringing it to about **$153**.
+- **Price:** **$159.99**. Code **TRANTRUNG** takes **10% off** at the time of writing, bringing it to about **$144**.
 - **Shipping:** free with taxes and duties included to the US, Canada, Europe, Asia, Australia and New Zealand; US delivery 5–15 days.
 - **Returns:** 14 days for any reason, but you pay return shipping and it must show no signs of use. Faulty units can be returned within 7 days at Enabot's cost.
 - **Warranty:** 1 year (2 years in Europe), country of purchase only.
 
 ## Alternatives
 
-- **EBO Air 2** ($199): 2K, laser, customizable expression display, AI noise cancellation and long- and short-range self-charging. See [EBO SE 2 vs EBO Air 2](/best/enabot-ebo-se-2-vs-ebo-air-2/).
+- **EBO Air 2** ($149.99, but out of stock when we checked on 29 December 2026): 2K, laser, customizable expression display, AI noise cancellation and long- and short-range self-charging. See [EBO SE 2 vs EBO Air 2](/best/enabot-ebo-se-2-vs-ebo-air-2/).
 - **EBO Air 2 Plus** ($399): 3K camera, 5,000 mAh battery, AI patrol and assistant, and better obstacle handling (10 mm, 15°).
 - **ROLA Mini** ($169): 2K tumbler-style robot with a long battery (up to 25 days, per Enabot).
 
@@ -130,4 +130,4 @@ All five are compared in [best Enabot pet robots](/best/best-enabot-pet-robots/)
 
 ## The bottom line
 
-The EBO SE 2 brings Enabot's best pet features (laser, 2K camera, auto-recharge) to a **$169.99** price, with an SD card included and no required subscription. It's a clear upgrade over the original EBO SE. Its small size limits it to flat floors, and there's no store feedback yet, but for a cat owner who wants to check in and play remotely, it's a good-value pick. Our verdict: **7.2/10**.
+The EBO SE 2 brings Enabot's best pet features (laser, 2K camera, auto-recharge) to a **$159.99** price, with an SD card included and no required subscription. It's a clear upgrade over the original EBO SE. Its small size limits it to flat floors, and there are only 13 store reviews so far, but for a cat owner who wants to check in and play remotely, it's a good-value pick. Our verdict: **7.2/10**.
