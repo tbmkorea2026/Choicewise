@@ -1,0 +1,9 @@
+{
+  "slug": "loop-gear",
+  "posts": [
+    {"id": "1-brand-review", "kicker": "Store review · 7.6/10", "title": "The lights pass. The return policy doesn't.", "titleSize": 62, "pinTitleSize": 68, "image": "/assets/img/products/loop-gear-sk05-pro-2-uv.webp", "chips": ["Lab results <b>checked</b>", "<b>5-year</b> warranty"]},
+    {"id": "2-sk05-pro-2", "kicker": "Claim check · 8.3/10", "title": "5,000 lumens. For how long?", "titleSize": 68, "pinTitleSize": 74, "image": "/assets/img/products/loop-gear-sk05-pro-2.webp", "chips": ["30 s: <b>5,078 lm</b>", "10 min: <b>1,640 lm</b>"]},
+    {"id": "3-sk05-vs-sk07", "kicker": "SK05 Pro 2 vs SK07", "title": "The $64 light reaches farther", "titleSize": 68, "pinTitleSize": 74, "image": "/assets/img/products/loop-gear-sk07-yellow.webp", "chips": ["SK07: <b>564 m</b>", "SK05 Pro 2: <b>450 m</b>"]},
+    {"id": "4-sk03-vs-gt-nano", "kicker": "Loop Gear vs Lumintop", "title": "Two tiny lights, opposite beams", "titleSize": 66, "pinTitleSize": 72, "image": "/assets/img/products/loop-gear-sk03.webp", "chips": ["SK03: <b>5.8 h</b> at 90 lm", "GT Nano: <b>405 m</b>"]}
+  ]
+}

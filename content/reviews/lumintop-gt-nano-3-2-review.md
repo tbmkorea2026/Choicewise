@@ -123,4 +123,4 @@ Returns must be unused, you pay the postage, and the store's pages disagree on w
 
 ## Bottom line
 
-**7.7/10.** A lot of reach for very little weight and money. If you want more distance in a light you can still pocket, compare the [Thor Mini and W3 Mini](/best/lumintop-thor-mini-vs-w3-mini/).
+**7.7/10.** A lot of reach for very little weight and money. If you want more distance in a light you can still pocket, compare the [Thor Mini and W3 Mini](/best/lumintop-thor-mini-vs-w3-mini/). Want a wider beam in the same size? See [Loop Gear SK03 vs GT Nano](/best/loop-gear-sk03-vs-lumintop-gt-nano/).
