@@ -1,0 +1,9 @@
+{
+  "slug": "sunlu",
+  "posts": [
+    {"id": "1-brand-review", "kicker": "Store review · 7.0/10", "title": "Cheap filament. Patchy delivery.", "titleSize": 66, "pinTitleSize": 72, "image": "/assets/img/products/sunlu-prints.webp", "chips": ["Trustpilot: <b>4.0</b> and <b>1.8</b>", "Skip the <b>pre-orders</b>"]},
+    {"id": "2-ams-heater", "kicker": "AMS Heater · 7.9/10", "title": "This lid turns a Bambu AMS into a dryer", "titleSize": 60, "pinTitleSize": 66, "image": "/assets/img/products/sunlu-ams-fit.webp", "chips": ["Original AMS: <b>yes</b>", "AMS 2 or Lite: <b>no</b>"]},
+    {"id": "3-bulk-guide", "kicker": "Cart test · 10 spools", "title": "Same filament, $19 apart", "titleSize": 72, "pinTitleSize": 80, "image": "/assets/img/products/sunlu-pla.webp", "chips": ["One page: <b>$107.90</b>", "Another: <b>$126.90</b>"]},
+    {"id": "4-pla-vs-plus", "kicker": "PLA vs PLA+ vs 2.0", "title": "10 times stronger? Not on the data sheet", "titleSize": 60, "pinTitleSize": 66, "image": "/assets/img/products/sunlu-pla-plus-2.webp", "chips": ["PLA+: <b>46 MPa</b>", "PLA+ 2.0: <b>46 MPa</b>"]}
+  ]
+}
