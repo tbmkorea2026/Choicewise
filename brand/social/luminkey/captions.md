@@ -18,7 +18,7 @@ We checked Luminkey, the metal keyboard brand, before you order:
 
 Our score: 7.1/10. Based on store policies, test carts and published reviews.
 
-👉 Full review: https://wisechoicekr.com/reviews/luminkey-review/
+👉 Full review: search "Luminkey" on WiseChoiceKR
 
 ### Instagram
 30-day returns? The policy says 7. 🔎
@@ -56,7 +56,7 @@ Luminkey Magger68 HE Plus:
 
 Our score: 8.0/10. Based on specs and published tests, not our own use.
 
-👉 Full review: https://wisechoicekr.com/reviews/luminkey-magger68-plus-review/
+👉 Full review: search "Magger68" on WiseChoiceKR
 
 ### Instagram
 $80 and made of metal. 🎮
@@ -96,7 +96,7 @@ Four easy mistakes when buying a Luminkey:
 
 💡 Read the spec table, not only the title.
 
-👉 Full guide: https://wisechoicekr.com/best/which-luminkey-keyboard-to-buy/
+👉 Full guide: search "Luminkey" on WiseChoiceKR
 
 ### Instagram
 It says keyboard. It's a number pad. 🔢
@@ -131,7 +131,7 @@ Two magnetic keyboards. Both about $80. Opposite ideas. ⚡
 
 ❗ Both stores are strict about returning sale items.
 
-👉 Full comparison: https://wisechoicekr.com/best/luminkey-magger68-plus-vs-epomaker-he65-v2-tmr/
+👉 Full comparison: search "Magger68" on WiseChoiceKR
 
 ### Instagram
 Both about $80. Metal or wireless? ⚡
