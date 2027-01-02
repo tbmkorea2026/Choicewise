@@ -6,7 +6,7 @@ description: "Epomaker sells magnetic (Hall effect and TMR) gaming keyboards fro
 category: tech
 author: editorial-team
 date: 2026-12-13
-updated: 2026-12-13
+updated: 2027-01-02
 intro: |
   **Magnetic keyboards** read how far each key is pressed using a magnet and a sensor, instead of a metal contact. That lets you set the **actuation point** for each key and use **rapid trigger**, where a key resets the moment you start lifting your finger. Competitive FPS players like this for fast strafing. Epomaker's **HE** line puts these features on boards from **$49.99**. The five boards below differ in three ways that matter more than the spec-sheet numbers: **wired or wireless**, **Hall effect or TMR sensors**, and **size**.
 products:
@@ -78,7 +78,7 @@ products:
     cons: ["Only 13 reviews", "65% layout"]
     specs:
       Size: "65%"
-      Connection: "Wired, 2.4 GHz"
+      Connection: "Wired, 2.4 GHz, Bluetooth"
       Sensor: "TMR"
       Polling: "8,000 Hz"
       Store rating: "4.62 (13)"
@@ -117,7 +117,7 @@ faqs:
 
 All five boards list **8,000 Hz polling**, **rapid trigger** and per-key actuation. So decide on these instead:
 
-1. **Wired or wireless?** The **HE68 Lite** and **HE80** are wired only. The **G84 HE**, **HE65 V2 TMR** and **HE75 V2 TMR** also work over a **2.4 GHz** receiver.
+1. **Wired or wireless?** The **HE68 Lite** and **HE80** are wired only. The **G84 HE**, **HE65 V2 TMR** and **HE75 V2 TMR** also work over a **2.4 GHz** receiver. The HE65 V2 TMR has Bluetooth too.
 2. **Hall effect or TMR?** TMR is Epomaker's newer sensor. The brand says it's more sensitive and **more power-efficient**, which matters on wireless boards. The TMR boards also take **normal mechanical switches** (hybrid hot-swap).
 3. **65% or 75%?** A **65%** board (HE68 Lite, HE65 V2 TMR) drops the function row. A **75%** board (HE80, G84 HE, HE75 V2 TMR) keeps F-keys in a compact size.
 
@@ -148,6 +148,8 @@ All five boards list **8,000 Hz polling**, **rapid trigger** and per-key actuati
 ## What reviews say
 
 The HE boards' store reviews are mostly positive. The HE68 Lite has one 2-star and one 3-star review, and the HE80 one 3-star; none of the five shows a 1-star review. One HE68 Lite buyer wanted the full HE68 and found the Lite version a step down, so **check which version you're ordering**. The bigger risks are store-wide ones: shipping from Shenzhen, possible import duties and a **sealed-box-only** return rule. See our [Epomaker review](/reviews/epomaker-review/).
+
+Want a metal case instead of wireless for the same $80? See our [Luminkey Magger68 Plus vs Epomaker HE65 V2 TMR](/best/luminkey-magger68-plus-vs-epomaker-he65-v2-tmr/) comparison.
 
 Shopping for gaming gear more widely? We've also covered magnetic boards from [Attack Shark](/best/best-attack-shark-gear/).
 

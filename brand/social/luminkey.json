@@ -1,0 +1,9 @@
+{
+  "slug": "luminkey",
+  "posts": [
+    {"id": "1-brand-review", "kicker": "Store review · 7.1/10", "title": "30-day returns? The policy says 7", "titleSize": 66, "pinTitleSize": 72, "image": "/assets/img/products/luminkey-65-red.webp", "chips": ["Metal build: <b>loved</b>", "Sale items: <b>no refund</b>"]},
+    {"id": "2-magger68-plus", "kicker": "Magger68 Plus · 8.0/10", "title": "An $80 gaming keyboard made of metal", "titleSize": 64, "pinTitleSize": 70, "image": "/assets/img/products/luminkey-magger68-plus.webp", "chips": ["Rapid trigger: <b>yes</b>", "Wireless: <b>no</b>"]},
+    {"id": "3-which", "kicker": "Buying guide", "title": "This \"keyboard\" is only a number pad", "titleSize": 64, "pinTitleSize": 70, "image": "/assets/img/products/luminkey-nova-kine.webp", "chips": ["5 Luminkey <b>picks</b>", "4 mistakes to <b>avoid</b>"]},
+    {"id": "4-vs-epomaker", "kicker": "$80 vs $80", "title": "Metal or wireless? Pick one", "titleSize": 72, "pinTitleSize": 80, "image": "/assets/img/products/luminkey-magger68-plus-white.webp", "chips": ["Luminkey: <b>aluminum</b>", "Epomaker: <b>wireless</b>"]}
+  ]
+}
