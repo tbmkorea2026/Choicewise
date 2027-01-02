@@ -85,10 +85,10 @@ The store calls it a "Tri-Mode Keyboard". It's a number pad. 🔢
 
 Four easy mistakes when buying a Luminkey:
 
-1️⃣ Ordering the number pad by accident
-2️⃣ Ordering a kit with no keycaps
-3️⃣ Picking the cable-only version
-4️⃣ Expecting VIA on every color
+🔸 Ordering the number pad by accident
+🔸 Ordering a kit with no keycaps
+🔸 Picking the cable-only version
+🔸 Expecting VIA on every color
 
 ✅ Gaming: Magger68 Plus
 ✅ Typing: Luminkey65
